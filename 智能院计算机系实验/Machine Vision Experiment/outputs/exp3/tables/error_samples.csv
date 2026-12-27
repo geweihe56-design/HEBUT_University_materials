@@ -1,0 +1,8 @@
+﻿sample_id,filename,label,group_id,source,feature,classifier,prediction,correct,visible_evidence,feature_limitation,interpretation,improvement
+56,images/scissors/image_0005.jpg,scissors,scissors_similar_04_05,public,LBP-masked,kNN,watch,False,剪刀表面锈蚀斑点密集，外轮廓内含把手孔背景。,LBP仅统计局部灰度模式，缺少双环和刀刃的整体位置。,可能与金属表盘/表带的细碎变化混淆；同一划分的形状模型对此图分类正确。,保留轮廓融合；进一步标注把手孔，增加不同材质剪刀。
+61,images/scissors/image_0011.jpg,scissors,scissors_image_0011,public,LBP-masked,kNN,watch,False,剪刀置于织物上，外轮廓填充后的把手孔包含明显织物纹理。,Mask内仍有孔洞背景，LBP分布并非纯目标材质。,纹理候选被判为手表，提示外轮廓Mask不等于精细语义Mask。,补充孔洞掩膜、比较目标内部与背景纹理。
+32,images/watch/image_0001.jpg,watch,watch_image_0001,public,GLCM-masked,kNN,scissors,False,低分辨率手表边缘较模糊，浅色表盘与金属装饰交替。,GLCM统计灰度像素对，不编码表盘居中与表带两侧的整体关系。,真实GLCM/kNN错分为剪刀，不能据材质或颜色相近直接定类别。,融合Hu/Fourier轮廓，并使用更多独立手表样本。
+44,images/watch/image_0013.jpg,watch,watch_image_0013,public,GLCM-masked,kNN,scissors,False,黑色表盘、白色刻度和银色表带形成强明暗变化。,GLCM缺少部件拓扑，局部明暗对可能与刀刃/握柄相似。,纹理模型错分，形状模型正确，说明此样本更依赖整体结构。,采用分块纹理或形状融合；不按该测试图单独调参。
+55,images/scissors/image_0004.jpg,scissors,scissors_similar_04_05,public,GLCM-masked,kNN,packaging_box,False,深色刀身与均匀握柄孔区域混合，区域统计不包含材质标签。,共生矩阵可把不同物体的平坦区域概括成相近统计量。,GLCM/kNN预测包装盒，是局部灰度统计的真实混淆。,融合几何轮廓，并处理孔洞背景。
+64,images/scissors/image_0014.jpg,scissors,scissors_image_0014,public,GLCM-masked,kNN,leaf,False,剪刀上下均被原图裁切，局部为浅色刀刃和橙色把手。,粗量化后的灰度共生统计不反映完整物体边界。,GLCM/kNN预测叶片；裁切与局部弱纹理均是可能影响因素。,保留裁切记录，补充完整物体样本后单独验证。
+51,images/watch/image_0020.jpg,watch,watch_image_0020,public,LBP-full,SVM,scissors,False,手表置于有细密纹理的织物上。,全图LBP包含大量背景，目标纹理被背景占比影响。,LBP-full/SVM错分剪刀，掩膜LBP在此图分类正确，支持背景干扰解释。,使用目标Mask，并在更多背景变化样本上验证。

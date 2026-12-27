@@ -1,0 +1,2 @@
+﻿input,fps,source_frames,source_start_frame,source_start_s,expected_frames,decoded_frames,original_width,original_height,width,height,scale_x,scale_y,duration_s,initial_points,win_size,max_level,forward_backward_threshold,speed_units,tracking_policy
+C:\Users\xx\Desktop\Machine Vision Experiment\data\exp4\motion.mp4,30.0,352,52,1.7333333333333334,300,300,1280,720,960,540,0.75,0.75,10.0,200,15,0,1.0,processed-image pixels/second; separate original-image column,initial corners only; no redetection

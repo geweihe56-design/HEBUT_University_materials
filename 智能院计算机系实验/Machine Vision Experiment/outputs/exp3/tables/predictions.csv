@@ -1,0 +1,811 @@
+﻿experiment,feature,classifier,sample_id,filename,label,prediction,correct
+main,Shape-only,kNN,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+main,Shape-only,kNN,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+main,Shape-only,kNN,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+main,Shape-only,kNN,15,images/class_4/l4nr004.tif,leaf,leaf,True
+main,Shape-only,kNN,16,images/class_4/l4nr005.tif,leaf,leaf,True
+main,Shape-only,kNN,19,images/class_4/l4nr008.tif,leaf,leaf,True
+main,Shape-only,kNN,22,images/class_4/l4nr011.tif,leaf,leaf,True
+main,Shape-only,kNN,23,images/class_4/l4nr012.tif,leaf,leaf,True
+main,Shape-only,kNN,32,images/watch/image_0001.jpg,watch,watch,True
+main,Shape-only,kNN,44,images/watch/image_0013.jpg,watch,watch,True
+main,Shape-only,kNN,46,images/watch/image_0015.jpg,watch,watch,True
+main,Shape-only,kNN,49,images/watch/image_0018.jpg,watch,watch,True
+main,Shape-only,kNN,51,images/watch/image_0020.jpg,watch,watch,True
+main,Shape-only,kNN,55,images/scissors/image_0004.jpg,scissors,scissors,True
+main,Shape-only,kNN,56,images/scissors/image_0005.jpg,scissors,scissors,True
+main,Shape-only,kNN,61,images/scissors/image_0011.jpg,scissors,scissors,True
+main,Shape-only,kNN,63,images/scissors/image_0013.jpg,scissors,scissors,True
+main,Shape-only,kNN,64,images/scissors/image_0014.jpg,scissors,scissors,True
+main,Shape-only,SVM,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+main,Shape-only,SVM,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+main,Shape-only,SVM,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+main,Shape-only,SVM,15,images/class_4/l4nr004.tif,leaf,leaf,True
+main,Shape-only,SVM,16,images/class_4/l4nr005.tif,leaf,leaf,True
+main,Shape-only,SVM,19,images/class_4/l4nr008.tif,leaf,leaf,True
+main,Shape-only,SVM,22,images/class_4/l4nr011.tif,leaf,leaf,True
+main,Shape-only,SVM,23,images/class_4/l4nr012.tif,leaf,leaf,True
+main,Shape-only,SVM,32,images/watch/image_0001.jpg,watch,watch,True
+main,Shape-only,SVM,44,images/watch/image_0013.jpg,watch,watch,True
+main,Shape-only,SVM,46,images/watch/image_0015.jpg,watch,watch,True
+main,Shape-only,SVM,49,images/watch/image_0018.jpg,watch,watch,True
+main,Shape-only,SVM,51,images/watch/image_0020.jpg,watch,watch,True
+main,Shape-only,SVM,55,images/scissors/image_0004.jpg,scissors,scissors,True
+main,Shape-only,SVM,56,images/scissors/image_0005.jpg,scissors,scissors,True
+main,Shape-only,SVM,61,images/scissors/image_0011.jpg,scissors,scissors,True
+main,Shape-only,SVM,63,images/scissors/image_0013.jpg,scissors,scissors,True
+main,Shape-only,SVM,64,images/scissors/image_0014.jpg,scissors,scissors,True
+main,LBP-masked,kNN,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+main,LBP-masked,kNN,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+main,LBP-masked,kNN,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+main,LBP-masked,kNN,15,images/class_4/l4nr004.tif,leaf,leaf,True
+main,LBP-masked,kNN,16,images/class_4/l4nr005.tif,leaf,leaf,True
+main,LBP-masked,kNN,19,images/class_4/l4nr008.tif,leaf,leaf,True
+main,LBP-masked,kNN,22,images/class_4/l4nr011.tif,leaf,leaf,True
+main,LBP-masked,kNN,23,images/class_4/l4nr012.tif,leaf,leaf,True
+main,LBP-masked,kNN,32,images/watch/image_0001.jpg,watch,watch,True
+main,LBP-masked,kNN,44,images/watch/image_0013.jpg,watch,watch,True
+main,LBP-masked,kNN,46,images/watch/image_0015.jpg,watch,watch,True
+main,LBP-masked,kNN,49,images/watch/image_0018.jpg,watch,watch,True
+main,LBP-masked,kNN,51,images/watch/image_0020.jpg,watch,watch,True
+main,LBP-masked,kNN,55,images/scissors/image_0004.jpg,scissors,scissors,True
+main,LBP-masked,kNN,56,images/scissors/image_0005.jpg,scissors,watch,False
+main,LBP-masked,kNN,61,images/scissors/image_0011.jpg,scissors,watch,False
+main,LBP-masked,kNN,63,images/scissors/image_0013.jpg,scissors,scissors,True
+main,LBP-masked,kNN,64,images/scissors/image_0014.jpg,scissors,scissors,True
+main,LBP-masked,SVM,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+main,LBP-masked,SVM,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+main,LBP-masked,SVM,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+main,LBP-masked,SVM,15,images/class_4/l4nr004.tif,leaf,leaf,True
+main,LBP-masked,SVM,16,images/class_4/l4nr005.tif,leaf,leaf,True
+main,LBP-masked,SVM,19,images/class_4/l4nr008.tif,leaf,leaf,True
+main,LBP-masked,SVM,22,images/class_4/l4nr011.tif,leaf,leaf,True
+main,LBP-masked,SVM,23,images/class_4/l4nr012.tif,leaf,leaf,True
+main,LBP-masked,SVM,32,images/watch/image_0001.jpg,watch,watch,True
+main,LBP-masked,SVM,44,images/watch/image_0013.jpg,watch,watch,True
+main,LBP-masked,SVM,46,images/watch/image_0015.jpg,watch,watch,True
+main,LBP-masked,SVM,49,images/watch/image_0018.jpg,watch,watch,True
+main,LBP-masked,SVM,51,images/watch/image_0020.jpg,watch,watch,True
+main,LBP-masked,SVM,55,images/scissors/image_0004.jpg,scissors,scissors,True
+main,LBP-masked,SVM,56,images/scissors/image_0005.jpg,scissors,watch,False
+main,LBP-masked,SVM,61,images/scissors/image_0011.jpg,scissors,watch,False
+main,LBP-masked,SVM,63,images/scissors/image_0013.jpg,scissors,scissors,True
+main,LBP-masked,SVM,64,images/scissors/image_0014.jpg,scissors,scissors,True
+main,GLCM-masked,kNN,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+main,GLCM-masked,kNN,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+main,GLCM-masked,kNN,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+main,GLCM-masked,kNN,15,images/class_4/l4nr004.tif,leaf,leaf,True
+main,GLCM-masked,kNN,16,images/class_4/l4nr005.tif,leaf,leaf,True
+main,GLCM-masked,kNN,19,images/class_4/l4nr008.tif,leaf,leaf,True
+main,GLCM-masked,kNN,22,images/class_4/l4nr011.tif,leaf,leaf,True
+main,GLCM-masked,kNN,23,images/class_4/l4nr012.tif,leaf,leaf,True
+main,GLCM-masked,kNN,32,images/watch/image_0001.jpg,watch,scissors,False
+main,GLCM-masked,kNN,44,images/watch/image_0013.jpg,watch,scissors,False
+main,GLCM-masked,kNN,46,images/watch/image_0015.jpg,watch,watch,True
+main,GLCM-masked,kNN,49,images/watch/image_0018.jpg,watch,watch,True
+main,GLCM-masked,kNN,51,images/watch/image_0020.jpg,watch,watch,True
+main,GLCM-masked,kNN,55,images/scissors/image_0004.jpg,scissors,packaging_box,False
+main,GLCM-masked,kNN,56,images/scissors/image_0005.jpg,scissors,watch,False
+main,GLCM-masked,kNN,61,images/scissors/image_0011.jpg,scissors,watch,False
+main,GLCM-masked,kNN,63,images/scissors/image_0013.jpg,scissors,scissors,True
+main,GLCM-masked,kNN,64,images/scissors/image_0014.jpg,scissors,leaf,False
+main,GLCM-masked,SVM,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+main,GLCM-masked,SVM,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+main,GLCM-masked,SVM,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+main,GLCM-masked,SVM,15,images/class_4/l4nr004.tif,leaf,leaf,True
+main,GLCM-masked,SVM,16,images/class_4/l4nr005.tif,leaf,leaf,True
+main,GLCM-masked,SVM,19,images/class_4/l4nr008.tif,leaf,leaf,True
+main,GLCM-masked,SVM,22,images/class_4/l4nr011.tif,leaf,leaf,True
+main,GLCM-masked,SVM,23,images/class_4/l4nr012.tif,leaf,leaf,True
+main,GLCM-masked,SVM,32,images/watch/image_0001.jpg,watch,watch,True
+main,GLCM-masked,SVM,44,images/watch/image_0013.jpg,watch,watch,True
+main,GLCM-masked,SVM,46,images/watch/image_0015.jpg,watch,watch,True
+main,GLCM-masked,SVM,49,images/watch/image_0018.jpg,watch,watch,True
+main,GLCM-masked,SVM,51,images/watch/image_0020.jpg,watch,watch,True
+main,GLCM-masked,SVM,55,images/scissors/image_0004.jpg,scissors,packaging_box,False
+main,GLCM-masked,SVM,56,images/scissors/image_0005.jpg,scissors,watch,False
+main,GLCM-masked,SVM,61,images/scissors/image_0011.jpg,scissors,watch,False
+main,GLCM-masked,SVM,63,images/scissors/image_0013.jpg,scissors,scissors,True
+main,GLCM-masked,SVM,64,images/scissors/image_0014.jpg,scissors,packaging_box,False
+main,Texture-only,kNN,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+main,Texture-only,kNN,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+main,Texture-only,kNN,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+main,Texture-only,kNN,15,images/class_4/l4nr004.tif,leaf,leaf,True
+main,Texture-only,kNN,16,images/class_4/l4nr005.tif,leaf,leaf,True
+main,Texture-only,kNN,19,images/class_4/l4nr008.tif,leaf,leaf,True
+main,Texture-only,kNN,22,images/class_4/l4nr011.tif,leaf,leaf,True
+main,Texture-only,kNN,23,images/class_4/l4nr012.tif,leaf,leaf,True
+main,Texture-only,kNN,32,images/watch/image_0001.jpg,watch,scissors,False
+main,Texture-only,kNN,44,images/watch/image_0013.jpg,watch,scissors,False
+main,Texture-only,kNN,46,images/watch/image_0015.jpg,watch,watch,True
+main,Texture-only,kNN,49,images/watch/image_0018.jpg,watch,watch,True
+main,Texture-only,kNN,51,images/watch/image_0020.jpg,watch,watch,True
+main,Texture-only,kNN,55,images/scissors/image_0004.jpg,scissors,packaging_box,False
+main,Texture-only,kNN,56,images/scissors/image_0005.jpg,scissors,scissors,True
+main,Texture-only,kNN,61,images/scissors/image_0011.jpg,scissors,watch,False
+main,Texture-only,kNN,63,images/scissors/image_0013.jpg,scissors,scissors,True
+main,Texture-only,kNN,64,images/scissors/image_0014.jpg,scissors,packaging_box,False
+main,Texture-only,SVM,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+main,Texture-only,SVM,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+main,Texture-only,SVM,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+main,Texture-only,SVM,15,images/class_4/l4nr004.tif,leaf,leaf,True
+main,Texture-only,SVM,16,images/class_4/l4nr005.tif,leaf,leaf,True
+main,Texture-only,SVM,19,images/class_4/l4nr008.tif,leaf,leaf,True
+main,Texture-only,SVM,22,images/class_4/l4nr011.tif,leaf,leaf,True
+main,Texture-only,SVM,23,images/class_4/l4nr012.tif,leaf,leaf,True
+main,Texture-only,SVM,32,images/watch/image_0001.jpg,watch,scissors,False
+main,Texture-only,SVM,44,images/watch/image_0013.jpg,watch,watch,True
+main,Texture-only,SVM,46,images/watch/image_0015.jpg,watch,watch,True
+main,Texture-only,SVM,49,images/watch/image_0018.jpg,watch,watch,True
+main,Texture-only,SVM,51,images/watch/image_0020.jpg,watch,watch,True
+main,Texture-only,SVM,55,images/scissors/image_0004.jpg,scissors,packaging_box,False
+main,Texture-only,SVM,56,images/scissors/image_0005.jpg,scissors,watch,False
+main,Texture-only,SVM,61,images/scissors/image_0011.jpg,scissors,watch,False
+main,Texture-only,SVM,63,images/scissors/image_0013.jpg,scissors,scissors,True
+main,Texture-only,SVM,64,images/scissors/image_0014.jpg,scissors,packaging_box,False
+main,Shape+Texture,kNN,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+main,Shape+Texture,kNN,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+main,Shape+Texture,kNN,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+main,Shape+Texture,kNN,15,images/class_4/l4nr004.tif,leaf,leaf,True
+main,Shape+Texture,kNN,16,images/class_4/l4nr005.tif,leaf,leaf,True
+main,Shape+Texture,kNN,19,images/class_4/l4nr008.tif,leaf,leaf,True
+main,Shape+Texture,kNN,22,images/class_4/l4nr011.tif,leaf,leaf,True
+main,Shape+Texture,kNN,23,images/class_4/l4nr012.tif,leaf,leaf,True
+main,Shape+Texture,kNN,32,images/watch/image_0001.jpg,watch,watch,True
+main,Shape+Texture,kNN,44,images/watch/image_0013.jpg,watch,watch,True
+main,Shape+Texture,kNN,46,images/watch/image_0015.jpg,watch,watch,True
+main,Shape+Texture,kNN,49,images/watch/image_0018.jpg,watch,watch,True
+main,Shape+Texture,kNN,51,images/watch/image_0020.jpg,watch,watch,True
+main,Shape+Texture,kNN,55,images/scissors/image_0004.jpg,scissors,scissors,True
+main,Shape+Texture,kNN,56,images/scissors/image_0005.jpg,scissors,scissors,True
+main,Shape+Texture,kNN,61,images/scissors/image_0011.jpg,scissors,watch,False
+main,Shape+Texture,kNN,63,images/scissors/image_0013.jpg,scissors,scissors,True
+main,Shape+Texture,kNN,64,images/scissors/image_0014.jpg,scissors,scissors,True
+main,Shape+Texture,SVM,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+main,Shape+Texture,SVM,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+main,Shape+Texture,SVM,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+main,Shape+Texture,SVM,15,images/class_4/l4nr004.tif,leaf,leaf,True
+main,Shape+Texture,SVM,16,images/class_4/l4nr005.tif,leaf,leaf,True
+main,Shape+Texture,SVM,19,images/class_4/l4nr008.tif,leaf,leaf,True
+main,Shape+Texture,SVM,22,images/class_4/l4nr011.tif,leaf,leaf,True
+main,Shape+Texture,SVM,23,images/class_4/l4nr012.tif,leaf,leaf,True
+main,Shape+Texture,SVM,32,images/watch/image_0001.jpg,watch,watch,True
+main,Shape+Texture,SVM,44,images/watch/image_0013.jpg,watch,watch,True
+main,Shape+Texture,SVM,46,images/watch/image_0015.jpg,watch,watch,True
+main,Shape+Texture,SVM,49,images/watch/image_0018.jpg,watch,watch,True
+main,Shape+Texture,SVM,51,images/watch/image_0020.jpg,watch,watch,True
+main,Shape+Texture,SVM,55,images/scissors/image_0004.jpg,scissors,scissors,True
+main,Shape+Texture,SVM,56,images/scissors/image_0005.jpg,scissors,scissors,True
+main,Shape+Texture,SVM,61,images/scissors/image_0011.jpg,scissors,scissors,True
+main,Shape+Texture,SVM,63,images/scissors/image_0013.jpg,scissors,scissors,True
+main,Shape+Texture,SVM,64,images/scissors/image_0014.jpg,scissors,scissors,True
+main,LBP-full,kNN,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+main,LBP-full,kNN,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+main,LBP-full,kNN,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+main,LBP-full,kNN,15,images/class_4/l4nr004.tif,leaf,leaf,True
+main,LBP-full,kNN,16,images/class_4/l4nr005.tif,leaf,leaf,True
+main,LBP-full,kNN,19,images/class_4/l4nr008.tif,leaf,leaf,True
+main,LBP-full,kNN,22,images/class_4/l4nr011.tif,leaf,leaf,True
+main,LBP-full,kNN,23,images/class_4/l4nr012.tif,leaf,leaf,True
+main,LBP-full,kNN,32,images/watch/image_0001.jpg,watch,scissors,False
+main,LBP-full,kNN,44,images/watch/image_0013.jpg,watch,watch,True
+main,LBP-full,kNN,46,images/watch/image_0015.jpg,watch,watch,True
+main,LBP-full,kNN,49,images/watch/image_0018.jpg,watch,watch,True
+main,LBP-full,kNN,51,images/watch/image_0020.jpg,watch,watch,True
+main,LBP-full,kNN,55,images/scissors/image_0004.jpg,scissors,packaging_box,False
+main,LBP-full,kNN,56,images/scissors/image_0005.jpg,scissors,packaging_box,False
+main,LBP-full,kNN,61,images/scissors/image_0011.jpg,scissors,scissors,True
+main,LBP-full,kNN,63,images/scissors/image_0013.jpg,scissors,scissors,True
+main,LBP-full,kNN,64,images/scissors/image_0014.jpg,scissors,packaging_box,False
+main,LBP-full,SVM,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+main,LBP-full,SVM,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+main,LBP-full,SVM,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+main,LBP-full,SVM,15,images/class_4/l4nr004.tif,leaf,leaf,True
+main,LBP-full,SVM,16,images/class_4/l4nr005.tif,leaf,leaf,True
+main,LBP-full,SVM,19,images/class_4/l4nr008.tif,leaf,leaf,True
+main,LBP-full,SVM,22,images/class_4/l4nr011.tif,leaf,leaf,True
+main,LBP-full,SVM,23,images/class_4/l4nr012.tif,leaf,leaf,True
+main,LBP-full,SVM,32,images/watch/image_0001.jpg,watch,packaging_box,False
+main,LBP-full,SVM,44,images/watch/image_0013.jpg,watch,watch,True
+main,LBP-full,SVM,46,images/watch/image_0015.jpg,watch,watch,True
+main,LBP-full,SVM,49,images/watch/image_0018.jpg,watch,watch,True
+main,LBP-full,SVM,51,images/watch/image_0020.jpg,watch,scissors,False
+main,LBP-full,SVM,55,images/scissors/image_0004.jpg,scissors,packaging_box,False
+main,LBP-full,SVM,56,images/scissors/image_0005.jpg,scissors,packaging_box,False
+main,LBP-full,SVM,61,images/scissors/image_0011.jpg,scissors,scissors,True
+main,LBP-full,SVM,63,images/scissors/image_0013.jpg,scissors,scissors,True
+main,LBP-full,SVM,64,images/scissors/image_0014.jpg,scissors,packaging_box,False
+main,GLCM-full,kNN,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+main,GLCM-full,kNN,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+main,GLCM-full,kNN,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+main,GLCM-full,kNN,15,images/class_4/l4nr004.tif,leaf,leaf,True
+main,GLCM-full,kNN,16,images/class_4/l4nr005.tif,leaf,leaf,True
+main,GLCM-full,kNN,19,images/class_4/l4nr008.tif,leaf,leaf,True
+main,GLCM-full,kNN,22,images/class_4/l4nr011.tif,leaf,leaf,True
+main,GLCM-full,kNN,23,images/class_4/l4nr012.tif,leaf,leaf,True
+main,GLCM-full,kNN,32,images/watch/image_0001.jpg,watch,watch,True
+main,GLCM-full,kNN,44,images/watch/image_0013.jpg,watch,scissors,False
+main,GLCM-full,kNN,46,images/watch/image_0015.jpg,watch,watch,True
+main,GLCM-full,kNN,49,images/watch/image_0018.jpg,watch,watch,True
+main,GLCM-full,kNN,51,images/watch/image_0020.jpg,watch,watch,True
+main,GLCM-full,kNN,55,images/scissors/image_0004.jpg,scissors,packaging_box,False
+main,GLCM-full,kNN,56,images/scissors/image_0005.jpg,scissors,watch,False
+main,GLCM-full,kNN,61,images/scissors/image_0011.jpg,scissors,watch,False
+main,GLCM-full,kNN,63,images/scissors/image_0013.jpg,scissors,scissors,True
+main,GLCM-full,kNN,64,images/scissors/image_0014.jpg,scissors,packaging_box,False
+main,GLCM-full,SVM,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+main,GLCM-full,SVM,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+main,GLCM-full,SVM,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+main,GLCM-full,SVM,15,images/class_4/l4nr004.tif,leaf,leaf,True
+main,GLCM-full,SVM,16,images/class_4/l4nr005.tif,leaf,leaf,True
+main,GLCM-full,SVM,19,images/class_4/l4nr008.tif,leaf,leaf,True
+main,GLCM-full,SVM,22,images/class_4/l4nr011.tif,leaf,leaf,True
+main,GLCM-full,SVM,23,images/class_4/l4nr012.tif,leaf,leaf,True
+main,GLCM-full,SVM,32,images/watch/image_0001.jpg,watch,packaging_box,False
+main,GLCM-full,SVM,44,images/watch/image_0013.jpg,watch,scissors,False
+main,GLCM-full,SVM,46,images/watch/image_0015.jpg,watch,watch,True
+main,GLCM-full,SVM,49,images/watch/image_0018.jpg,watch,watch,True
+main,GLCM-full,SVM,51,images/watch/image_0020.jpg,watch,watch,True
+main,GLCM-full,SVM,55,images/scissors/image_0004.jpg,scissors,packaging_box,False
+main,GLCM-full,SVM,56,images/scissors/image_0005.jpg,scissors,watch,False
+main,GLCM-full,SVM,61,images/scissors/image_0011.jpg,scissors,watch,False
+main,GLCM-full,SVM,63,images/scissors/image_0013.jpg,scissors,scissors,True
+main,GLCM-full,SVM,64,images/scissors/image_0014.jpg,scissors,packaging_box,False
+main,Texture-full,kNN,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+main,Texture-full,kNN,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+main,Texture-full,kNN,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+main,Texture-full,kNN,15,images/class_4/l4nr004.tif,leaf,leaf,True
+main,Texture-full,kNN,16,images/class_4/l4nr005.tif,leaf,leaf,True
+main,Texture-full,kNN,19,images/class_4/l4nr008.tif,leaf,leaf,True
+main,Texture-full,kNN,22,images/class_4/l4nr011.tif,leaf,leaf,True
+main,Texture-full,kNN,23,images/class_4/l4nr012.tif,leaf,leaf,True
+main,Texture-full,kNN,32,images/watch/image_0001.jpg,watch,scissors,False
+main,Texture-full,kNN,44,images/watch/image_0013.jpg,watch,scissors,False
+main,Texture-full,kNN,46,images/watch/image_0015.jpg,watch,watch,True
+main,Texture-full,kNN,49,images/watch/image_0018.jpg,watch,watch,True
+main,Texture-full,kNN,51,images/watch/image_0020.jpg,watch,watch,True
+main,Texture-full,kNN,55,images/scissors/image_0004.jpg,scissors,packaging_box,False
+main,Texture-full,kNN,56,images/scissors/image_0005.jpg,scissors,watch,False
+main,Texture-full,kNN,61,images/scissors/image_0011.jpg,scissors,watch,False
+main,Texture-full,kNN,63,images/scissors/image_0013.jpg,scissors,scissors,True
+main,Texture-full,kNN,64,images/scissors/image_0014.jpg,scissors,packaging_box,False
+main,Texture-full,SVM,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+main,Texture-full,SVM,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+main,Texture-full,SVM,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+main,Texture-full,SVM,15,images/class_4/l4nr004.tif,leaf,leaf,True
+main,Texture-full,SVM,16,images/class_4/l4nr005.tif,leaf,leaf,True
+main,Texture-full,SVM,19,images/class_4/l4nr008.tif,leaf,leaf,True
+main,Texture-full,SVM,22,images/class_4/l4nr011.tif,leaf,leaf,True
+main,Texture-full,SVM,23,images/class_4/l4nr012.tif,leaf,leaf,True
+main,Texture-full,SVM,32,images/watch/image_0001.jpg,watch,scissors,False
+main,Texture-full,SVM,44,images/watch/image_0013.jpg,watch,scissors,False
+main,Texture-full,SVM,46,images/watch/image_0015.jpg,watch,watch,True
+main,Texture-full,SVM,49,images/watch/image_0018.jpg,watch,watch,True
+main,Texture-full,SVM,51,images/watch/image_0020.jpg,watch,watch,True
+main,Texture-full,SVM,55,images/scissors/image_0004.jpg,scissors,packaging_box,False
+main,Texture-full,SVM,56,images/scissors/image_0005.jpg,scissors,watch,False
+main,Texture-full,SVM,61,images/scissors/image_0011.jpg,scissors,watch,False
+main,Texture-full,SVM,63,images/scissors/image_0013.jpg,scissors,scissors,True
+main,Texture-full,SVM,64,images/scissors/image_0014.jpg,scissors,packaging_box,False
+main,Shape+Texture-full,kNN,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+main,Shape+Texture-full,kNN,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+main,Shape+Texture-full,kNN,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+main,Shape+Texture-full,kNN,15,images/class_4/l4nr004.tif,leaf,leaf,True
+main,Shape+Texture-full,kNN,16,images/class_4/l4nr005.tif,leaf,leaf,True
+main,Shape+Texture-full,kNN,19,images/class_4/l4nr008.tif,leaf,leaf,True
+main,Shape+Texture-full,kNN,22,images/class_4/l4nr011.tif,leaf,leaf,True
+main,Shape+Texture-full,kNN,23,images/class_4/l4nr012.tif,leaf,leaf,True
+main,Shape+Texture-full,kNN,32,images/watch/image_0001.jpg,watch,watch,True
+main,Shape+Texture-full,kNN,44,images/watch/image_0013.jpg,watch,watch,True
+main,Shape+Texture-full,kNN,46,images/watch/image_0015.jpg,watch,watch,True
+main,Shape+Texture-full,kNN,49,images/watch/image_0018.jpg,watch,watch,True
+main,Shape+Texture-full,kNN,51,images/watch/image_0020.jpg,watch,watch,True
+main,Shape+Texture-full,kNN,55,images/scissors/image_0004.jpg,scissors,scissors,True
+main,Shape+Texture-full,kNN,56,images/scissors/image_0005.jpg,scissors,watch,False
+main,Shape+Texture-full,kNN,61,images/scissors/image_0011.jpg,scissors,watch,False
+main,Shape+Texture-full,kNN,63,images/scissors/image_0013.jpg,scissors,scissors,True
+main,Shape+Texture-full,kNN,64,images/scissors/image_0014.jpg,scissors,scissors,True
+main,Shape+Texture-full,SVM,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+main,Shape+Texture-full,SVM,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+main,Shape+Texture-full,SVM,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+main,Shape+Texture-full,SVM,15,images/class_4/l4nr004.tif,leaf,leaf,True
+main,Shape+Texture-full,SVM,16,images/class_4/l4nr005.tif,leaf,leaf,True
+main,Shape+Texture-full,SVM,19,images/class_4/l4nr008.tif,leaf,leaf,True
+main,Shape+Texture-full,SVM,22,images/class_4/l4nr011.tif,leaf,leaf,True
+main,Shape+Texture-full,SVM,23,images/class_4/l4nr012.tif,leaf,leaf,True
+main,Shape+Texture-full,SVM,32,images/watch/image_0001.jpg,watch,watch,True
+main,Shape+Texture-full,SVM,44,images/watch/image_0013.jpg,watch,watch,True
+main,Shape+Texture-full,SVM,46,images/watch/image_0015.jpg,watch,watch,True
+main,Shape+Texture-full,SVM,49,images/watch/image_0018.jpg,watch,watch,True
+main,Shape+Texture-full,SVM,51,images/watch/image_0020.jpg,watch,watch,True
+main,Shape+Texture-full,SVM,55,images/scissors/image_0004.jpg,scissors,scissors,True
+main,Shape+Texture-full,SVM,56,images/scissors/image_0005.jpg,scissors,watch,False
+main,Shape+Texture-full,SVM,61,images/scissors/image_0011.jpg,scissors,watch,False
+main,Shape+Texture-full,SVM,63,images/scissors/image_0013.jpg,scissors,scissors,True
+main,Shape+Texture-full,SVM,64,images/scissors/image_0014.jpg,scissors,scissors,True
+pca,Shape-only,PCA2+SVM,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+pca,Shape-only,PCA2+SVM,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+pca,Shape-only,PCA2+SVM,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+pca,Shape-only,PCA2+SVM,15,images/class_4/l4nr004.tif,leaf,leaf,True
+pca,Shape-only,PCA2+SVM,16,images/class_4/l4nr005.tif,leaf,leaf,True
+pca,Shape-only,PCA2+SVM,19,images/class_4/l4nr008.tif,leaf,leaf,True
+pca,Shape-only,PCA2+SVM,22,images/class_4/l4nr011.tif,leaf,leaf,True
+pca,Shape-only,PCA2+SVM,23,images/class_4/l4nr012.tif,leaf,leaf,True
+pca,Shape-only,PCA2+SVM,32,images/watch/image_0001.jpg,watch,watch,True
+pca,Shape-only,PCA2+SVM,44,images/watch/image_0013.jpg,watch,watch,True
+pca,Shape-only,PCA2+SVM,46,images/watch/image_0015.jpg,watch,watch,True
+pca,Shape-only,PCA2+SVM,49,images/watch/image_0018.jpg,watch,watch,True
+pca,Shape-only,PCA2+SVM,51,images/watch/image_0020.jpg,watch,watch,True
+pca,Shape-only,PCA2+SVM,55,images/scissors/image_0004.jpg,scissors,scissors,True
+pca,Shape-only,PCA2+SVM,56,images/scissors/image_0005.jpg,scissors,scissors,True
+pca,Shape-only,PCA2+SVM,61,images/scissors/image_0011.jpg,scissors,scissors,True
+pca,Shape-only,PCA2+SVM,63,images/scissors/image_0013.jpg,scissors,scissors,True
+pca,Shape-only,PCA2+SVM,64,images/scissors/image_0014.jpg,scissors,scissors,True
+pca,Texture-only,PCA2+SVM,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+pca,Texture-only,PCA2+SVM,7,images/self/packaging box8.jpg,packaging_box,watch,False
+pca,Texture-only,PCA2+SVM,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+pca,Texture-only,PCA2+SVM,15,images/class_4/l4nr004.tif,leaf,leaf,True
+pca,Texture-only,PCA2+SVM,16,images/class_4/l4nr005.tif,leaf,leaf,True
+pca,Texture-only,PCA2+SVM,19,images/class_4/l4nr008.tif,leaf,leaf,True
+pca,Texture-only,PCA2+SVM,22,images/class_4/l4nr011.tif,leaf,leaf,True
+pca,Texture-only,PCA2+SVM,23,images/class_4/l4nr012.tif,leaf,leaf,True
+pca,Texture-only,PCA2+SVM,32,images/watch/image_0001.jpg,watch,watch,True
+pca,Texture-only,PCA2+SVM,44,images/watch/image_0013.jpg,watch,watch,True
+pca,Texture-only,PCA2+SVM,46,images/watch/image_0015.jpg,watch,watch,True
+pca,Texture-only,PCA2+SVM,49,images/watch/image_0018.jpg,watch,watch,True
+pca,Texture-only,PCA2+SVM,51,images/watch/image_0020.jpg,watch,watch,True
+pca,Texture-only,PCA2+SVM,55,images/scissors/image_0004.jpg,scissors,packaging_box,False
+pca,Texture-only,PCA2+SVM,56,images/scissors/image_0005.jpg,scissors,watch,False
+pca,Texture-only,PCA2+SVM,61,images/scissors/image_0011.jpg,scissors,watch,False
+pca,Texture-only,PCA2+SVM,63,images/scissors/image_0013.jpg,scissors,scissors,True
+pca,Texture-only,PCA2+SVM,64,images/scissors/image_0014.jpg,scissors,leaf,False
+pca,Shape+Texture,PCA2+SVM,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+pca,Shape+Texture,PCA2+SVM,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+pca,Shape+Texture,PCA2+SVM,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+pca,Shape+Texture,PCA2+SVM,15,images/class_4/l4nr004.tif,leaf,leaf,True
+pca,Shape+Texture,PCA2+SVM,16,images/class_4/l4nr005.tif,leaf,leaf,True
+pca,Shape+Texture,PCA2+SVM,19,images/class_4/l4nr008.tif,leaf,leaf,True
+pca,Shape+Texture,PCA2+SVM,22,images/class_4/l4nr011.tif,leaf,leaf,True
+pca,Shape+Texture,PCA2+SVM,23,images/class_4/l4nr012.tif,leaf,leaf,True
+pca,Shape+Texture,PCA2+SVM,32,images/watch/image_0001.jpg,watch,watch,True
+pca,Shape+Texture,PCA2+SVM,44,images/watch/image_0013.jpg,watch,watch,True
+pca,Shape+Texture,PCA2+SVM,46,images/watch/image_0015.jpg,watch,watch,True
+pca,Shape+Texture,PCA2+SVM,49,images/watch/image_0018.jpg,watch,watch,True
+pca,Shape+Texture,PCA2+SVM,51,images/watch/image_0020.jpg,watch,watch,True
+pca,Shape+Texture,PCA2+SVM,55,images/scissors/image_0004.jpg,scissors,leaf,False
+pca,Shape+Texture,PCA2+SVM,56,images/scissors/image_0005.jpg,scissors,scissors,True
+pca,Shape+Texture,PCA2+SVM,61,images/scissors/image_0011.jpg,scissors,watch,False
+pca,Shape+Texture,PCA2+SVM,63,images/scissors/image_0013.jpg,scissors,scissors,True
+pca,Shape+Texture,PCA2+SVM,64,images/scissors/image_0014.jpg,scissors,leaf,False
+weighted,Shape weight 0.25,kNN,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+weighted,Shape weight 0.25,kNN,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+weighted,Shape weight 0.25,kNN,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+weighted,Shape weight 0.25,kNN,15,images/class_4/l4nr004.tif,leaf,leaf,True
+weighted,Shape weight 0.25,kNN,16,images/class_4/l4nr005.tif,leaf,leaf,True
+weighted,Shape weight 0.25,kNN,19,images/class_4/l4nr008.tif,leaf,leaf,True
+weighted,Shape weight 0.25,kNN,22,images/class_4/l4nr011.tif,leaf,leaf,True
+weighted,Shape weight 0.25,kNN,23,images/class_4/l4nr012.tif,leaf,leaf,True
+weighted,Shape weight 0.25,kNN,32,images/watch/image_0001.jpg,watch,watch,True
+weighted,Shape weight 0.25,kNN,44,images/watch/image_0013.jpg,watch,watch,True
+weighted,Shape weight 0.25,kNN,46,images/watch/image_0015.jpg,watch,watch,True
+weighted,Shape weight 0.25,kNN,49,images/watch/image_0018.jpg,watch,watch,True
+weighted,Shape weight 0.25,kNN,51,images/watch/image_0020.jpg,watch,watch,True
+weighted,Shape weight 0.25,kNN,55,images/scissors/image_0004.jpg,scissors,scissors,True
+weighted,Shape weight 0.25,kNN,56,images/scissors/image_0005.jpg,scissors,scissors,True
+weighted,Shape weight 0.25,kNN,61,images/scissors/image_0011.jpg,scissors,scissors,True
+weighted,Shape weight 0.25,kNN,63,images/scissors/image_0013.jpg,scissors,scissors,True
+weighted,Shape weight 0.25,kNN,64,images/scissors/image_0014.jpg,scissors,scissors,True
+weighted,Shape weight 0.25,SVM,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+weighted,Shape weight 0.25,SVM,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+weighted,Shape weight 0.25,SVM,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+weighted,Shape weight 0.25,SVM,15,images/class_4/l4nr004.tif,leaf,leaf,True
+weighted,Shape weight 0.25,SVM,16,images/class_4/l4nr005.tif,leaf,leaf,True
+weighted,Shape weight 0.25,SVM,19,images/class_4/l4nr008.tif,leaf,leaf,True
+weighted,Shape weight 0.25,SVM,22,images/class_4/l4nr011.tif,leaf,leaf,True
+weighted,Shape weight 0.25,SVM,23,images/class_4/l4nr012.tif,leaf,leaf,True
+weighted,Shape weight 0.25,SVM,32,images/watch/image_0001.jpg,watch,watch,True
+weighted,Shape weight 0.25,SVM,44,images/watch/image_0013.jpg,watch,watch,True
+weighted,Shape weight 0.25,SVM,46,images/watch/image_0015.jpg,watch,watch,True
+weighted,Shape weight 0.25,SVM,49,images/watch/image_0018.jpg,watch,watch,True
+weighted,Shape weight 0.25,SVM,51,images/watch/image_0020.jpg,watch,watch,True
+weighted,Shape weight 0.25,SVM,55,images/scissors/image_0004.jpg,scissors,scissors,True
+weighted,Shape weight 0.25,SVM,56,images/scissors/image_0005.jpg,scissors,scissors,True
+weighted,Shape weight 0.25,SVM,61,images/scissors/image_0011.jpg,scissors,scissors,True
+weighted,Shape weight 0.25,SVM,63,images/scissors/image_0013.jpg,scissors,scissors,True
+weighted,Shape weight 0.25,SVM,64,images/scissors/image_0014.jpg,scissors,scissors,True
+weighted,Shape weight 0.50,kNN,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+weighted,Shape weight 0.50,kNN,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+weighted,Shape weight 0.50,kNN,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+weighted,Shape weight 0.50,kNN,15,images/class_4/l4nr004.tif,leaf,leaf,True
+weighted,Shape weight 0.50,kNN,16,images/class_4/l4nr005.tif,leaf,leaf,True
+weighted,Shape weight 0.50,kNN,19,images/class_4/l4nr008.tif,leaf,leaf,True
+weighted,Shape weight 0.50,kNN,22,images/class_4/l4nr011.tif,leaf,leaf,True
+weighted,Shape weight 0.50,kNN,23,images/class_4/l4nr012.tif,leaf,leaf,True
+weighted,Shape weight 0.50,kNN,32,images/watch/image_0001.jpg,watch,watch,True
+weighted,Shape weight 0.50,kNN,44,images/watch/image_0013.jpg,watch,watch,True
+weighted,Shape weight 0.50,kNN,46,images/watch/image_0015.jpg,watch,watch,True
+weighted,Shape weight 0.50,kNN,49,images/watch/image_0018.jpg,watch,watch,True
+weighted,Shape weight 0.50,kNN,51,images/watch/image_0020.jpg,watch,watch,True
+weighted,Shape weight 0.50,kNN,55,images/scissors/image_0004.jpg,scissors,scissors,True
+weighted,Shape weight 0.50,kNN,56,images/scissors/image_0005.jpg,scissors,scissors,True
+weighted,Shape weight 0.50,kNN,61,images/scissors/image_0011.jpg,scissors,scissors,True
+weighted,Shape weight 0.50,kNN,63,images/scissors/image_0013.jpg,scissors,scissors,True
+weighted,Shape weight 0.50,kNN,64,images/scissors/image_0014.jpg,scissors,scissors,True
+weighted,Shape weight 0.50,SVM,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+weighted,Shape weight 0.50,SVM,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+weighted,Shape weight 0.50,SVM,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+weighted,Shape weight 0.50,SVM,15,images/class_4/l4nr004.tif,leaf,leaf,True
+weighted,Shape weight 0.50,SVM,16,images/class_4/l4nr005.tif,leaf,leaf,True
+weighted,Shape weight 0.50,SVM,19,images/class_4/l4nr008.tif,leaf,leaf,True
+weighted,Shape weight 0.50,SVM,22,images/class_4/l4nr011.tif,leaf,leaf,True
+weighted,Shape weight 0.50,SVM,23,images/class_4/l4nr012.tif,leaf,leaf,True
+weighted,Shape weight 0.50,SVM,32,images/watch/image_0001.jpg,watch,watch,True
+weighted,Shape weight 0.50,SVM,44,images/watch/image_0013.jpg,watch,watch,True
+weighted,Shape weight 0.50,SVM,46,images/watch/image_0015.jpg,watch,watch,True
+weighted,Shape weight 0.50,SVM,49,images/watch/image_0018.jpg,watch,watch,True
+weighted,Shape weight 0.50,SVM,51,images/watch/image_0020.jpg,watch,watch,True
+weighted,Shape weight 0.50,SVM,55,images/scissors/image_0004.jpg,scissors,scissors,True
+weighted,Shape weight 0.50,SVM,56,images/scissors/image_0005.jpg,scissors,scissors,True
+weighted,Shape weight 0.50,SVM,61,images/scissors/image_0011.jpg,scissors,scissors,True
+weighted,Shape weight 0.50,SVM,63,images/scissors/image_0013.jpg,scissors,scissors,True
+weighted,Shape weight 0.50,SVM,64,images/scissors/image_0014.jpg,scissors,scissors,True
+weighted,Shape weight 0.75,kNN,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+weighted,Shape weight 0.75,kNN,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+weighted,Shape weight 0.75,kNN,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+weighted,Shape weight 0.75,kNN,15,images/class_4/l4nr004.tif,leaf,leaf,True
+weighted,Shape weight 0.75,kNN,16,images/class_4/l4nr005.tif,leaf,leaf,True
+weighted,Shape weight 0.75,kNN,19,images/class_4/l4nr008.tif,leaf,leaf,True
+weighted,Shape weight 0.75,kNN,22,images/class_4/l4nr011.tif,leaf,leaf,True
+weighted,Shape weight 0.75,kNN,23,images/class_4/l4nr012.tif,leaf,leaf,True
+weighted,Shape weight 0.75,kNN,32,images/watch/image_0001.jpg,watch,watch,True
+weighted,Shape weight 0.75,kNN,44,images/watch/image_0013.jpg,watch,watch,True
+weighted,Shape weight 0.75,kNN,46,images/watch/image_0015.jpg,watch,watch,True
+weighted,Shape weight 0.75,kNN,49,images/watch/image_0018.jpg,watch,watch,True
+weighted,Shape weight 0.75,kNN,51,images/watch/image_0020.jpg,watch,watch,True
+weighted,Shape weight 0.75,kNN,55,images/scissors/image_0004.jpg,scissors,scissors,True
+weighted,Shape weight 0.75,kNN,56,images/scissors/image_0005.jpg,scissors,scissors,True
+weighted,Shape weight 0.75,kNN,61,images/scissors/image_0011.jpg,scissors,scissors,True
+weighted,Shape weight 0.75,kNN,63,images/scissors/image_0013.jpg,scissors,scissors,True
+weighted,Shape weight 0.75,kNN,64,images/scissors/image_0014.jpg,scissors,scissors,True
+weighted,Shape weight 0.75,SVM,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+weighted,Shape weight 0.75,SVM,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+weighted,Shape weight 0.75,SVM,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+weighted,Shape weight 0.75,SVM,15,images/class_4/l4nr004.tif,leaf,leaf,True
+weighted,Shape weight 0.75,SVM,16,images/class_4/l4nr005.tif,leaf,leaf,True
+weighted,Shape weight 0.75,SVM,19,images/class_4/l4nr008.tif,leaf,leaf,True
+weighted,Shape weight 0.75,SVM,22,images/class_4/l4nr011.tif,leaf,leaf,True
+weighted,Shape weight 0.75,SVM,23,images/class_4/l4nr012.tif,leaf,leaf,True
+weighted,Shape weight 0.75,SVM,32,images/watch/image_0001.jpg,watch,watch,True
+weighted,Shape weight 0.75,SVM,44,images/watch/image_0013.jpg,watch,watch,True
+weighted,Shape weight 0.75,SVM,46,images/watch/image_0015.jpg,watch,watch,True
+weighted,Shape weight 0.75,SVM,49,images/watch/image_0018.jpg,watch,watch,True
+weighted,Shape weight 0.75,SVM,51,images/watch/image_0020.jpg,watch,watch,True
+weighted,Shape weight 0.75,SVM,55,images/scissors/image_0004.jpg,scissors,scissors,True
+weighted,Shape weight 0.75,SVM,56,images/scissors/image_0005.jpg,scissors,scissors,True
+weighted,Shape weight 0.75,SVM,61,images/scissors/image_0011.jpg,scissors,scissors,True
+weighted,Shape weight 0.75,SVM,63,images/scissors/image_0013.jpg,scissors,scissors,True
+weighted,Shape weight 0.75,SVM,64,images/scissors/image_0014.jpg,scissors,scissors,True
+fourier,Shape-baseline,kNN,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+fourier,Shape-baseline,kNN,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+fourier,Shape-baseline,kNN,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+fourier,Shape-baseline,kNN,15,images/class_4/l4nr004.tif,leaf,leaf,True
+fourier,Shape-baseline,kNN,16,images/class_4/l4nr005.tif,leaf,leaf,True
+fourier,Shape-baseline,kNN,19,images/class_4/l4nr008.tif,leaf,leaf,True
+fourier,Shape-baseline,kNN,22,images/class_4/l4nr011.tif,leaf,leaf,True
+fourier,Shape-baseline,kNN,23,images/class_4/l4nr012.tif,leaf,leaf,True
+fourier,Shape-baseline,kNN,32,images/watch/image_0001.jpg,watch,watch,True
+fourier,Shape-baseline,kNN,44,images/watch/image_0013.jpg,watch,watch,True
+fourier,Shape-baseline,kNN,46,images/watch/image_0015.jpg,watch,watch,True
+fourier,Shape-baseline,kNN,49,images/watch/image_0018.jpg,watch,watch,True
+fourier,Shape-baseline,kNN,51,images/watch/image_0020.jpg,watch,watch,True
+fourier,Shape-baseline,kNN,55,images/scissors/image_0004.jpg,scissors,scissors,True
+fourier,Shape-baseline,kNN,56,images/scissors/image_0005.jpg,scissors,scissors,True
+fourier,Shape-baseline,kNN,61,images/scissors/image_0011.jpg,scissors,scissors,True
+fourier,Shape-baseline,kNN,63,images/scissors/image_0013.jpg,scissors,scissors,True
+fourier,Shape-baseline,kNN,64,images/scissors/image_0014.jpg,scissors,scissors,True
+fourier,Shape-baseline,SVM,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+fourier,Shape-baseline,SVM,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+fourier,Shape-baseline,SVM,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+fourier,Shape-baseline,SVM,15,images/class_4/l4nr004.tif,leaf,leaf,True
+fourier,Shape-baseline,SVM,16,images/class_4/l4nr005.tif,leaf,leaf,True
+fourier,Shape-baseline,SVM,19,images/class_4/l4nr008.tif,leaf,leaf,True
+fourier,Shape-baseline,SVM,22,images/class_4/l4nr011.tif,leaf,leaf,True
+fourier,Shape-baseline,SVM,23,images/class_4/l4nr012.tif,leaf,leaf,True
+fourier,Shape-baseline,SVM,32,images/watch/image_0001.jpg,watch,watch,True
+fourier,Shape-baseline,SVM,44,images/watch/image_0013.jpg,watch,watch,True
+fourier,Shape-baseline,SVM,46,images/watch/image_0015.jpg,watch,watch,True
+fourier,Shape-baseline,SVM,49,images/watch/image_0018.jpg,watch,watch,True
+fourier,Shape-baseline,SVM,51,images/watch/image_0020.jpg,watch,watch,True
+fourier,Shape-baseline,SVM,55,images/scissors/image_0004.jpg,scissors,scissors,True
+fourier,Shape-baseline,SVM,56,images/scissors/image_0005.jpg,scissors,scissors,True
+fourier,Shape-baseline,SVM,61,images/scissors/image_0011.jpg,scissors,scissors,True
+fourier,Shape-baseline,SVM,63,images/scissors/image_0013.jpg,scissors,scissors,True
+fourier,Shape-baseline,SVM,64,images/scissors/image_0014.jpg,scissors,scissors,True
+fourier,Fourier-8,kNN,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+fourier,Fourier-8,kNN,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+fourier,Fourier-8,kNN,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+fourier,Fourier-8,kNN,15,images/class_4/l4nr004.tif,leaf,leaf,True
+fourier,Fourier-8,kNN,16,images/class_4/l4nr005.tif,leaf,leaf,True
+fourier,Fourier-8,kNN,19,images/class_4/l4nr008.tif,leaf,leaf,True
+fourier,Fourier-8,kNN,22,images/class_4/l4nr011.tif,leaf,leaf,True
+fourier,Fourier-8,kNN,23,images/class_4/l4nr012.tif,leaf,leaf,True
+fourier,Fourier-8,kNN,32,images/watch/image_0001.jpg,watch,watch,True
+fourier,Fourier-8,kNN,44,images/watch/image_0013.jpg,watch,watch,True
+fourier,Fourier-8,kNN,46,images/watch/image_0015.jpg,watch,watch,True
+fourier,Fourier-8,kNN,49,images/watch/image_0018.jpg,watch,watch,True
+fourier,Fourier-8,kNN,51,images/watch/image_0020.jpg,watch,watch,True
+fourier,Fourier-8,kNN,55,images/scissors/image_0004.jpg,scissors,scissors,True
+fourier,Fourier-8,kNN,56,images/scissors/image_0005.jpg,scissors,scissors,True
+fourier,Fourier-8,kNN,61,images/scissors/image_0011.jpg,scissors,scissors,True
+fourier,Fourier-8,kNN,63,images/scissors/image_0013.jpg,scissors,scissors,True
+fourier,Fourier-8,kNN,64,images/scissors/image_0014.jpg,scissors,scissors,True
+fourier,Fourier-8,SVM,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+fourier,Fourier-8,SVM,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+fourier,Fourier-8,SVM,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+fourier,Fourier-8,SVM,15,images/class_4/l4nr004.tif,leaf,leaf,True
+fourier,Fourier-8,SVM,16,images/class_4/l4nr005.tif,leaf,leaf,True
+fourier,Fourier-8,SVM,19,images/class_4/l4nr008.tif,leaf,leaf,True
+fourier,Fourier-8,SVM,22,images/class_4/l4nr011.tif,leaf,leaf,True
+fourier,Fourier-8,SVM,23,images/class_4/l4nr012.tif,leaf,leaf,True
+fourier,Fourier-8,SVM,32,images/watch/image_0001.jpg,watch,watch,True
+fourier,Fourier-8,SVM,44,images/watch/image_0013.jpg,watch,watch,True
+fourier,Fourier-8,SVM,46,images/watch/image_0015.jpg,watch,watch,True
+fourier,Fourier-8,SVM,49,images/watch/image_0018.jpg,watch,watch,True
+fourier,Fourier-8,SVM,51,images/watch/image_0020.jpg,watch,watch,True
+fourier,Fourier-8,SVM,55,images/scissors/image_0004.jpg,scissors,scissors,True
+fourier,Fourier-8,SVM,56,images/scissors/image_0005.jpg,scissors,scissors,True
+fourier,Fourier-8,SVM,61,images/scissors/image_0011.jpg,scissors,scissors,True
+fourier,Fourier-8,SVM,63,images/scissors/image_0013.jpg,scissors,scissors,True
+fourier,Fourier-8,SVM,64,images/scissors/image_0014.jpg,scissors,scissors,True
+fourier,Fourier-16,kNN,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+fourier,Fourier-16,kNN,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+fourier,Fourier-16,kNN,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+fourier,Fourier-16,kNN,15,images/class_4/l4nr004.tif,leaf,leaf,True
+fourier,Fourier-16,kNN,16,images/class_4/l4nr005.tif,leaf,leaf,True
+fourier,Fourier-16,kNN,19,images/class_4/l4nr008.tif,leaf,leaf,True
+fourier,Fourier-16,kNN,22,images/class_4/l4nr011.tif,leaf,leaf,True
+fourier,Fourier-16,kNN,23,images/class_4/l4nr012.tif,leaf,leaf,True
+fourier,Fourier-16,kNN,32,images/watch/image_0001.jpg,watch,watch,True
+fourier,Fourier-16,kNN,44,images/watch/image_0013.jpg,watch,watch,True
+fourier,Fourier-16,kNN,46,images/watch/image_0015.jpg,watch,watch,True
+fourier,Fourier-16,kNN,49,images/watch/image_0018.jpg,watch,watch,True
+fourier,Fourier-16,kNN,51,images/watch/image_0020.jpg,watch,watch,True
+fourier,Fourier-16,kNN,55,images/scissors/image_0004.jpg,scissors,scissors,True
+fourier,Fourier-16,kNN,56,images/scissors/image_0005.jpg,scissors,scissors,True
+fourier,Fourier-16,kNN,61,images/scissors/image_0011.jpg,scissors,scissors,True
+fourier,Fourier-16,kNN,63,images/scissors/image_0013.jpg,scissors,scissors,True
+fourier,Fourier-16,kNN,64,images/scissors/image_0014.jpg,scissors,scissors,True
+fourier,Fourier-16,SVM,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+fourier,Fourier-16,SVM,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+fourier,Fourier-16,SVM,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+fourier,Fourier-16,SVM,15,images/class_4/l4nr004.tif,leaf,leaf,True
+fourier,Fourier-16,SVM,16,images/class_4/l4nr005.tif,leaf,leaf,True
+fourier,Fourier-16,SVM,19,images/class_4/l4nr008.tif,leaf,leaf,True
+fourier,Fourier-16,SVM,22,images/class_4/l4nr011.tif,leaf,leaf,True
+fourier,Fourier-16,SVM,23,images/class_4/l4nr012.tif,leaf,leaf,True
+fourier,Fourier-16,SVM,32,images/watch/image_0001.jpg,watch,leaf,False
+fourier,Fourier-16,SVM,44,images/watch/image_0013.jpg,watch,watch,True
+fourier,Fourier-16,SVM,46,images/watch/image_0015.jpg,watch,watch,True
+fourier,Fourier-16,SVM,49,images/watch/image_0018.jpg,watch,watch,True
+fourier,Fourier-16,SVM,51,images/watch/image_0020.jpg,watch,watch,True
+fourier,Fourier-16,SVM,55,images/scissors/image_0004.jpg,scissors,scissors,True
+fourier,Fourier-16,SVM,56,images/scissors/image_0005.jpg,scissors,scissors,True
+fourier,Fourier-16,SVM,61,images/scissors/image_0011.jpg,scissors,scissors,True
+fourier,Fourier-16,SVM,63,images/scissors/image_0013.jpg,scissors,scissors,True
+fourier,Fourier-16,SVM,64,images/scissors/image_0014.jpg,scissors,scissors,True
+fourier,Fourier-32,kNN,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+fourier,Fourier-32,kNN,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+fourier,Fourier-32,kNN,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+fourier,Fourier-32,kNN,15,images/class_4/l4nr004.tif,leaf,leaf,True
+fourier,Fourier-32,kNN,16,images/class_4/l4nr005.tif,leaf,leaf,True
+fourier,Fourier-32,kNN,19,images/class_4/l4nr008.tif,leaf,leaf,True
+fourier,Fourier-32,kNN,22,images/class_4/l4nr011.tif,leaf,leaf,True
+fourier,Fourier-32,kNN,23,images/class_4/l4nr012.tif,leaf,leaf,True
+fourier,Fourier-32,kNN,32,images/watch/image_0001.jpg,watch,watch,True
+fourier,Fourier-32,kNN,44,images/watch/image_0013.jpg,watch,watch,True
+fourier,Fourier-32,kNN,46,images/watch/image_0015.jpg,watch,watch,True
+fourier,Fourier-32,kNN,49,images/watch/image_0018.jpg,watch,watch,True
+fourier,Fourier-32,kNN,51,images/watch/image_0020.jpg,watch,watch,True
+fourier,Fourier-32,kNN,55,images/scissors/image_0004.jpg,scissors,scissors,True
+fourier,Fourier-32,kNN,56,images/scissors/image_0005.jpg,scissors,scissors,True
+fourier,Fourier-32,kNN,61,images/scissors/image_0011.jpg,scissors,scissors,True
+fourier,Fourier-32,kNN,63,images/scissors/image_0013.jpg,scissors,scissors,True
+fourier,Fourier-32,kNN,64,images/scissors/image_0014.jpg,scissors,scissors,True
+fourier,Fourier-32,SVM,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+fourier,Fourier-32,SVM,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+fourier,Fourier-32,SVM,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+fourier,Fourier-32,SVM,15,images/class_4/l4nr004.tif,leaf,leaf,True
+fourier,Fourier-32,SVM,16,images/class_4/l4nr005.tif,leaf,leaf,True
+fourier,Fourier-32,SVM,19,images/class_4/l4nr008.tif,leaf,leaf,True
+fourier,Fourier-32,SVM,22,images/class_4/l4nr011.tif,leaf,leaf,True
+fourier,Fourier-32,SVM,23,images/class_4/l4nr012.tif,leaf,leaf,True
+fourier,Fourier-32,SVM,32,images/watch/image_0001.jpg,watch,leaf,False
+fourier,Fourier-32,SVM,44,images/watch/image_0013.jpg,watch,watch,True
+fourier,Fourier-32,SVM,46,images/watch/image_0015.jpg,watch,watch,True
+fourier,Fourier-32,SVM,49,images/watch/image_0018.jpg,watch,watch,True
+fourier,Fourier-32,SVM,51,images/watch/image_0020.jpg,watch,watch,True
+fourier,Fourier-32,SVM,55,images/scissors/image_0004.jpg,scissors,scissors,True
+fourier,Fourier-32,SVM,56,images/scissors/image_0005.jpg,scissors,scissors,True
+fourier,Fourier-32,SVM,61,images/scissors/image_0011.jpg,scissors,scissors,True
+fourier,Fourier-32,SVM,63,images/scissors/image_0013.jpg,scissors,scissors,True
+fourier,Fourier-32,SVM,64,images/scissors/image_0014.jpg,scissors,scissors,True
+color,Shape+Texture,kNN,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+color,Shape+Texture,kNN,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+color,Shape+Texture,kNN,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+color,Shape+Texture,kNN,15,images/class_4/l4nr004.tif,leaf,leaf,True
+color,Shape+Texture,kNN,16,images/class_4/l4nr005.tif,leaf,leaf,True
+color,Shape+Texture,kNN,19,images/class_4/l4nr008.tif,leaf,leaf,True
+color,Shape+Texture,kNN,22,images/class_4/l4nr011.tif,leaf,leaf,True
+color,Shape+Texture,kNN,23,images/class_4/l4nr012.tif,leaf,leaf,True
+color,Shape+Texture,kNN,32,images/watch/image_0001.jpg,watch,watch,True
+color,Shape+Texture,kNN,44,images/watch/image_0013.jpg,watch,watch,True
+color,Shape+Texture,kNN,46,images/watch/image_0015.jpg,watch,watch,True
+color,Shape+Texture,kNN,49,images/watch/image_0018.jpg,watch,watch,True
+color,Shape+Texture,kNN,51,images/watch/image_0020.jpg,watch,watch,True
+color,Shape+Texture,kNN,55,images/scissors/image_0004.jpg,scissors,scissors,True
+color,Shape+Texture,kNN,56,images/scissors/image_0005.jpg,scissors,scissors,True
+color,Shape+Texture,kNN,61,images/scissors/image_0011.jpg,scissors,scissors,True
+color,Shape+Texture,kNN,63,images/scissors/image_0013.jpg,scissors,scissors,True
+color,Shape+Texture,kNN,64,images/scissors/image_0014.jpg,scissors,scissors,True
+color,Shape+Texture,SVM,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+color,Shape+Texture,SVM,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+color,Shape+Texture,SVM,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+color,Shape+Texture,SVM,15,images/class_4/l4nr004.tif,leaf,leaf,True
+color,Shape+Texture,SVM,16,images/class_4/l4nr005.tif,leaf,leaf,True
+color,Shape+Texture,SVM,19,images/class_4/l4nr008.tif,leaf,leaf,True
+color,Shape+Texture,SVM,22,images/class_4/l4nr011.tif,leaf,leaf,True
+color,Shape+Texture,SVM,23,images/class_4/l4nr012.tif,leaf,leaf,True
+color,Shape+Texture,SVM,32,images/watch/image_0001.jpg,watch,watch,True
+color,Shape+Texture,SVM,44,images/watch/image_0013.jpg,watch,watch,True
+color,Shape+Texture,SVM,46,images/watch/image_0015.jpg,watch,watch,True
+color,Shape+Texture,SVM,49,images/watch/image_0018.jpg,watch,watch,True
+color,Shape+Texture,SVM,51,images/watch/image_0020.jpg,watch,watch,True
+color,Shape+Texture,SVM,55,images/scissors/image_0004.jpg,scissors,scissors,True
+color,Shape+Texture,SVM,56,images/scissors/image_0005.jpg,scissors,scissors,True
+color,Shape+Texture,SVM,61,images/scissors/image_0011.jpg,scissors,scissors,True
+color,Shape+Texture,SVM,63,images/scissors/image_0013.jpg,scissors,scissors,True
+color,Shape+Texture,SVM,64,images/scissors/image_0014.jpg,scissors,scissors,True
+color,Color-only,kNN,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+color,Color-only,kNN,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+color,Color-only,kNN,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+color,Color-only,kNN,15,images/class_4/l4nr004.tif,leaf,leaf,True
+color,Color-only,kNN,16,images/class_4/l4nr005.tif,leaf,leaf,True
+color,Color-only,kNN,19,images/class_4/l4nr008.tif,leaf,leaf,True
+color,Color-only,kNN,22,images/class_4/l4nr011.tif,leaf,leaf,True
+color,Color-only,kNN,23,images/class_4/l4nr012.tif,leaf,leaf,True
+color,Color-only,kNN,32,images/watch/image_0001.jpg,watch,watch,True
+color,Color-only,kNN,44,images/watch/image_0013.jpg,watch,scissors,False
+color,Color-only,kNN,46,images/watch/image_0015.jpg,watch,watch,True
+color,Color-only,kNN,49,images/watch/image_0018.jpg,watch,watch,True
+color,Color-only,kNN,51,images/watch/image_0020.jpg,watch,watch,True
+color,Color-only,kNN,55,images/scissors/image_0004.jpg,scissors,packaging_box,False
+color,Color-only,kNN,56,images/scissors/image_0005.jpg,scissors,watch,False
+color,Color-only,kNN,61,images/scissors/image_0011.jpg,scissors,watch,False
+color,Color-only,kNN,63,images/scissors/image_0013.jpg,scissors,watch,False
+color,Color-only,kNN,64,images/scissors/image_0014.jpg,scissors,watch,False
+color,Color-only,SVM,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+color,Color-only,SVM,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+color,Color-only,SVM,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+color,Color-only,SVM,15,images/class_4/l4nr004.tif,leaf,leaf,True
+color,Color-only,SVM,16,images/class_4/l4nr005.tif,leaf,leaf,True
+color,Color-only,SVM,19,images/class_4/l4nr008.tif,leaf,leaf,True
+color,Color-only,SVM,22,images/class_4/l4nr011.tif,leaf,leaf,True
+color,Color-only,SVM,23,images/class_4/l4nr012.tif,leaf,leaf,True
+color,Color-only,SVM,32,images/watch/image_0001.jpg,watch,watch,True
+color,Color-only,SVM,44,images/watch/image_0013.jpg,watch,scissors,False
+color,Color-only,SVM,46,images/watch/image_0015.jpg,watch,scissors,False
+color,Color-only,SVM,49,images/watch/image_0018.jpg,watch,packaging_box,False
+color,Color-only,SVM,51,images/watch/image_0020.jpg,watch,watch,True
+color,Color-only,SVM,55,images/scissors/image_0004.jpg,scissors,watch,False
+color,Color-only,SVM,56,images/scissors/image_0005.jpg,scissors,scissors,True
+color,Color-only,SVM,61,images/scissors/image_0011.jpg,scissors,watch,False
+color,Color-only,SVM,63,images/scissors/image_0013.jpg,scissors,scissors,True
+color,Color-only,SVM,64,images/scissors/image_0014.jpg,scissors,scissors,True
+color,Shape+Color,kNN,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+color,Shape+Color,kNN,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+color,Shape+Color,kNN,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+color,Shape+Color,kNN,15,images/class_4/l4nr004.tif,leaf,leaf,True
+color,Shape+Color,kNN,16,images/class_4/l4nr005.tif,leaf,leaf,True
+color,Shape+Color,kNN,19,images/class_4/l4nr008.tif,leaf,leaf,True
+color,Shape+Color,kNN,22,images/class_4/l4nr011.tif,leaf,leaf,True
+color,Shape+Color,kNN,23,images/class_4/l4nr012.tif,leaf,leaf,True
+color,Shape+Color,kNN,32,images/watch/image_0001.jpg,watch,watch,True
+color,Shape+Color,kNN,44,images/watch/image_0013.jpg,watch,watch,True
+color,Shape+Color,kNN,46,images/watch/image_0015.jpg,watch,watch,True
+color,Shape+Color,kNN,49,images/watch/image_0018.jpg,watch,watch,True
+color,Shape+Color,kNN,51,images/watch/image_0020.jpg,watch,watch,True
+color,Shape+Color,kNN,55,images/scissors/image_0004.jpg,scissors,scissors,True
+color,Shape+Color,kNN,56,images/scissors/image_0005.jpg,scissors,scissors,True
+color,Shape+Color,kNN,61,images/scissors/image_0011.jpg,scissors,scissors,True
+color,Shape+Color,kNN,63,images/scissors/image_0013.jpg,scissors,scissors,True
+color,Shape+Color,kNN,64,images/scissors/image_0014.jpg,scissors,scissors,True
+color,Shape+Color,SVM,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+color,Shape+Color,SVM,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+color,Shape+Color,SVM,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+color,Shape+Color,SVM,15,images/class_4/l4nr004.tif,leaf,leaf,True
+color,Shape+Color,SVM,16,images/class_4/l4nr005.tif,leaf,leaf,True
+color,Shape+Color,SVM,19,images/class_4/l4nr008.tif,leaf,leaf,True
+color,Shape+Color,SVM,22,images/class_4/l4nr011.tif,leaf,leaf,True
+color,Shape+Color,SVM,23,images/class_4/l4nr012.tif,leaf,leaf,True
+color,Shape+Color,SVM,32,images/watch/image_0001.jpg,watch,watch,True
+color,Shape+Color,SVM,44,images/watch/image_0013.jpg,watch,watch,True
+color,Shape+Color,SVM,46,images/watch/image_0015.jpg,watch,watch,True
+color,Shape+Color,SVM,49,images/watch/image_0018.jpg,watch,watch,True
+color,Shape+Color,SVM,51,images/watch/image_0020.jpg,watch,watch,True
+color,Shape+Color,SVM,55,images/scissors/image_0004.jpg,scissors,scissors,True
+color,Shape+Color,SVM,56,images/scissors/image_0005.jpg,scissors,scissors,True
+color,Shape+Color,SVM,61,images/scissors/image_0011.jpg,scissors,scissors,True
+color,Shape+Color,SVM,63,images/scissors/image_0013.jpg,scissors,scissors,True
+color,Shape+Color,SVM,64,images/scissors/image_0014.jpg,scissors,scissors,True
+color,Texture+Color,kNN,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+color,Texture+Color,kNN,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+color,Texture+Color,kNN,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+color,Texture+Color,kNN,15,images/class_4/l4nr004.tif,leaf,leaf,True
+color,Texture+Color,kNN,16,images/class_4/l4nr005.tif,leaf,leaf,True
+color,Texture+Color,kNN,19,images/class_4/l4nr008.tif,leaf,leaf,True
+color,Texture+Color,kNN,22,images/class_4/l4nr011.tif,leaf,leaf,True
+color,Texture+Color,kNN,23,images/class_4/l4nr012.tif,leaf,leaf,True
+color,Texture+Color,kNN,32,images/watch/image_0001.jpg,watch,watch,True
+color,Texture+Color,kNN,44,images/watch/image_0013.jpg,watch,watch,True
+color,Texture+Color,kNN,46,images/watch/image_0015.jpg,watch,watch,True
+color,Texture+Color,kNN,49,images/watch/image_0018.jpg,watch,watch,True
+color,Texture+Color,kNN,51,images/watch/image_0020.jpg,watch,watch,True
+color,Texture+Color,kNN,55,images/scissors/image_0004.jpg,scissors,packaging_box,False
+color,Texture+Color,kNN,56,images/scissors/image_0005.jpg,scissors,watch,False
+color,Texture+Color,kNN,61,images/scissors/image_0011.jpg,scissors,scissors,True
+color,Texture+Color,kNN,63,images/scissors/image_0013.jpg,scissors,scissors,True
+color,Texture+Color,kNN,64,images/scissors/image_0014.jpg,scissors,watch,False
+color,Texture+Color,SVM,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+color,Texture+Color,SVM,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+color,Texture+Color,SVM,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+color,Texture+Color,SVM,15,images/class_4/l4nr004.tif,leaf,leaf,True
+color,Texture+Color,SVM,16,images/class_4/l4nr005.tif,leaf,leaf,True
+color,Texture+Color,SVM,19,images/class_4/l4nr008.tif,leaf,leaf,True
+color,Texture+Color,SVM,22,images/class_4/l4nr011.tif,leaf,leaf,True
+color,Texture+Color,SVM,23,images/class_4/l4nr012.tif,leaf,leaf,True
+color,Texture+Color,SVM,32,images/watch/image_0001.jpg,watch,watch,True
+color,Texture+Color,SVM,44,images/watch/image_0013.jpg,watch,watch,True
+color,Texture+Color,SVM,46,images/watch/image_0015.jpg,watch,watch,True
+color,Texture+Color,SVM,49,images/watch/image_0018.jpg,watch,watch,True
+color,Texture+Color,SVM,51,images/watch/image_0020.jpg,watch,watch,True
+color,Texture+Color,SVM,55,images/scissors/image_0004.jpg,scissors,packaging_box,False
+color,Texture+Color,SVM,56,images/scissors/image_0005.jpg,scissors,scissors,True
+color,Texture+Color,SVM,61,images/scissors/image_0011.jpg,scissors,watch,False
+color,Texture+Color,SVM,63,images/scissors/image_0013.jpg,scissors,scissors,True
+color,Texture+Color,SVM,64,images/scissors/image_0014.jpg,scissors,scissors,True
+color,Shape+Texture+Color,kNN,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+color,Shape+Texture+Color,kNN,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+color,Shape+Texture+Color,kNN,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+color,Shape+Texture+Color,kNN,15,images/class_4/l4nr004.tif,leaf,leaf,True
+color,Shape+Texture+Color,kNN,16,images/class_4/l4nr005.tif,leaf,leaf,True
+color,Shape+Texture+Color,kNN,19,images/class_4/l4nr008.tif,leaf,leaf,True
+color,Shape+Texture+Color,kNN,22,images/class_4/l4nr011.tif,leaf,leaf,True
+color,Shape+Texture+Color,kNN,23,images/class_4/l4nr012.tif,leaf,leaf,True
+color,Shape+Texture+Color,kNN,32,images/watch/image_0001.jpg,watch,watch,True
+color,Shape+Texture+Color,kNN,44,images/watch/image_0013.jpg,watch,watch,True
+color,Shape+Texture+Color,kNN,46,images/watch/image_0015.jpg,watch,watch,True
+color,Shape+Texture+Color,kNN,49,images/watch/image_0018.jpg,watch,watch,True
+color,Shape+Texture+Color,kNN,51,images/watch/image_0020.jpg,watch,watch,True
+color,Shape+Texture+Color,kNN,55,images/scissors/image_0004.jpg,scissors,scissors,True
+color,Shape+Texture+Color,kNN,56,images/scissors/image_0005.jpg,scissors,scissors,True
+color,Shape+Texture+Color,kNN,61,images/scissors/image_0011.jpg,scissors,scissors,True
+color,Shape+Texture+Color,kNN,63,images/scissors/image_0013.jpg,scissors,scissors,True
+color,Shape+Texture+Color,kNN,64,images/scissors/image_0014.jpg,scissors,scissors,True
+color,Shape+Texture+Color,SVM,0,images/self/packaging box1.jpg,packaging_box,packaging_box,True
+color,Shape+Texture+Color,SVM,7,images/self/packaging box8.jpg,packaging_box,packaging_box,True
+color,Shape+Texture+Color,SVM,11,images/self/packaging box12.jpg,packaging_box,packaging_box,True
+color,Shape+Texture+Color,SVM,15,images/class_4/l4nr004.tif,leaf,leaf,True
+color,Shape+Texture+Color,SVM,16,images/class_4/l4nr005.tif,leaf,leaf,True
+color,Shape+Texture+Color,SVM,19,images/class_4/l4nr008.tif,leaf,leaf,True
+color,Shape+Texture+Color,SVM,22,images/class_4/l4nr011.tif,leaf,leaf,True
+color,Shape+Texture+Color,SVM,23,images/class_4/l4nr012.tif,leaf,leaf,True
+color,Shape+Texture+Color,SVM,32,images/watch/image_0001.jpg,watch,watch,True
+color,Shape+Texture+Color,SVM,44,images/watch/image_0013.jpg,watch,watch,True
+color,Shape+Texture+Color,SVM,46,images/watch/image_0015.jpg,watch,watch,True
+color,Shape+Texture+Color,SVM,49,images/watch/image_0018.jpg,watch,watch,True
+color,Shape+Texture+Color,SVM,51,images/watch/image_0020.jpg,watch,watch,True
+color,Shape+Texture+Color,SVM,55,images/scissors/image_0004.jpg,scissors,scissors,True
+color,Shape+Texture+Color,SVM,56,images/scissors/image_0005.jpg,scissors,scissors,True
+color,Shape+Texture+Color,SVM,61,images/scissors/image_0011.jpg,scissors,scissors,True
+color,Shape+Texture+Color,SVM,63,images/scissors/image_0013.jpg,scissors,scissors,True
+color,Shape+Texture+Color,SVM,64,images/scissors/image_0014.jpg,scissors,scissors,True

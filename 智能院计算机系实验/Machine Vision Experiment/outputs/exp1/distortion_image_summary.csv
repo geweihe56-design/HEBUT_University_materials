@@ -1,0 +1,4 @@
+﻿distortion_group,filename,n_lines,n_center_lines,n_edge_lines,mean_line_rms_diagonal_pct,max_line_deviation_diagonal_pct
+tile_wall,images/extensions/手机拍摄-瓷砖-广角.jpg,4,0,4,0.12925370982256668,0.8731568691843605
+tile_wall,images/extensions/手机拍摄-瓷砖-正常24mm.jpg,4,0,4,0.01861711348522838,0.1134084070060102
+tile_wall,images/extensions/手机拍摄-瓷砖-正常28mm.jpg,4,0,4,0.021527027144180342,0.10899124838298631

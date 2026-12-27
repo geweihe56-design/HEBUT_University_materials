@@ -1,0 +1,2 @@
+﻿query,scene,source,method,matcher,ratio,min_inliers,min_inlier_ratio,status,found,good_matches,inliers,inlier_ratio,query_keypoints,scene_keypoints,feature_ms,knn_ms,elapsed_ms
+C:\Users\xx\Desktop\Machine Vision Experiment\outputs\exp4\visual_find\self_view\template.png,C:\Users\xx\Desktop\Machine Vision Experiment\data\exp4\images\self\view_scene.jpg,self,SIFT,BF,0.75,8,0.25,ok,True,426,350,0.8215962441314554,1935,908,199.67129999986355,2.406399999927089,763.8605000001917

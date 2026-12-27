@@ -1,0 +1,4 @@
+﻿filename,scene_id,camera,width,height,file_bytes,metric_scope,brightness,contrast_std,laplacian_var,dark_fraction,bright_fraction
+images/extensions/手机拍摄-瓷砖-广角.jpg,tile_wall,广角,1404,1026,506493,native_full_frame,151.90783989492567,27.947706532984434,34.53776034984821,0.00011246063877642825,0.0
+images/extensions/手机拍摄-瓷砖-正常24mm.jpg,tile_wall,正常24mm,1204,1026,404815,native_full_frame,83.75723870399513,25.98747975785753,15.168662928190484,0.0,0.0
+images/extensions/手机拍摄-瓷砖-正常28mm.jpg,tile_wall,正常28mm,1188,1024,392024,native_full_frame,95.15185382470538,30.191291993961066,19.97834545648935,2.4660669191919194e-06,0.0

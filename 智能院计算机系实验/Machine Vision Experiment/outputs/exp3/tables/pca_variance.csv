@@ -1,0 +1,7 @@
+﻿component,explained_variance_ratio,feature
+PC1,0.453902683910891,Shape-only
+PC2,0.21822990575182552,Shape-only
+PC1,0.5186408980921479,Texture-only
+PC2,0.22956375480601413,Texture-only
+PC1,0.4408781516810441,Shape+Texture
+PC2,0.19947956293772917,Shape+Texture

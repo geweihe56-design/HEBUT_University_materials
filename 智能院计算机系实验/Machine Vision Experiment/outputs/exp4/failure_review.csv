@@ -1,0 +1,4 @@
+﻿case_id,kind,config,start_frame,end_frame,source_start_frame,source_end_frame,initial_valid,final_valid,box_before,box_after,confirmed_failure,observation,possible_reason,improvement
+fast_motion,tracking,win15_level0,110.0,140.0,162.0,192.0,200.0,52.0,35.0,17.0,True,移动加快时大量原始角点丢失,书本在画面中也明显移动，存在相机运动；单层LK对较大帧间位移的搜索能力不足。,增大金字塔层数并稳定相机；本段level2保留200点，level0仅52点。
+occlusion,tracking,win15_level2,173.0,182.0,225.0,234.0,199.0,164.0,34.0,2.0,True,手部遮挡期间盒子角点大量消失,手覆盖目标，原有局部亮度与外观对应关系被破坏；不补点时目标重新出现也不会自动恢复原轨迹。,跟踪任务可增加失效检测与重新检测；本实验保留不补点策略，真实展示丢失。
+weak_patch,matching,SIFT_BF_0.75,,,,,,,,,True,书封无字区域：2个SIFT点，1个筛选匹配，状态insufficient_matches。,局部灰度变化小，缺少稳定可区分结构；区域来自真实照片，不使用模糊或合成处理。,扩大模板以包含文字或图案；不能凭空生成有效局部特征。

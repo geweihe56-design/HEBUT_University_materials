@@ -1,0 +1,73 @@
+﻿mode,otsu_threshold,components,mask_fraction,border_fraction,sample_id,filename,original_height,original_width,height,width,resize_scale,lbp_interior_pixels,status
+annotated_polygon,,1,0.6033859252929688,,0,images/self/packaging box1.jpg,1079,1079,512,512,0.47451343836886006,156166,NUMERIC_OK
+annotated_polygon,,1,0.4692115783691406,,1,images/self/packaging box2.jpg,1079,1079,512,512,0.47451343836886006,121171,NUMERIC_OK
+annotated_polygon,,1,0.4002418518066406,,2,images/self/packaging box3.jpg,1079,1079,512,512,0.47451343836886006,103182,NUMERIC_OK
+annotated_polygon,,1,0.317718505859375,,3,images/self/packaging box4.jpg,1079,1079,512,512,0.47451343836886006,81789,NUMERIC_OK
+annotated_polygon,,1,0.4605598449707031,,4,images/self/packaging box5.jpg,1079,1079,512,512,0.47451343836886006,118886,NUMERIC_OK
+annotated_polygon,,1,0.2840016682942708,,5,images/self/packaging box6.jpg,4608,3456,512,384,0.1111111111111111,54817,NUMERIC_OK
+annotated_polygon,,1,0.3064015706380208,,6,images/self/packaging box7.jpg,4096,3072,512,384,0.125,59083,NUMERIC_OK
+annotated_polygon,,1,0.4598731994628906,,7,images/self/packaging box8.jpg,1079,1079,512,512,0.47451343836886006,118650,NUMERIC_OK
+annotated_polygon,,1,0.5008697509765625,,8,images/self/packaging box9.jpg,1079,1079,512,512,0.47451343836886006,129414,NUMERIC_OK
+annotated_polygon,,1,0.3446807861328125,,9,images/self/packaging box10.jpg,4096,3072,512,384,0.125,66613,NUMERIC_OK
+annotated_polygon,,1,0.5397084554036459,,10,images/self/packaging box11.jpg,4096,3072,512,384,0.125,104761,NUMERIC_OK
+annotated_polygon,,1,0.44100189208984375,,11,images/self/packaging box12.jpg,1079,1079,512,512,0.47451343836886006,113841,NUMERIC_OK
+auto_otsu_dark,147.0,1,0.29407294832826747,0.0,12,images/class_4/l4nr001.tif,1153,741,512,329,0.4440589765828274,47974,NUMERIC_OK
+auto_otsu_dark,156.0,1,0.3569162115695793,0.0,13,images/class_4/l4nr002.tif,1542,930,512,309,0.3320363164721141,54741,NUMERIC_OK
+auto_otsu_dark,162.0,1,0.36047047970479706,0.0,14,images/class_4/l4nr003.tif,1354,716,512,271,0.37813884785819796,48342,NUMERIC_OK
+auto_otsu_dark,159.0,1,0.3752371651785714,0.0,15,images/class_4/l4nr004.tif,1793,979,512,280,0.28555493586168434,51918,NUMERIC_OK
+auto_otsu_dark,157.0,1,0.35364666533546324,0.0,16,images/class_4/l4nr005.tif,1317,804,512,313,0.38876233864844345,54908,NUMERIC_OK
+auto_otsu_dark,152.0,1,0.37612704918032785,0.0,17,images/class_4/l4nr006.tif,1267,754,512,305,0.40410418310970797,56838,NUMERIC_OK
+auto_otsu_dark,159.0,1,0.36372857862903224,0.0,18,images/class_4/l4nr007.tif,1204,729,512,310,0.42524916943521596,55925,NUMERIC_OK
+auto_otsu_dark,158.0,1,0.3038461538461538,0.0,19,images/class_4/l4nr008.tif,1129,716,512,325,0.4534986713906112,48958,NUMERIC_OK
+auto_otsu_dark,153.0,1,0.3955078125,0.0,20,images/class_4/l4nr009.tif,1442,867,512,308,0.3550624133148405,60534,NUMERIC_OK
+auto_otsu_dark,150.0,1,0.3583778058978873,0.0,21,images/class_4/l4nr010.tif,1767,980,512,284,0.289756649688738,50385,NUMERIC_OK
+auto_otsu_dark,152.0,1,0.387625102124183,0.0,22,images/class_4/l4nr011.tif,1743,1042,512,306,0.2937464142283419,58790,NUMERIC_OK
+auto_otsu_dark,159.0,1,0.28704093665768193,0.0,23,images/class_4/l4nr012.tif,1405,1017,512,371,0.3644128113879004,52812,NUMERIC_OK
+auto_otsu_dark,160.0,1,0.32160861047400613,0.0,24,images/class_4/l4nr013.tif,1554,992,512,327,0.32947232947232946,52123,NUMERIC_OK
+auto_otsu_dark,156.0,1,0.3496507840106007,0.0,25,images/class_4/l4nr014.tif,1116,616,512,283,0.45878136200716846,49127,NUMERIC_OK
+auto_otsu_dark,161.0,1,0.3134917737538941,0.0,26,images/class_4/l4nr015.tif,1241,779,512,321,0.4125705076551168,49797,NUMERIC_OK
+auto_otsu_dark,151.0,1,0.35372904594370863,0.0,27,images/class_4/l4nr016.tif,1429,842,512,302,0.3582925122463261,52815,NUMERIC_OK
+auto_otsu_dark,155.0,1,0.32005250608766234,0.0,28,images/class_4/l4nr017.tif,1504,904,512,308,0.3404255319148936,48571,NUMERIC_OK
+auto_otsu_dark,151.0,1,0.33983265269886365,0.0,29,images/class_4/l4nr018.tif,1479,1018,512,352,0.34617985125084516,59252,NUMERIC_OK
+auto_otsu_dark,159.0,1,0.32498627196485624,0.0,30,images/class_4/l4nr019.tif,1479,904,512,313,0.34617985125084516,50391,NUMERIC_OK
+auto_otsu_dark,149.0,1,0.34768153317152106,0.0,31,images/class_4/l4nr020.tif,1040,628,512,309,0.49230769230769234,53262,NUMERIC_OK
+official_outline,,1,0.2158953168044077,,32,images/watch/image_0001.jpg,242,300,242,300,1.0,14685,NUMERIC_OK
+official_outline,,1,0.3704,,33,images/watch/image_0002.jpg,225,300,225,300,1.0,24204,NUMERIC_OK
+official_outline,,1,0.39374807987711213,,34,images/watch/image_0003.jpg,217,300,217,300,1.0,24831,NUMERIC_OK
+official_outline,,1,0.27131652661064426,,35,images/watch/image_0004.jpg,238,300,238,300,1.0,18640,NUMERIC_OK
+official_outline,,1,0.4156545209176788,,36,images/watch/image_0005.jpg,247,300,247,300,1.0,29870,NUMERIC_OK
+official_outline,,1,0.48371308016877634,,37,images/watch/image_0006.jpg,237,300,237,300,1.0,33484,NUMERIC_OK
+official_outline,,1,0.10849717514124294,,38,images/watch/image_0007.jpg,300,295,300,295,1.0,8914,NUMERIC_OK
+official_outline,,1,0.41794985250737465,,39,images/watch/image_0008.jpg,226,300,226,300,1.0,27449,NUMERIC_OK
+official_outline,,1,0.4995994277539342,,40,images/watch/image_0009.jpg,233,300,233,300,1.0,33978,NUMERIC_OK
+official_outline,,1,0.26768888888888887,,41,images/watch/image_0010.jpg,300,300,300,300,1.0,23268,NUMERIC_OK
+official_outline,,1,0.5551674641148325,,42,images/watch/image_0011.jpg,209,300,209,300,1.0,33883,NUMERIC_OK
+official_outline,,1,0.5104874213836478,,43,images/watch/image_0012.jpg,212,300,212,300,1.0,31555,NUMERIC_OK
+official_outline,,1,0.4109777777777778,,44,images/watch/image_0013.jpg,300,300,300,300,1.0,36022,NUMERIC_OK
+official_outline,,1,0.29437007874015747,,45,images/watch/image_0014.jpg,300,254,300,254,1.0,21681,NUMERIC_OK
+official_outline,,1,0.5446603475513428,,46,images/watch/image_0015.jpg,211,300,211,300,1.0,33493,NUMERIC_OK
+official_outline,,1,0.5813333333333334,,47,images/watch/image_0016.jpg,200,300,200,300,1.0,33954,NUMERIC_OK
+official_outline,,1,0.536370808678501,,48,images/watch/image_0017.jpg,169,300,169,300,1.0,26330,NUMERIC_OK
+official_outline,,1,0.3543437862950058,,49,images/watch/image_0018.jpg,300,287,300,287,1.0,29623,NUMERIC_OK
+official_outline,,1,0.6210994764397906,,50,images/watch/image_0019.jpg,191,300,191,300,1.0,34664,NUMERIC_OK
+official_outline,,1,0.26372222222222225,,51,images/watch/image_0020.jpg,300,240,300,240,1.0,18203,NUMERIC_OK
+official_outline,,1,0.11083044982698961,,52,images/scissors/image_0001.jpg,289,300,289,300,1.0,8858,NUMERIC_OK
+official_outline,,1,0.3507563025210084,,53,images/scissors/image_0002.jpg,300,119,300,119,1.0,11668,NUMERIC_OK
+official_outline,,1,0.2613015873015873,,54,images/scissors/image_0003.jpg,300,105,300,105,1.0,7073,NUMERIC_OK
+official_outline,,1,0.3938924731182796,,55,images/scissors/image_0004.jpg,300,155,300,155,1.0,17367,NUMERIC_OK
+official_outline,,1,0.4484222222222222,,56,images/scissors/image_0005.jpg,300,150,300,150,1.0,19089,NUMERIC_OK
+official_outline,,1,0.3848245614035088,,57,images/scissors/image_0006.jpg,300,114,300,114,1.0,12318,NUMERIC_OK
+official_outline,,1,0.204120082815735,,58,images/scissors/image_0007.jpg,300,161,300,161,1.0,8896,NUMERIC_OK
+official_outline,,1,0.1703921568627451,,59,images/scissors/image_0009.jpg,300,221,300,221,1.0,10473,NUMERIC_OK
+official_outline,,1,0.29807359307359305,,60,images/scissors/image_0010.jpg,300,154,300,154,1.0,12517,NUMERIC_OK
+official_outline,,1,0.25036082474226806,,61,images/scissors/image_0011.jpg,300,194,300,194,1.0,13754,NUMERIC_OK
+official_outline,,1,0.2165757575757576,,62,images/scissors/image_0012.jpg,300,220,300,220,1.0,13417,NUMERIC_OK
+official_outline,,1,0.13988034188034187,,63,images/scissors/image_0013.jpg,300,195,300,195,1.0,7520,NUMERIC_OK
+official_outline,,1,0.1289925925925926,,64,images/scissors/image_0014.jpg,225,300,225,300,1.0,7965,NUMERIC_OK
+official_outline,,1,0.22008375209380235,,65,images/scissors/image_0015.jpg,300,199,300,199,1.0,12079,NUMERIC_OK
+official_outline,,1,0.13720125786163523,,66,images/scissors/image_0017.jpg,300,212,300,212,1.0,7989,NUMERIC_OK
+official_outline,,1,0.11242703533026113,,67,images/scissors/image_0018.jpg,300,217,300,217,1.0,6646,NUMERIC_OK
+official_outline,,1,0.2795888399412628,,68,images/scissors/image_0019.jpg,300,227,300,227,1.0,17701,NUMERIC_OK
+official_outline,,1,0.35951167728237793,,69,images/scissors/image_0020.jpg,300,157,300,157,1.0,15973,NUMERIC_OK
+official_outline,,1,0.2527956989247312,,70,images/scissors/image_0025.jpg,300,186,300,186,1.0,12937,NUMERIC_OK
+official_outline,,1,0.18881889763779527,,71,images/scissors/image_0029.jpg,300,254,300,254,1.0,13382,NUMERIC_OK

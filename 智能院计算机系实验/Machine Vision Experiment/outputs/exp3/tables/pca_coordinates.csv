@@ -1,0 +1,217 @@
+﻿sample_id,filename,label,split,PC1,PC2,feature
+0,images/self/packaging box1.jpg,packaging_box,test,5.873631018588218,1.6085872283257687,Shape-only
+1,images/self/packaging box2.jpg,packaging_box,train,6.439505038443498,1.6226852424366691,Shape-only
+2,images/self/packaging box3.jpg,packaging_box,train,4.234768998834481,1.9339888458605232,Shape-only
+3,images/self/packaging box4.jpg,packaging_box,train,4.8393912188657495,0.6306309133757102,Shape-only
+4,images/self/packaging box5.jpg,packaging_box,train,4.948896552123164,2.2295251666047267,Shape-only
+5,images/self/packaging box6.jpg,packaging_box,train,1.6048361716845234,-0.6407767997536874,Shape-only
+6,images/self/packaging box7.jpg,packaging_box,train,0.9550577656545514,0.14850055587993433,Shape-only
+7,images/self/packaging box8.jpg,packaging_box,test,4.245743003353763,0.7932731354058516,Shape-only
+8,images/self/packaging box9.jpg,packaging_box,train,6.008236458104364,1.637042359072934,Shape-only
+9,images/self/packaging box10.jpg,packaging_box,train,1.6662479746102847,0.026060563222522173,Shape-only
+10,images/self/packaging box11.jpg,packaging_box,train,4.406015287752141,0.07144810797656859,Shape-only
+11,images/self/packaging box12.jpg,packaging_box,test,5.065033882319427,2.3455999864000368,Shape-only
+12,images/class_4/l4nr001.tif,leaf,train,0.43003654462183144,1.2366164940440814,Shape-only
+13,images/class_4/l4nr002.tif,leaf,train,0.16563919730330834,1.506064889392011,Shape-only
+14,images/class_4/l4nr003.tif,leaf,train,-0.0929071355684419,1.3286372220350502,Shape-only
+15,images/class_4/l4nr004.tif,leaf,test,-0.4346143816538149,1.9643266636394856,Shape-only
+16,images/class_4/l4nr005.tif,leaf,test,0.0961432286490207,1.6037541761945775,Shape-only
+17,images/class_4/l4nr006.tif,leaf,train,0.29634273539739064,2.187059849164524,Shape-only
+18,images/class_4/l4nr007.tif,leaf,train,-0.031164774502074583,1.8179544910589116,Shape-only
+19,images/class_4/l4nr008.tif,leaf,test,-0.04872872685371893,1.0053114280975115,Shape-only
+20,images/class_4/l4nr009.tif,leaf,train,0.7135801280436914,2.045378397909579,Shape-only
+21,images/class_4/l4nr010.tif,leaf,train,0.07948623320990571,1.9025463688442061,Shape-only
+22,images/class_4/l4nr011.tif,leaf,test,0.5388236867062455,2.3789433858522417,Shape-only
+23,images/class_4/l4nr012.tif,leaf,test,-0.057811538287871944,1.3237101033770182,Shape-only
+24,images/class_4/l4nr013.tif,leaf,train,0.09313402417599363,1.4468990463053775,Shape-only
+25,images/class_4/l4nr014.tif,leaf,train,0.6975851505335944,1.0667993001915215,Shape-only
+26,images/class_4/l4nr015.tif,leaf,train,0.6048192712529747,1.493413435605026,Shape-only
+27,images/class_4/l4nr016.tif,leaf,train,0.06608124536526225,1.7419195578574558,Shape-only
+28,images/class_4/l4nr017.tif,leaf,train,-0.4864195554981385,1.8432219273211399,Shape-only
+29,images/class_4/l4nr018.tif,leaf,train,0.46004024361567775,1.7552815885414914,Shape-only
+30,images/class_4/l4nr019.tif,leaf,train,0.1888402652035379,1.7304879976921645,Shape-only
+31,images/class_4/l4nr020.tif,leaf,train,-0.11155890852478155,1.5485631093045489,Shape-only
+32,images/watch/image_0001.jpg,watch,test,-0.4841589264364268,-2.7698004625154273,Shape-only
+33,images/watch/image_0002.jpg,watch,train,0.8994799606988734,-2.360334431465547,Shape-only
+34,images/watch/image_0003.jpg,watch,train,0.2789387770773465,-2.7758925163163615,Shape-only
+35,images/watch/image_0004.jpg,watch,train,0.2177570945592147,-2.871378642125575,Shape-only
+36,images/watch/image_0005.jpg,watch,train,0.700533907995259,-1.9983000311496928,Shape-only
+37,images/watch/image_0006.jpg,watch,train,1.4431064315992794,-1.643553312606041,Shape-only
+38,images/watch/image_0007.jpg,watch,train,-1.0840363118679235,-4.932407202776911,Shape-only
+39,images/watch/image_0008.jpg,watch,train,1.089372997651745,-3.257143811839397,Shape-only
+40,images/watch/image_0009.jpg,watch,train,1.3099901627111414,-2.6432816957967145,Shape-only
+41,images/watch/image_0010.jpg,watch,train,0.5833644941481754,-3.185252118081082,Shape-only
+42,images/watch/image_0011.jpg,watch,train,1.1036440463666126,-2.205884502926525,Shape-only
+43,images/watch/image_0012.jpg,watch,train,1.3401351023428194,-2.5097107521372632,Shape-only
+44,images/watch/image_0013.jpg,watch,test,1.0627790103909192,-2.0816587890771348,Shape-only
+45,images/watch/image_0014.jpg,watch,train,-0.44204594891669424,-2.496862885670041,Shape-only
+46,images/watch/image_0015.jpg,watch,test,1.170123850295692,-1.4908970697990342,Shape-only
+47,images/watch/image_0016.jpg,watch,train,1.6573198644524456,-1.977164035124539,Shape-only
+48,images/watch/image_0017.jpg,watch,train,1.0153797901883999,-2.668125062037774,Shape-only
+49,images/watch/image_0018.jpg,watch,test,1.3745592750955682,-3.0406803252667802,Shape-only
+50,images/watch/image_0019.jpg,watch,train,1.9319900370287282,-1.6222495501150425,Shape-only
+51,images/watch/image_0020.jpg,watch,test,-0.14355273462268553,-1.4336953104363783,Shape-only
+52,images/scissors/image_0001.jpg,scissors,train,-3.3000250799589397,-0.21749375908293558,Shape-only
+53,images/scissors/image_0002.jpg,scissors,train,-3.6401244340265295,0.6493958484929035,Shape-only
+54,images/scissors/image_0003.jpg,scissors,train,-4.801067125169903,1.1171253089887094,Shape-only
+55,images/scissors/image_0004.jpg,scissors,test,-2.429042998059427,0.23017474771573468,Shape-only
+56,images/scissors/image_0005.jpg,scissors,test,-1.9947901767963632,0.9735696218747433,Shape-only
+57,images/scissors/image_0006.jpg,scissors,train,-3.1544161406618065,0.4778688754042686,Shape-only
+58,images/scissors/image_0007.jpg,scissors,train,-4.321107420459326,0.5997701692378036,Shape-only
+59,images/scissors/image_0009.jpg,scissors,train,-3.425137046039758,-0.15643447305455635,Shape-only
+60,images/scissors/image_0010.jpg,scissors,train,-3.744519324773474,1.5152717608504676,Shape-only
+61,images/scissors/image_0011.jpg,scissors,test,-2.992178315061794,-0.10560587602284205,Shape-only
+62,images/scissors/image_0012.jpg,scissors,train,-2.862465633272143,-0.011889040142620206,Shape-only
+63,images/scissors/image_0013.jpg,scissors,test,-3.0940539563831058,-0.5734503182912848,Shape-only
+64,images/scissors/image_0014.jpg,scissors,test,-3.733502401062246,-0.1882445782168129,Shape-only
+65,images/scissors/image_0015.jpg,scissors,train,-2.9662601260854173,0.40694045456109024,Shape-only
+66,images/scissors/image_0017.jpg,scissors,train,-4.352499896596638,-0.10564106784322698,Shape-only
+67,images/scissors/image_0018.jpg,scissors,train,-3.9669958193474466,-0.5563272813003639,Shape-only
+68,images/scissors/image_0019.jpg,scissors,train,-1.9310140213031952,1.5173511208123533,Shape-only
+69,images/scissors/image_0020.jpg,scissors,train,-2.0119201801466846,0.44475299712938526,Shape-only
+70,images/scissors/image_0025.jpg,scissors,train,-3.2097629791060074,1.0570359690243498,Shape-only
+71,images/scissors/image_0029.jpg,scissors,train,-2.534105309790639,0.09986503714788307,Shape-only
+0,images/self/packaging box1.jpg,packaging_box,test,5.202318430381271,2.1264600273402787,Texture-only
+1,images/self/packaging box2.jpg,packaging_box,train,5.8213796216999745,1.3500504004929952,Texture-only
+2,images/self/packaging box3.jpg,packaging_box,train,2.162437445922726,2.5797011546501376,Texture-only
+3,images/self/packaging box4.jpg,packaging_box,train,3.9236765618809715,2.059134429654566,Texture-only
+4,images/self/packaging box5.jpg,packaging_box,train,4.95734117516674,3.5997656945130205,Texture-only
+5,images/self/packaging box6.jpg,packaging_box,train,10.60265785460254,-6.590779929292948,Texture-only
+6,images/self/packaging box7.jpg,packaging_box,train,-3.2116881585890913,-5.296842376269758,Texture-only
+7,images/self/packaging box8.jpg,packaging_box,test,1.6209632191490442,4.754396984166131,Texture-only
+8,images/self/packaging box9.jpg,packaging_box,train,3.221155151365161,2.595905249270183,Texture-only
+9,images/self/packaging box10.jpg,packaging_box,train,9.963788005502511,-1.5782392739437054,Texture-only
+10,images/self/packaging box11.jpg,packaging_box,train,11.127504165484398,-2.2594593695177556,Texture-only
+11,images/self/packaging box12.jpg,packaging_box,test,4.486525902259875,1.9488419849594119,Texture-only
+12,images/class_4/l4nr001.tif,leaf,train,1.6511907561505932,1.4695722627151229,Texture-only
+13,images/class_4/l4nr002.tif,leaf,train,4.625893790058318,0.1296700429949258,Texture-only
+14,images/class_4/l4nr003.tif,leaf,train,4.8614716010943715,0.13618017014232922,Texture-only
+15,images/class_4/l4nr004.tif,leaf,test,3.387148891843496,1.1357177741212803,Texture-only
+16,images/class_4/l4nr005.tif,leaf,test,4.37510305492449,0.5969186657963327,Texture-only
+17,images/class_4/l4nr006.tif,leaf,train,3.5412953299034258,0.18673434317895368,Texture-only
+18,images/class_4/l4nr007.tif,leaf,train,3.8260145203715377,0.07779414637337209,Texture-only
+19,images/class_4/l4nr008.tif,leaf,test,3.6072248583623665,0.20486573350746662,Texture-only
+20,images/class_4/l4nr009.tif,leaf,train,3.698871946475011,-0.015093089219593842,Texture-only
+21,images/class_4/l4nr010.tif,leaf,train,5.908929812236292,-2.368574121047027,Texture-only
+22,images/class_4/l4nr011.tif,leaf,test,6.438476846768302,-2.8284266606536703,Texture-only
+23,images/class_4/l4nr012.tif,leaf,test,4.047062731294792,0.598325526849346,Texture-only
+24,images/class_4/l4nr013.tif,leaf,train,4.080886089029094,1.0741045540477685,Texture-only
+25,images/class_4/l4nr014.tif,leaf,train,4.130645613745508,-0.8027319129690331,Texture-only
+26,images/class_4/l4nr015.tif,leaf,train,5.319640635554285,-1.257205170960249,Texture-only
+27,images/class_4/l4nr016.tif,leaf,train,3.935705322533716,-0.6422512508814797,Texture-only
+28,images/class_4/l4nr017.tif,leaf,train,4.116689385481636,-1.0007876219275766,Texture-only
+29,images/class_4/l4nr018.tif,leaf,train,4.8459559707293245,-2.245532799367878,Texture-only
+30,images/class_4/l4nr019.tif,leaf,train,3.5419485632753305,0.7960805486882344,Texture-only
+31,images/class_4/l4nr020.tif,leaf,train,2.2137863243945217,0.7034725284620545,Texture-only
+32,images/watch/image_0001.jpg,watch,test,-5.440221735110105,2.4057576686146818,Texture-only
+33,images/watch/image_0002.jpg,watch,train,-5.065745448958768,1.8551637630529296,Texture-only
+34,images/watch/image_0003.jpg,watch,train,0.19138854968665295,0.9049624079212341,Texture-only
+35,images/watch/image_0004.jpg,watch,train,-0.35757945037627353,5.664072637238561,Texture-only
+36,images/watch/image_0005.jpg,watch,train,-8.076466993880008,2.9236130661406943,Texture-only
+37,images/watch/image_0006.jpg,watch,train,-6.567219164077618,2.187651020204829,Texture-only
+38,images/watch/image_0007.jpg,watch,train,-5.378785932366316,2.8159754652029423,Texture-only
+39,images/watch/image_0008.jpg,watch,train,1.0038143196992915,2.3607681066137567,Texture-only
+40,images/watch/image_0009.jpg,watch,train,-1.0511530630096302,3.060664494251517,Texture-only
+41,images/watch/image_0010.jpg,watch,train,-2.358061137272263,4.964412447774233,Texture-only
+42,images/watch/image_0011.jpg,watch,train,-5.658471905874626,3.435044382272083,Texture-only
+43,images/watch/image_0012.jpg,watch,train,-8.28103438642974,1.6050625753404824,Texture-only
+44,images/watch/image_0013.jpg,watch,test,-4.352302926665171,2.5474285131969974,Texture-only
+45,images/watch/image_0014.jpg,watch,train,-1.4983745806862752,5.2645223344210414,Texture-only
+46,images/watch/image_0015.jpg,watch,test,-7.482280624792087,0.4023856177685499,Texture-only
+47,images/watch/image_0016.jpg,watch,train,-13.129386002555325,-1.9304969754997525,Texture-only
+48,images/watch/image_0017.jpg,watch,train,-8.770315551537013,0.9138557680646675,Texture-only
+49,images/watch/image_0018.jpg,watch,test,-7.339731481691978,0.8570049691951808,Texture-only
+50,images/watch/image_0019.jpg,watch,train,-5.669619138091137,0.4074778176852917,Texture-only
+51,images/watch/image_0020.jpg,watch,test,-7.05363949421471,3.3870221697562672,Texture-only
+52,images/scissors/image_0001.jpg,scissors,train,-2.8503605508372907,-5.801958539748032,Texture-only
+53,images/scissors/image_0002.jpg,scissors,train,-3.417153710704957,1.4450734986810752,Texture-only
+54,images/scissors/image_0003.jpg,scissors,train,-12.227761301940077,-7.843507627680021,Texture-only
+55,images/scissors/image_0004.jpg,scissors,test,1.8929862170766258,2.5567271131133418,Texture-only
+56,images/scissors/image_0005.jpg,scissors,test,-1.806838650428863,2.5750576730564028,Texture-only
+57,images/scissors/image_0006.jpg,scissors,train,3.2538608219608567,1.468690414355647,Texture-only
+58,images/scissors/image_0007.jpg,scissors,train,-5.0386208328333,3.3819698247070744,Texture-only
+59,images/scissors/image_0009.jpg,scissors,train,2.394803194350238,-4.068293410243944,Texture-only
+60,images/scissors/image_0010.jpg,scissors,train,-4.7118843116076725,0.5050161071863565,Texture-only
+61,images/scissors/image_0011.jpg,scissors,test,0.16113312188996554,4.511412408542643,Texture-only
+62,images/scissors/image_0012.jpg,scissors,train,-3.523544526271648,-15.778958249197736,Texture-only
+63,images/scissors/image_0013.jpg,scissors,test,1.0086326334067135,-0.4844166653810695,Texture-only
+64,images/scissors/image_0014.jpg,scissors,test,1.8248237051202911,1.6050475335896943,Texture-only
+65,images/scissors/image_0015.jpg,scissors,train,-1.1465845112774378,-1.3741782618636444,Texture-only
+66,images/scissors/image_0017.jpg,scissors,train,-0.7261268459094877,1.1295618665933638,Texture-only
+67,images/scissors/image_0018.jpg,scissors,train,-4.9994431060038815,-0.6040016233097057,Texture-only
+68,images/scissors/image_0019.jpg,scissors,train,-0.9253707144524608,3.1261048088806502,Texture-only
+69,images/scissors/image_0020.jpg,scissors,train,-6.957371784004914,-6.945389016105821,Texture-only
+70,images/scissors/image_0025.jpg,scissors,train,-3.6788488702847166,2.52762764005675,Texture-only
+71,images/scissors/image_0029.jpg,scissors,train,6.354239451476894,-0.30117535278318025,Texture-only
+0,images/self/packaging box1.jpg,packaging_box,test,6.4949462882189595,3.3351760801413,Shape+Texture
+1,images/self/packaging box2.jpg,packaging_box,train,7.12663725422072,2.8532367567126475,Shape+Texture
+2,images/self/packaging box3.jpg,packaging_box,train,3.1670230378032134,3.5931480488345837,Shape+Texture
+3,images/self/packaging box4.jpg,packaging_box,train,4.90270231518748,3.2386672420170814,Shape+Texture
+4,images/self/packaging box5.jpg,packaging_box,train,6.034303421990407,4.734315056321075,Shape+Texture
+5,images/self/packaging box6.jpg,packaging_box,train,10.468543418077097,-6.3327430500965525,Shape+Texture
+6,images/self/packaging box7.jpg,packaging_box,train,-2.6652547875475614,-4.7354999905215305,Shape+Texture
+7,images/self/packaging box8.jpg,packaging_box,test,2.6133881357282647,5.559695057252403,Shape+Texture
+8,images/self/packaging box9.jpg,packaging_box,train,4.5365462823815434,4.005554426940021,Shape+Texture
+9,images/self/packaging box10.jpg,packaging_box,train,9.999638166370197,-1.5624515259835547,Shape+Texture
+10,images/self/packaging box11.jpg,packaging_box,train,11.54322978300225,-1.4847653100316096,Shape+Texture
+11,images/self/packaging box12.jpg,packaging_box,test,5.598501256060795,3.251109627946381,Shape+Texture
+12,images/class_4/l4nr001.tif,leaf,train,2.011604963378457,1.1626167165788541,Shape+Texture
+13,images/class_4/l4nr002.tif,leaf,train,4.811535427726023,-0.29920228740358007,Shape+Texture
+14,images/class_4/l4nr003.tif,leaf,train,4.954503213512056,-0.3483262168719679,Shape+Texture
+15,images/class_4/l4nr004.tif,leaf,test,3.5393703344676597,0.475596229011654,Shape+Texture
+16,images/class_4/l4nr005.tif,leaf,test,4.569257278778588,0.1462314374028586,Shape+Texture
+17,images/class_4/l4nr006.tif,leaf,train,3.8714011626197276,-0.26485863368596413,Shape+Texture
+18,images/class_4/l4nr007.tif,leaf,train,4.0374970484466,-0.39097033018355637,Shape+Texture
+19,images/class_4/l4nr008.tif,leaf,test,3.7567611447501834,-0.1834196746658359,Shape+Texture
+20,images/class_4/l4nr009.tif,leaf,train,4.078209047903214,-0.2926665706177933,Shape+Texture
+21,images/class_4/l4nr010.tif,leaf,train,6.024490267454762,-2.800112127855531,Shape+Texture
+22,images/class_4/l4nr011.tif,leaf,test,6.6727937721352735,-3.164688780783044,Shape+Texture
+23,images/class_4/l4nr012.tif,leaf,test,4.227384856764722,0.1168370463725137,Shape+Texture
+24,images/class_4/l4nr013.tif,leaf,train,4.276139858904915,0.5993540988357166,Shape+Texture
+25,images/class_4/l4nr014.tif,leaf,train,4.370513409715195,-0.9815228044876928,Shape+Texture
+26,images/class_4/l4nr015.tif,leaf,train,5.549683854765293,-1.5479815606728102,Shape+Texture
+27,images/class_4/l4nr016.tif,leaf,train,4.164115453315313,-1.0347712067053878,Shape+Texture
+28,images/class_4/l4nr017.tif,leaf,train,4.233159449064158,-1.553723691015656,Shape+Texture
+29,images/class_4/l4nr018.tif,leaf,train,5.1370427528538185,-2.431148380781388,Shape+Texture
+30,images/class_4/l4nr019.tif,leaf,train,3.7898820071184307,0.33003568590748417,Shape+Texture
+31,images/class_4/l4nr020.tif,leaf,train,2.4665066307147243,0.27059825593387593,Shape+Texture
+32,images/watch/image_0001.jpg,watch,test,-5.781233469783609,2.7050819955406493,Shape+Texture
+33,images/watch/image_0002.jpg,watch,train,-5.014884687268425,2.5761814476660785,Shape+Texture
+34,images/watch/image_0003.jpg,watch,train,-0.2220136826404658,1.4118897809919462,Shape+Texture
+35,images/watch/image_0004.jpg,watch,train,-0.751392246850215,5.900947825515804,Shape+Texture
+36,images/watch/image_0005.jpg,watch,train,-8.002085475187435,3.540909890594247,Shape+Texture
+37,images/watch/image_0006.jpg,watch,train,-6.312197098782776,2.9824367278818924,Shape+Texture
+38,images/watch/image_0007.jpg,watch,train,-6.075013283239325,3.399701786163849,Shape+Texture
+39,images/watch/image_0008.jpg,watch,train,0.6928966881182373,2.996379555358011,Shape+Texture
+40,images/watch/image_0009.jpg,watch,train,-1.1949275316085302,3.6737390317416976,Shape+Texture
+41,images/watch/image_0010.jpg,watch,train,-2.6090938723850003,5.377970002114882,Shape+Texture
+42,images/watch/image_0011.jpg,watch,train,-5.617102020777956,4.184499098180865,Shape+Texture
+43,images/watch/image_0012.jpg,watch,train,-8.125353451848277,2.618252197874163,Shape+Texture
+44,images/watch/image_0013.jpg,watch,test,-4.305591410801582,3.197320863557465,Shape+Texture
+45,images/watch/image_0014.jpg,watch,train,-1.8775820500997698,5.239481275976347,Shape+Texture
+46,images/watch/image_0015.jpg,watch,test,-7.328241392980321,1.3201008987998852,Shape+Texture
+47,images/watch/image_0016.jpg,watch,train,-12.746464264054998,-0.3971287563867342,Shape+Texture
+48,images/watch/image_0017.jpg,watch,train,-8.718423555509094,1.9797739624262263,Shape+Texture
+49,images/watch/image_0018.jpg,watch,test,-7.184415093555657,1.9023380720723095,Shape+Texture
+50,images/watch/image_0019.jpg,watch,train,-5.566211733103686,1.6399357483750872,Shape+Texture
+51,images/watch/image_0020.jpg,watch,test,-7.13899582547883,3.834497428464582,Shape+Texture
+52,images/scissors/image_0001.jpg,scissors,train,-3.4443510884856403,-6.265580216930372,Shape+Texture
+53,images/scissors/image_0002.jpg,scissors,train,-4.019360067977525,0.270901969507981,Shape+Texture
+54,images/scissors/image_0003.jpg,scissors,train,-12.806197157236335,-8.424946652829028,Shape+Texture
+55,images/scissors/image_0004.jpg,scissors,test,1.3183171030034069,1.5496653337478623,Shape+Texture
+56,images/scissors/image_0005.jpg,scissors,test,-2.0605827877805787,1.7769096832585234,Shape+Texture
+57,images/scissors/image_0006.jpg,scissors,train,2.4607167369106646,0.24681921938611984,Shape+Texture
+58,images/scissors/image_0007.jpg,scissors,train,-5.642756344394957,1.9363748775880887,Shape+Texture
+59,images/scissors/image_0009.jpg,scissors,train,1.5893711194133393,-4.895606159520009,Shape+Texture
+60,images/scissors/image_0010.jpg,scissors,train,-5.186803632606941,-0.5973370510690448,Shape+Texture
+61,images/scissors/image_0011.jpg,scissors,test,-0.4240954494683346,3.282639718739809,Shape+Texture
+62,images/scissors/image_0012.jpg,scissors,train,-4.144723876457612,-15.418480866220438,Shape+Texture
+63,images/scissors/image_0013.jpg,scissors,test,0.2759392287107643,-1.4654709667067543,Shape+Texture
+64,images/scissors/image_0014.jpg,scissors,test,1.0517334568585193,0.20468348718107043,Shape+Texture
+65,images/scissors/image_0015.jpg,scissors,train,-1.66505448371028,-2.2939268848954484,Shape+Texture
+66,images/scissors/image_0017.jpg,scissors,train,-1.5797076516251056,-0.285329060922014,Shape+Texture
+67,images/scissors/image_0018.jpg,scissors,train,-5.602219470830057,-1.5888399323249218,Shape+Texture
+68,images/scissors/image_0019.jpg,scissors,train,-1.1194315055456874,2.2211932553611966,Shape+Texture
+69,images/scissors/image_0020.jpg,scissors,train,-7.147308339400333,-6.838266968206012,Shape+Texture
+70,images/scissors/image_0025.jpg,scissors,train,-4.087637384373141,1.4552642423847821,Shape+Texture
+71,images/scissors/image_0029.jpg,scissors,train,5.645657972579292,-1.3739919469520077,Shape+Texture
