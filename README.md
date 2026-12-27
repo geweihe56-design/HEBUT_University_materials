@@ -1,13 +1,5 @@
 # 🎓 HEBUT_University_materials | 河北工业大学学习资料整理与共享
 
-<p align="center">
-  <img src="https://img.shields.io/badge/University-HEBUT%20河北工业大学-00529B?style=flat-square" alt="HEBUT" />
-  <img src="https://img.shields.io/badge/College-人工智能与数据科学学院-1E88E5?style=flat-square" alt="School of Artificial Intelligence" />
-  <img src="https://img.shields.io/badge/Major-数据科学与大数据技术-26A69A?style=flat-square" alt="Major" />
-  <img src="https://img.shields.io/github/stars/geweihe56-design/HEBUT_University_materials?style=flat-square&color=FFB300" alt="GitHub Stars" />
-  <img src="https://img.shields.io/github/forks/geweihe56-design/HEBUT_University_materials?style=flat-square&color=43A047" alt="GitHub Forks" />
-</p>
-
 > **中文简介**：本仓库基于作者在**河北工业大学（HEBUT）人工智能与数据科学学院（智能院）数据科学与大数据技术专业**的真实学习经历整理，并结合部分公开搜集的学习资源汇总而成。内容涵盖**全国大学生数学建模竞赛实战全套资料、智能院计算机/数据系 20+ 门核心课程实验与课设、全校 45+ 门公共课及专业课期末复习题库与教材、河北工业大学专属汇报 PPT 模板以及通识选修课资料**，希望能为工大同学的课程学习、实验复现、期末备考与学科竞赛提供实用参考。
 >
 > **English Summary**: Compiled based on authentic university coursework at the School of Artificial Intelligence (School of Intelligent Systems), Hebei University of Technology (HEBUT), together with publicly available study resources. This collection covers CUMCM mathematical modeling competition materials, 20+ computer science & data science course labs/projects, 45+ final exam review banks and textbooks, HEBUT-themed PPT templates, and elective course materials.
