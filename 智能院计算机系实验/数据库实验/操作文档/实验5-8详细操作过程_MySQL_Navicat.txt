@@ -1,0 +1,870 @@
+﻿五、实验五 安全性语言实验
+本实验的连接顺序：
+第（1）—（4）题：使用原来的管理员连接 localhost_3306。
+第（5）题①：新建 David 连接，用 David 验证权限。
+第（5）题②：新建 Mike 连接，用 Mike 验证权限已回收。
+连接名称只是 Navicat 中的显示名称，实际登录身份由连接设置中的“用户名”决定。
+
+先在当前空白编辑区粘贴以下语句，点击“运行”：
+SELECT CURRENT_USER();
+
+下方结果应显示你的管理员账号，例如 root@localhost。若不是管理员，先打开原来用于建表的管理员连接，再新建查询。仅凭连接名称 localhost_3306 不能确认是 root。
+
+角色就是一组权限：purchase 表示采购，sales 表示销售，customer 表示客户；query、staff、manager 分别表示查询、职员、经理角色。
+采购管理 part、supplier、partsupp；销售管理 orders、lineitem；客户管理 customer、nation、region。
+
+5.1 第（1）题 创建用户
+将下面从第一条 CREATE USER 到最后一条 GRANT 的 SQL 整段复制到编辑区，点击“运行”。
+这段会创建三个经理和三个职员，并授予经理创建用户或角色的权限。引号中的口令是实际登录密码，请保留供第（5）题使用；如果以前已经改过密码，以当时设置的为准。
+
+CREATE USER 'David'@'localhost' IDENTIFIED BY 'David123456';
+CREATE USER 'Tom'@'localhost' IDENTIFIED BY 'Tom123456';
+CREATE USER 'Jerry'@'localhost' IDENTIFIED BY 'Jerry123456';
+CREATE USER 'Marry'@'localhost' IDENTIFIED BY 'Marry123456';
+CREATE USER 'Jack'@'localhost' IDENTIFIED BY 'Jack123456';
+CREATE USER 'Mike'@'localhost' IDENTIFIED BY 'Mike123456';
+
+GRANT CREATE USER ON *.* TO
+    'David'@'localhost', 'Tom'@'localhost', 'Jerry'@'localhost';
+
+结果：六个账号创建成功，三个经理获授权。继续使用同一管理员查询窗口。
+
+5.2 第（2）题 创建角色并分配权限
+先复制下面这一条 CREATE ROLE（从 CREATE ROLE 到最后的分号），点击“运行”，一次创建九个角色：
+
+CREATE ROLE
+ 'r_purchase_query'@'localhost',
+ 'r_sales_query'@'localhost',
+ 'r_customer_query'@'localhost',
+ 'r_purchase_staff'@'localhost',
+ 'r_sales_staff'@'localhost',
+ 'r_customer_staff'@'localhost',
+ 'r_purchase_manager'@'localhost',
+ 'r_sales_manager'@'localhost',
+ 'r_customer_manager'@'localhost';
+
+① 给查询角色授权
+仍在管理员窗口。将下面八条 GRANT SELECT 一起复制并运行。
+含义：每个查询角色只能查询本部门的表。
+
+GRANT SELECT ON test.part TO 'r_purchase_query'@'localhost';
+GRANT SELECT ON test.supplier TO 'r_purchase_query'@'localhost';
+GRANT SELECT ON test.partsupp TO 'r_purchase_query'@'localhost';
+
+GRANT SELECT ON test.orders TO 'r_sales_query'@'localhost';
+GRANT SELECT ON test.lineitem TO 'r_sales_query'@'localhost';
+
+GRANT SELECT ON test.customer TO 'r_customer_query'@'localhost';
+GRANT SELECT ON test.nation TO 'r_customer_query'@'localhost';
+GRANT SELECT ON test.region TO 'r_customer_query'@'localhost';
+
+② 给职员角色授权
+将本小段全部 GRANT 语句复制并运行。
+含义：职员继承本部门查询角色，并增加本部门表的插入权限。
+
+GRANT 'r_purchase_query'@'localhost' TO 'r_purchase_staff'@'localhost';
+GRANT INSERT ON test.part TO 'r_purchase_staff'@'localhost';
+GRANT INSERT ON test.supplier TO 'r_purchase_staff'@'localhost';
+GRANT INSERT ON test.partsupp TO 'r_purchase_staff'@'localhost';
+
+GRANT 'r_sales_query'@'localhost' TO 'r_sales_staff'@'localhost';
+GRANT INSERT ON test.orders TO 'r_sales_staff'@'localhost';
+GRANT INSERT ON test.lineitem TO 'r_sales_staff'@'localhost';
+
+GRANT 'r_customer_query'@'localhost' TO 'r_customer_staff'@'localhost';
+GRANT INSERT ON test.customer TO 'r_customer_staff'@'localhost';
+GRANT INSERT ON test.nation TO 'r_customer_staff'@'localhost';
+GRANT INSERT ON test.region TO 'r_customer_staff'@'localhost';
+
+③ 给经理角色授权
+将本小段全部 GRANT 语句复制并运行。
+含义：经理完全控制本部门的表，并能查询其他部门的表。
+
+GRANT ALL PRIVILEGES ON test.part TO 'r_purchase_manager'@'localhost';
+GRANT ALL PRIVILEGES ON test.supplier TO 'r_purchase_manager'@'localhost';
+GRANT ALL PRIVILEGES ON test.partsupp TO 'r_purchase_manager'@'localhost';
+GRANT 'r_sales_query'@'localhost', 'r_customer_query'@'localhost'
+TO 'r_purchase_manager'@'localhost';
+
+GRANT ALL PRIVILEGES ON test.orders TO 'r_sales_manager'@'localhost';
+GRANT ALL PRIVILEGES ON test.lineitem TO 'r_sales_manager'@'localhost';
+GRANT 'r_purchase_query'@'localhost', 'r_customer_query'@'localhost'
+TO 'r_sales_manager'@'localhost';
+
+GRANT ALL PRIVILEGES ON test.customer TO 'r_customer_manager'@'localhost';
+GRANT ALL PRIVILEGES ON test.nation TO 'r_customer_manager'@'localhost';
+GRANT ALL PRIVILEGES ON test.region TO 'r_customer_manager'@'localhost';
+GRANT 'r_purchase_query'@'localhost', 'r_sales_query'@'localhost'
+TO 'r_customer_manager'@'localhost';
+
+经理转授本部门职员角色的权限在下一题一并设置。
+
+5.3 第（3）题 给经理、职员分配角色
+所在窗口：仍是 localhost_3306 管理员窗口。
+先复制下面九条 GRANT 并运行，把角色分配给对应用户。WITH ADMIN OPTION 允许经理把本部门职员角色授予职员。
+
+GRANT 'r_purchase_manager'@'localhost' TO 'David'@'localhost';
+GRANT 'r_sales_manager'@'localhost' TO 'Tom'@'localhost';
+GRANT 'r_customer_manager'@'localhost' TO 'Jerry'@'localhost';
+
+GRANT 'r_purchase_staff'@'localhost' TO 'Marry'@'localhost';
+GRANT 'r_sales_staff'@'localhost' TO 'Jack'@'localhost';
+GRANT 'r_customer_staff'@'localhost' TO 'Mike'@'localhost';
+
+GRANT 'r_purchase_staff'@'localhost' TO 'David'@'localhost' WITH ADMIN OPTION;
+GRANT 'r_sales_staff'@'localhost' TO 'Tom'@'localhost' WITH ADMIN OPTION;
+GRANT 'r_customer_staff'@'localhost' TO 'Jerry'@'localhost' WITH ADMIN OPTION;
+
+上面授权成功后，再复制下面六条 SET DEFAULT ROLE 并运行。
+作用：用户通过新连接登录时，自动启用所分配的角色。此时还不切换账号。
+
+SET DEFAULT ROLE 'r_purchase_manager'@'localhost' TO 'David'@'localhost';
+SET DEFAULT ROLE 'r_sales_manager'@'localhost' TO 'Tom'@'localhost';
+SET DEFAULT ROLE 'r_customer_manager'@'localhost' TO 'Jerry'@'localhost';
+SET DEFAULT ROLE 'r_purchase_staff'@'localhost' TO 'Marry'@'localhost';
+SET DEFAULT ROLE 'r_sales_staff'@'localhost' TO 'Jack'@'localhost';
+SET DEFAULT ROLE 'r_customer_staff'@'localhost' TO 'Mike'@'localhost';
+
+5.4 第（4）题 回收权限
+所在窗口：localhost_3306 管理员窗口。
+① 复制下面这一条并运行，回收客户经理角色对顾客表 customer 的查看权限：
+
+REVOKE SELECT ON test.customer FROM 'r_customer_manager'@'localhost';
+
+② 再复制下面这一条并运行，回收 Mike 的客户部门职员角色：
+
+REVOKE 'r_customer_staff'@'localhost' FROM 'Mike'@'localhost';
+
+5.5 第（5）题 验证权限
+本题需要使用不同用户登录。第（1）—（4）题都成功后再做本题。
+
+① 使用 David 验证采购经理权限
+
+A. 创建 David 的 Navicat 连接
+1. 点击软件左上角“连接”，选择“MySQL”，打开新建连接窗口。
+2. 填写：
+   连接名：实验五_David
+   主机：localhost
+   端口：3306（如果原管理员连接使用其他端口，填写与原连接相同的值）
+   用户名：David
+   密码：David123456（若第（1）题修改过，填你实际设置的密码）
+3. 点击“测试连接”。提示成功后点击“确定”，保存连接。
+4. 左侧会出现“实验五_David”。双击打开该连接，再双击它下面的 test 数据库。
+5. 单击顶部“新建查询”。检查新查询编辑区上方：连接为“实验五_David”，数据库为“test”。后面 David 的 SQL 全部在这个窗口执行。
+6. 先运行：
+
+SELECT CURRENT_USER();
+SET ROLE 'r_purchase_manager'@'localhost';
+
+CURRENT_USER() 的结果应为 David@localhost。SET ROLE 只是启用采购经理角色，不是切换登录用户。
+
+B. 验证查询权限
+把下面八条查询放入 David 编辑区。每次选中一条完整 SELECT，再点击“运行已选择的”，查看对应结果。
+本部门三张表和其他部门五张表都应能查询：
+
+SELECT * FROM test.part LIMIT 1;
+SELECT * FROM test.supplier LIMIT 1;
+SELECT * FROM test.partsupp LIMIT 1;
+SELECT * FROM test.orders LIMIT 1;
+SELECT * FROM test.lineitem LIMIT 1;
+SELECT * FROM test.customer LIMIT 1;
+SELECT * FROM test.nation LIMIT 1;
+SELECT * FROM test.region LIMIT 1;
+
+LIMIT 1 表示只显示一条记录，方便查看结果。
+
+C. 验证采购部门的插入、修改、删除权限
+以下各段始终在同一个 David 查询窗口执行。先运行：
+
+SELECT * FROM test.part WHERE partkey = 990030;
+
+无记录时继续。若已有记录，把本小节所有 990030 统一换成未使用的零件编号。
+
+第一段：开始验证事务，插入一条验证记录。选中下面三行一起运行，预期插入成功：
+
+START TRANSACTION;
+INSERT INTO test.part (partkey, name, retailprice)
+VALUES (990030, '采购权限测试件', 10.00);
+
+第二段：修改并查询，预期价格为 12.00：
+
+UPDATE test.part SET retailprice = 12.00 WHERE partkey = 990030;
+SELECT partkey, name, retailprice FROM test.part WHERE partkey = 990030;
+
+第三段：删除并查询，预期无记录：
+
+DELETE FROM test.part WHERE partkey = 990030;
+SELECT * FROM test.part WHERE partkey = 990030;
+
+保存结果后，单独运行下面这条，结束验证事务并撤销本组临时数据变化：
+
+ROLLBACK;
+
+D. 验证不能修改其他部门的表
+仍在 David 窗口，单独运行下面一条：
+
+UPDATE test.customer SET name = name WHERE custkey = -2147483648;
+
+预期出现 UPDATE 权限不足。这是本题要求观察的拒绝结果，出现该错误后可以继续下一项。
+
+E. 验证能给本部门职员分配角色
+仍在 David 窗口运行：
+
+GRANT 'r_purchase_staff'@'localhost' TO 'Marry'@'localhost';
+
+预期授权成功。Marry 在第（3）题已获得该角色，这里用于验证 David 有转授权限。
+
+② 验证 Mike 的职员权限已经回收
+指导书在此处再次写“回收 Mike 的客户部门职员权限”，与第（4）题②重复。第（4）题已完成回收，这里直接验证结果。
+
+A. 创建 Mike 的 Navicat 连接
+1. 再次点击左上角“连接”→“MySQL”。
+2. 填写：
+   连接名：实验五_Mike
+   主机：localhost
+   端口：与管理员连接相同，通常为 3306
+   用户名：Mike
+   密码：Lab!2026_Ce5s#F（若第（1）题修改过，填实际密码）
+3. 点击“测试连接”，成功后点击“确定”。双击左侧“实验五_Mike”打开。
+4. 选中“实验五_Mike”，点击顶部“新建查询”。如果以前已经建过 Mike 连接，先右键该连接关闭，再双击重新连接，之后新建查询。
+5. 确认查询编辑区上方连接是“实验五_Mike”。权限回收后可能看不到 test 数据库，数据库下拉框可以不选；下面使用 test.customer 指定表。
+
+B. 在 Mike 查询窗口先运行：
+
+SELECT CURRENT_USER();
+
+应显示 Mike@localhost。再单独运行：
+
+SELECT * FROM test.customer LIMIT 1;
+
+预期出现 SELECT 权限不足，说明 Mike 已不能通过原职员角色查询顾客表。能登录 MySQL 与能读取 test.customer 是两件事，测试连接成功是正常的。
+
+完成后如需继续其他实验，回到左侧 localhost_3306 管理员连接，打开 test 并新建查询。
+
+
+六、实验六 完整性语言实验
+
+6.1 第（1）题 创建 Supplier1，定义列级主键
+CREATE TABLE Supplier1 (
+    suppkey INT PRIMARY KEY,
+    name CHAR(100),
+    address VARCHAR(100),
+    nationkey INT,
+    phone CHAR(30),
+    acctbal DECIMAL(12,2),
+    comment VARCHAR(100),
+    CONSTRAINT fk_supplier1_nation FOREIGN KEY (nationkey)
+        REFERENCES nation(nationkey)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+6.2 第（2）题 创建 Supplier2，定义表级主键
+CREATE TABLE Supplier2 (
+    suppkey INT NOT NULL,
+    name CHAR(100),
+    address VARCHAR(100),
+    nationkey INT,
+    phone CHAR(30),
+    acctbal DECIMAL(12,2),
+    comment VARCHAR(100),
+    PRIMARY KEY (suppkey),
+    CONSTRAINT fk_supplier2_nation FOREIGN KEY (nationkey)
+        REFERENCES nation(nationkey)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+6.3 第（3）题 创建 Supplier3 后添加主键
+CREATE TABLE Supplier3 (
+    suppkey INT NOT NULL,
+    name CHAR(100),
+    address VARCHAR(100),
+    nationkey INT,
+    phone CHAR(30),
+    acctbal DECIMAL(12,2),
+    comment VARCHAR(100),
+    CONSTRAINT fk_supplier3_nation FOREIGN KEY (nationkey)
+        REFERENCES nation(nationkey)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+ALTER TABLE Supplier3 ADD PRIMARY KEY (suppkey);
+
+6.4 第（4）题 定义 PartSupp1 的联合主键
+CREATE TABLE PartSupp1 (
+    partkey INT NOT NULL,
+    suppkey INT NOT NULL,
+    availqty INT,
+    supplycost DECIMAL(10,2),
+    comment VARCHAR(200),
+    PRIMARY KEY (partkey, suppkey),
+    CONSTRAINT fk_partsupp1_part FOREIGN KEY (partkey)
+        REFERENCES part(partkey),
+    CONSTRAINT fk_partsupp1_supplier FOREIGN KEY (suppkey)
+        REFERENCES supplier(suppkey)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+6.5 第（5）题 定义 nation1 的主键和唯一约束
+CREATE TABLE nation1 (
+    nationkey INT NOT NULL,
+    name CHAR(25) NOT NULL,
+    regionkey INT,
+    comment VARCHAR(150),
+    PRIMARY KEY (nationkey),
+    CONSTRAINT uq_nation1_name UNIQUE (name)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+6.6 第（6）题 插入两条相同记录，验证实体完整性
+先执行第一条并提交，再单独执行第二条。
+INSERT INTO nation1 (nationkey, name, regionkey, comment)
+VALUES (1, '中国', 1, '完整性验证');
+COMMIT;
+
+INSERT INTO nation1 (nationkey, name, regionkey, comment)
+VALUES (1, '中国', 1, '完整性验证');
+
+第二条应报重复键错误，表中只有一条记录：
+
+SELECT * FROM nation1;
+
+6.7 第（7）题 删除 nation1 的主码
+ALTER TABLE nation1 DROP PRIMARY KEY;
+
+6.8 第（8）题 定义 region1、nation2、nation3 的完整性
+先定义 region1 主键，再定义 nation2 的列级引用、nation3 的表级外键。
+CREATE TABLE region1 (
+    regionkey INT NOT NULL,
+    name CHAR(25),
+    comment VARCHAR(150),
+    PRIMARY KEY(regionkey)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE nation2 (
+    nationkey INT NOT NULL PRIMARY KEY,
+    name CHAR(25),
+    regionkey INT REFERENCES region1(regionkey),
+    comment VARCHAR(150)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+MySQL 8.0/8.4 忽略列内 REFERENCES；为实际建立题目要求的参照约束，补充：
+
+ALTER TABLE nation2 ADD CONSTRAINT fk_nation2_region1
+FOREIGN KEY (regionkey) REFERENCES region1(regionkey);
+
+CREATE TABLE nation3 (
+    nationkey INT NOT NULL PRIMARY KEY,
+    name CHAR(25),
+    regionkey INT,
+    comment VARCHAR(150),
+    CONSTRAINT fk_nation3_region1 FOREIGN KEY (regionkey)
+        REFERENCES region1(regionkey)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+6.9 第（9）题 定义 Lineitem1 的参照完整性
+CREATE TABLE Lineitem1 (
+    orderkey INT NOT NULL,
+    partkey INT,
+    suppkey INT,
+    linenumber INT NOT NULL,
+    quantity INT,
+    extendedprice DECIMAL(8,2),
+    discount DECIMAL(3,2),
+    tax DECIMAL(3,2),
+    returnflag CHAR(1),
+    linestatus CHAR(1),
+    shipdate DATE,
+    commitdate DATE,
+    receiptdate DATE,
+    shipinstruct CHAR(25),
+    shipmode CHAR(10),
+    comment VARCHAR(40),
+    PRIMARY KEY (orderkey, linenumber),
+    CONSTRAINT fk_li1_order FOREIGN KEY (orderkey)
+        REFERENCES orders(orderkey),
+    CONSTRAINT fk_li1_part FOREIGN KEY (partkey)
+        REFERENCES part(partkey),
+    CONSTRAINT fk_li1_supplier FOREIGN KEY (suppkey)
+        REFERENCES supplier(suppkey),
+    CONSTRAINT fk_li1_partsupp FOREIGN KEY (partkey, suppkey)
+        REFERENCES partsupp(partkey, suppkey)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+6.10 第（10）题 删除 nation3 的外码
+ALTER TABLE nation3 DROP FOREIGN KEY fk_nation3_region1;
+
+6.11 第（11）题 插入记录，验证参照完整性
+按前面步骤 region1 为空，999999 不存在。
+INSERT INTO nation3 (nationkey, name, regionkey, comment)
+VALUES (1, '参照完整性验证', 999999, '删除外键后的验证');
+COMMIT;
+SELECT * FROM nation3;
+
+预期插入成功：第（10）题已删除外键，参照约束不再起作用。
+
+6.12 第（12）题 定义 nation4.regionkey 默认值为 0
+CREATE TABLE nation4 (
+    nationkey INT NOT NULL PRIMARY KEY,
+    name CHAR(25),
+    regionkey INT DEFAULT 0,
+    comment VARCHAR(150)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+6.13 第（13）题 定义 Lineitem2 的 CHECK 约束
+装运日期小于签收日期；退货标记为 A、R、N。
+CREATE TABLE Lineitem2 (
+    orderkey INT NOT NULL,
+    partkey INT,
+    suppkey INT,
+    linenumber INT NOT NULL,
+    quantity INT,
+    extendedprice DECIMAL(8,2),
+    discount DECIMAL(3,2),
+    tax DECIMAL(3,2),
+    returnflag CHAR(1),
+    linestatus CHAR(1),
+    shipdate DATE,
+    commitdate DATE,
+    receiptdate DATE,
+    shipinstruct CHAR(25),
+    shipmode CHAR(10),
+    comment VARCHAR(40),
+    PRIMARY KEY (orderkey, linenumber),
+    CONSTRAINT ck_li2_dates CHECK (shipdate < receiptdate),
+    CONSTRAINT ck_li2_returnflag CHECK (
+        returnflag COLLATE utf8mb4_bin IN ('A', 'R', 'N')
+    )
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+6.14 第（14）题 添加非空约束
+ALTER TABLE Lineitem2
+    MODIFY COLUMN partkey INT NOT NULL,
+    MODIFY COLUMN suppkey INT NOT NULL;
+
+6.15 第（15）题 修改记录，验证约束
+Lineitem2 为空，先插入一条满足约束的记录用于本题验证：
+
+INSERT INTO Lineitem2
+(orderkey, linenumber, partkey, suppkey, shipdate, receiptdate, returnflag)
+VALUES (1, 1, 1, 1, '2026-10-01', '2026-10-05', 'N');
+COMMIT;
+
+下面四条分别单独运行，均应被拒绝：前两条违反 CHECK，后两条违反 NOT NULL。
+
+UPDATE Lineitem2 SET shipdate = '2026-10-06'
+WHERE orderkey = 1 AND linenumber = 1;
+
+UPDATE Lineitem2 SET returnflag = 'X'
+WHERE orderkey = 1 AND linenumber = 1;
+
+UPDATE Lineitem2 SET partkey = NULL
+WHERE orderkey = 1 AND linenumber = 1;
+
+UPDATE Lineitem2 SET suppkey = NULL
+WHERE orderkey = 1 AND linenumber = 1;
+
+SELECT * FROM Lineitem2;
+
+记录四次报错及记录保持原值的结果。
+
+七、实验七 存储过程实验
+
+在 Navicat 的 test 库中按题号操作。每次完整选中 DELIMITER $$ 到 DELIMITER ; 创建存储过程，再执行题下的调用语句。
+明细含税折扣价 = extendedprice × (1-discount) × (1+tax)，不再乘 quantity。
+下列计算将空金额、空折扣、空税率按 0 处理；无明细订单的总价为 0。
+调用成功后执行 COMMIT。若报错，先处理错误再提交。
+
+7.1 第（1）题 proc1 更新所有订单总价并执行
+
+DELIMITER $$
+CREATE PROCEDURE proc1()
+BEGIN
+    UPDATE orders
+    SET totalprice = (
+        SELECT IFNULL(ROUND(SUM(IFNULL(extendedprice, 0)
+                             * (1 - IFNULL(discount, 0))
+                             * (1 + IFNULL(tax, 0))), 2), 0)
+        FROM lineitem
+        WHERE lineitem.orderkey = orders.orderkey
+    );
+END$$
+DELIMITER ;
+
+CALL proc1();
+COMMIT;
+
+7.2 第（2）题 proc2 更新给定订单总价并执行
+
+DELIMITER $$
+CREATE PROCEDURE proc2(IN p_orderkey INT)
+BEGIN
+    DECLARE v_total DECIMAL(20,2);
+
+    SELECT IFNULL(ROUND(SUM(IFNULL(extendedprice, 0)
+                         * (1 - IFNULL(discount, 0))
+                         * (1 + IFNULL(tax, 0))), 2), 0)
+    INTO v_total
+    FROM lineitem
+    WHERE orderkey = p_orderkey;
+
+    UPDATE orders
+    SET totalprice = v_total
+    WHERE orderkey = p_orderkey;
+END$$
+DELIMITER ;
+
+以下从已有订单中选择实际编号作为参数：
+
+SET @order_key = (SELECT MIN(orderkey) FROM orders);
+CALL proc2(@order_key);
+COMMIT;
+
+7.3 第（3）题 proc3 更新给定顾客的所有订单总价并执行
+
+DELIMITER $$
+CREATE PROCEDURE proc3(IN p_custkey INT)
+BEGIN
+    UPDATE orders
+    SET totalprice = (
+        SELECT IFNULL(ROUND(SUM(IFNULL(extendedprice, 0)
+                             * (1 - IFNULL(discount, 0))
+                             * (1 + IFNULL(tax, 0))), 2), 0)
+        FROM lineitem
+        WHERE lineitem.orderkey = orders.orderkey
+    )
+    WHERE custkey = p_custkey;
+END$$
+DELIMITER ;
+
+以下从已有订单中选择顾客编号作为参数：
+
+SET @customer_key = (SELECT MIN(custkey) FROM orders WHERE custkey IS NOT NULL);
+CALL proc3(@customer_key);
+COMMIT;
+
+7.4 第（4）题 proc4 更新顾客订单并输出合计总价
+proc4 内部先调用 7.3 的 proc3 更新订单，再用 OUT 参数 p_total 返回该顾客所有订单的总价。
+
+DELIMITER $$
+CREATE PROCEDURE proc4(IN p_custkey INT, OUT p_total DECIMAL(20,2))
+BEGIN
+    CALL proc3(p_custkey);
+
+    SELECT IFNULL(SUM(totalprice), 0) INTO p_total
+    FROM orders
+    WHERE custkey = p_custkey;
+END$$
+DELIMITER ;
+
+以下从已有订单中选择顾客编号作为参数：
+
+SET @customer_key = (SELECT MIN(custkey) FROM orders WHERE custkey IS NOT NULL);
+CALL proc4(@customer_key, @customer_total);
+COMMIT;
+SELECT @customer_total AS 顾客订单总价;
+
+7.5 第（5）题 删除 proc4
+
+DROP PROCEDURE proc4;
+
+7.6 第（6）题 proc5 使用游标更新某年订单总价并执行
+先声明普通变量，再声明 done、游标和异常处理程序。第一次 FETCH 在循环前执行，取不到记录时 done 变为 FALSE，循环结束。
+每取到一个订单号，就调用 7.2 的 proc2 更新该订单的总价。
+
+DELIMITER $$
+CREATE PROCEDURE proc5(IN p_year INT)
+BEGIN
+    DECLARE v_orderkey INT;
+    DECLARE done INT DEFAULT TRUE;
+    DECLARE cur_orders CURSOR FOR
+        SELECT orderkey
+        FROM orders
+        WHERE YEAR(orderdate) = p_year;
+    DECLARE CONTINUE HANDLER FOR NOT FOUND SET done = FALSE;
+
+    OPEN cur_orders;
+    FETCH cur_orders INTO v_orderkey;
+    WHILE done DO
+        CALL proc2(v_orderkey);
+        FETCH cur_orders INTO v_orderkey;
+    END WHILE;
+    CLOSE cur_orders;
+END$$
+DELIMITER ;
+
+以下以 2020 年为调用示例：
+
+CALL proc5(2020);
+COMMIT;
+
+7.7 第（7）题 proc6 使用游标标记年订单总额超过阈值的顾客
+游标只取当年订单总额严格大于阈值的顾客编号，每取到一个编号就更新该顾客的备注。
+
+DELIMITER $$
+CREATE PROCEDURE proc6(IN p_year INT, IN p_threshold INT)
+BEGIN
+    DECLARE v_custkey INT;
+    DECLARE done INT DEFAULT TRUE;
+    DECLARE cur_customers CURSOR FOR
+        SELECT custkey
+        FROM orders
+        WHERE YEAR(orderdate) = p_year AND custkey IS NOT NULL
+        GROUP BY custkey
+        HAVING SUM(totalprice) > p_threshold;
+    DECLARE CONTINUE HANDLER FOR NOT FOUND SET done = FALSE;
+
+    OPEN cur_customers;
+    FETCH cur_customers INTO v_custkey;
+    WHILE done DO
+        UPDATE customer
+        SET comment = 'SVIP'
+        WHERE custkey = v_custkey;
+
+        FETCH cur_customers INTO v_custkey;
+    END WHILE;
+    CLOSE cur_customers;
+END$$
+DELIMITER ;
+
+以下以 2020 年、100000 元阈值为调用示例：
+
+CALL proc6(2020, 100000);
+COMMIT;
+
+八、实验八 触发器实验
+
+在 test 库使用已有的 lineitem、orders、partsupp。指导书的 extendeprice 按实际字段 extendedprice 编写。
+每个 DELIMITER 创建段完整执行。触发器会自动执行，无需 CALL。插入用 NEW，删除用 OLD，修改时 OLD 和 NEW 分别表示修改前、后的记录。
+第①—③项定义触发器，第④项验证。在同一查询窗口执行每组验证，最后 ROLLBACK 撤销验证数据变化。
+
+8.1 第（1）题 AFTER 触发器
+
+① 修改明细后更新订单总价
+按 NEW.orderkey 汇总修改后的明细。只有明细所属订单改变时，才需要同时重算原订单的总价。
+
+DELIMITER $$
+CREATE TRIGGER trg_lineitem_au
+AFTER UPDATE ON lineitem
+FOR EACH ROW
+BEGIN
+    DECLARE v_total DECIMAL(20,2);
+
+    IF OLD.orderkey <> NEW.orderkey THEN
+        SELECT IFNULL(ROUND(SUM(IFNULL(extendedprice, 0)
+                             * (1 - IFNULL(discount, 0))
+                             * (1 + IFNULL(tax, 0))), 2), 0)
+        INTO v_total
+        FROM lineitem
+        WHERE orderkey = OLD.orderkey;
+
+        UPDATE orders
+        SET totalprice = v_total
+        WHERE orderkey = OLD.orderkey;
+    END IF;
+
+    SELECT IFNULL(ROUND(SUM(IFNULL(extendedprice, 0)
+                         * (1 - IFNULL(discount, 0))
+                         * (1 + IFNULL(tax, 0))), 2), 0)
+    INTO v_total
+    FROM lineitem
+    WHERE orderkey = NEW.orderkey;
+
+    UPDATE orders
+    SET totalprice = v_total
+    WHERE orderkey = NEW.orderkey;
+END$$
+DELIMITER ;
+
+② 新增明细后更新订单总价
+
+DELIMITER $$
+CREATE TRIGGER trg_lineitem_ai
+AFTER INSERT ON lineitem
+FOR EACH ROW
+BEGIN
+    DECLARE v_total DECIMAL(20,2);
+
+    SELECT IFNULL(ROUND(SUM(IFNULL(extendedprice, 0)
+                         * (1 - IFNULL(discount, 0))
+                         * (1 + IFNULL(tax, 0))), 2), 0)
+    INTO v_total
+    FROM lineitem
+    WHERE orderkey = NEW.orderkey;
+
+    UPDATE orders
+    SET totalprice = v_total
+    WHERE orderkey = NEW.orderkey;
+END$$
+DELIMITER ;
+
+③ 删除明细后更新订单总价
+
+DELIMITER $$
+CREATE TRIGGER trg_lineitem_ad
+AFTER DELETE ON lineitem
+FOR EACH ROW
+BEGIN
+    DECLARE v_total DECIMAL(20,2);
+
+    SELECT IFNULL(ROUND(SUM(IFNULL(extendedprice, 0)
+                         * (1 - IFNULL(discount, 0))
+                         * (1 + IFNULL(tax, 0))), 2), 0)
+    INTO v_total
+    FROM lineitem
+    WHERE orderkey = OLD.orderkey;
+
+    UPDATE orders
+    SET totalprice = v_total
+    WHERE orderkey = OLD.orderkey;
+END$$
+DELIMITER ;
+
+④ 验证三个 AFTER 触发器
+先取得现有明细编号及一个未使用的新行号；若取得 NULL，说明没有可用记录，停止该组验证。
+
+SET @tr_order = NULL, @tr_line = NULL, @tr_part = NULL, @tr_supp = NULL;
+SELECT orderkey, linenumber, partkey, suppkey
+INTO @tr_order, @tr_line, @tr_part, @tr_supp
+FROM lineitem
+WHERE partkey IS NOT NULL AND suppkey IS NOT NULL
+  AND extendedprice IS NOT NULL AND extendedprice <= 999998.99
+ORDER BY orderkey, linenumber LIMIT 1;
+SET @tr_newline = (SELECT MAX(linenumber)+1 FROM lineitem WHERE orderkey=@tr_order);
+SELECT @tr_order, @tr_line, @tr_part, @tr_supp, @tr_newline;
+
+A. 修改明细后，比较订单总价与明细含税折扣价之和，两者应相同：
+
+START TRANSACTION;
+UPDATE lineitem
+SET extendedprice=extendedprice+1, discount=0.10, tax=0.13
+WHERE orderkey=@tr_order AND linenumber=@tr_line;
+
+SELECT totalprice AS 订单总价,
+       (SELECT ROUND(SUM(COALESCE(extendedprice,0)*(1-COALESCE(discount,0))*(1+COALESCE(tax,0))),2)
+        FROM lineitem WHERE orderkey=@tr_order) AS 明细合计
+FROM orders WHERE orderkey=@tr_order;
+
+B. 插入明细后，总价应比 A 增加 101.70：
+
+INSERT INTO lineitem
+(orderkey,partkey,suppkey,linenumber,quantity,extendedprice,discount,tax)
+VALUES (@tr_order,@tr_part,@tr_supp,@tr_newline,1,100.00,0.10,0.13);
+SELECT totalprice FROM orders WHERE orderkey=@tr_order;
+
+C. 删除新增明细后，总价应回到 A 的金额：
+
+DELETE FROM lineitem WHERE orderkey=@tr_order AND linenumber=@tr_newline;
+SELECT totalprice FROM orders WHERE orderkey=@tr_order;
+
+保存验证结果后执行：
+
+ROLLBACK;
+
+先完成本组验证，再创建下面的 BEFORE 触发器。
+
+8.2 第（2）题 BEFORE 触发器
+修改数量和插入明细时只检查库存。删除明细时按原零件编号和供应商编号归还数量。
+
+① 修改数量前检查可用数量
+
+DELIMITER $$
+CREATE TRIGGER trg_lineitem_bu
+BEFORE UPDATE ON lineitem
+FOR EACH ROW
+BEGIN
+    DECLARE v_avail INT;
+    DECLARE EXIT HANDLER FOR NOT FOUND
+        SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = '供应记录不存在';
+
+    IF NEW.quantity IS NOT NULL AND (OLD.quantity IS NULL OR NEW.quantity <> OLD.quantity) THEN
+        SELECT availqty INTO v_avail
+        FROM partsupp
+        WHERE partkey = NEW.partkey AND suppkey = NEW.suppkey;
+
+        IF v_avail IS NULL OR NEW.quantity > v_avail THEN
+            SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = '可用数量为空或可用数量不足';
+        END IF;
+    END IF;
+END$$
+DELIMITER ;
+
+② 插入明细前检查可用数量
+
+DELIMITER $$
+CREATE TRIGGER trg_lineitem_bi
+BEFORE INSERT ON lineitem
+FOR EACH ROW
+BEGIN
+    DECLARE v_avail INT;
+    DECLARE EXIT HANDLER FOR NOT FOUND
+        SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = '供应记录不存在';
+
+    IF NEW.quantity IS NOT NULL THEN
+        SELECT availqty INTO v_avail
+        FROM partsupp
+        WHERE partkey = NEW.partkey AND suppkey = NEW.suppkey;
+
+        IF v_avail IS NULL OR NEW.quantity > v_avail THEN
+            SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = '可用数量为空或可用数量不足';
+        END IF;
+    END IF;
+END$$
+DELIMITER ;
+
+③ 删除明细前归还数量
+
+DELIMITER $$
+CREATE TRIGGER trg_lineitem_bd
+BEFORE DELETE ON lineitem
+FOR EACH ROW
+BEGIN
+    UPDATE partsupp
+    SET availqty = availqty + IFNULL(OLD.quantity, 0)
+    WHERE partkey = OLD.partkey AND suppkey = OLD.suppkey;
+END$$
+DELIMITER ;
+
+④ 验证三个 BEFORE 触发器
+选择一条有可用数量的现有明细，取得新行号；若取得 NULL，停止本组验证。
+
+SET @bf_order=NULL, @bf_line=NULL, @bf_part=NULL, @bf_supp=NULL, @bf_avail=NULL;
+SELECT l.orderkey,l.linenumber,l.partkey,l.suppkey,ps.availqty
+INTO @bf_order,@bf_line,@bf_part,@bf_supp,@bf_avail
+FROM lineitem l
+JOIN partsupp ps ON ps.partkey=l.partkey AND ps.suppkey=l.suppkey
+WHERE ps.availqty>=1 AND ps.availqty<2147483647
+  AND l.quantity IS NOT NULL AND l.quantity<>1 AND l.quantity<>ps.availqty+1
+ORDER BY l.orderkey,l.linenumber LIMIT 1;
+SET @bf_newline=(SELECT MAX(linenumber)+1 FROM lineitem WHERE orderkey=@bf_order);
+SELECT @bf_order,@bf_line,@bf_part,@bf_supp,@bf_avail,@bf_newline;
+
+START TRANSACTION;
+
+A. 单独执行超量修改，预期报可用数量不足：
+
+UPDATE lineitem SET quantity=@bf_avail+1
+WHERE orderkey=@bf_order AND linenumber=@bf_line;
+
+再改为 1，预期成功：
+
+UPDATE lineitem SET quantity=1
+WHERE orderkey=@bf_order AND linenumber=@bf_line;
+SELECT quantity FROM lineitem WHERE orderkey=@bf_order AND linenumber=@bf_line;
+
+B. 单独执行超量插入，预期报可用数量不足：
+
+INSERT INTO lineitem
+(orderkey,partkey,suppkey,linenumber,quantity,extendedprice,discount,tax)
+VALUES (@bf_order,@bf_part,@bf_supp,@bf_newline,@bf_avail+1,100,0,0);
+
+再插入数量为 1 的明细，预期成功：
+
+INSERT INTO lineitem
+(orderkey,partkey,suppkey,linenumber,quantity,extendedprice,discount,tax)
+VALUES (@bf_order,@bf_part,@bf_supp,@bf_newline,1,100,0,0);
+SELECT * FROM lineitem WHERE orderkey=@bf_order AND linenumber=@bf_newline;
+
+C. 删除刚插入的明细，供应可用数量应增加 1：
+
+SELECT availqty FROM partsupp WHERE partkey=@bf_part AND suppkey=@bf_supp;
+DELETE FROM lineitem WHERE orderkey=@bf_order AND linenumber=@bf_newline;
+SELECT availqty FROM partsupp WHERE partkey=@bf_part AND suppkey=@bf_supp;
+
+保存三项验证结果后执行：
+
+ROLLBACK;

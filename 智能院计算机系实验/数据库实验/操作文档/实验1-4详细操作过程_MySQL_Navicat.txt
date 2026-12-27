@@ -1,0 +1,875 @@
+﻿一、实验一 数据库定义及数据导入
+1.1 连接本机 MySQL
+（1）打开 Navicat Premium，选择“连接”或“新建连接”→“MySQL”。
+（2）填写密码：安装 MySQL 时设置的密码
+（3）点击“测试连接”，提示成功后点击“确定”。
+（4）双击左侧连接名，展开连接。
+（5）新建查询并执行：
+
+SELECT VERSION() mysql_version,
+       CURRENT_USER() authenticated_account,
+       @@port server_port;
+
+说明：CURRENT_USER() 显示服务器实际匹配的账号，实验五验证权限时也要查看它。
+如果报 2003，检查 Windows“服务”里 MySQL 服务是否启动，以及端口是否正确。
+如果报 1045，检查账号、密码和主机匹配，不要把 Navicat 的连接名当成数据库用户名。
+
+1.2 使用菜单创建 test 数据库
+（1）右键左侧 MySQL 连接，选择“新建数据库”。
+（2）数据库名填写 test，字符集选择 utf8mb4，排序规则选择 utf8mb4_unicode_ci。
+（3）点击确定，双击 test 打开数据库。
+（4）在 test 上新建查询，执行：
+
+USE test;
+SELECT DATABASE() current_database;
+
+预期 current_database 为 test。截图保留创建数据库后的左侧目录。
+若界面菜单名称与本文略有区别，以当前版本中相同含义的菜单为准。
+
+1.3 使用 SQL 按顺序创建八张表
+操作方法：在 test 的查询窗口中复制下面的 SQL，运行。
+八张表的顺序是 region、nation、supplier、part、partsupp、customer、orders、lineitem。
+以下 CREATE TABLE 只运行一次。如果提示表已存在，先检查结构，不要直接删表重建。
+
+USE test;
+SET NAMES utf8mb4;
+
+CREATE TABLE region (
+    regionkey INT NOT NULL,
+    name CHAR(25),
+    comment VARCHAR(150),
+    PRIMARY KEY (regionkey)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE nation (
+    nationkey INT NOT NULL,
+    name CHAR(25),
+    regionkey INT,
+    comment VARCHAR(150),
+    PRIMARY KEY (nationkey),
+    CONSTRAINT fk_nation_region FOREIGN KEY (regionkey)
+        REFERENCES region(regionkey)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE supplier (
+    suppkey INT NOT NULL,
+    name CHAR(100),
+    address VARCHAR(100),
+    nationkey INT,
+    phone CHAR(30),
+    acctbal DECIMAL(12,2),
+    comment VARCHAR(100),
+    PRIMARY KEY (suppkey),
+    CONSTRAINT fk_supplier_nation FOREIGN KEY (nationkey)
+        REFERENCES nation(nationkey)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE part (
+    partkey INT NOT NULL,
+    name VARCHAR(100),
+    mfgr CHAR(50),
+    brand CHAR(50),
+    ptype VARCHAR(25),
+    size INT,
+    container CHAR(10),
+    retailprice DECIMAL(8,2),
+    comment VARCHAR(20),
+    PRIMARY KEY (partkey)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE partsupp (
+    partkey INT NOT NULL,
+    suppkey INT NOT NULL,
+    availqty INT,
+    supplycost DECIMAL(10,2),
+    comment VARCHAR(200),
+    PRIMARY KEY (partkey, suppkey),
+    CONSTRAINT fk_partsupp_part FOREIGN KEY (partkey)
+        REFERENCES part(partkey),
+    CONSTRAINT fk_partsupp_supplier FOREIGN KEY (suppkey)
+        REFERENCES supplier(suppkey)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE customer (
+    custkey INT NOT NULL,
+    name VARCHAR(25),
+    address VARCHAR(40),
+    nationkey INT,
+    phone CHAR(30),
+    acctbal DECIMAL(12,2),
+    mktsegment CHAR(10),
+    comment VARCHAR(100),
+    PRIMARY KEY (custkey),
+    CONSTRAINT fk_customer_nation FOREIGN KEY (nationkey)
+        REFERENCES nation(nationkey)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE orders (
+    orderkey INT NOT NULL,
+    custkey INT,
+    orderstatus CHAR(1),
+    totalprice DECIMAL(10,2),
+    orderdate DATE,
+    orderpriority CHAR(15),
+    clerk CHAR(16),
+    shippriority CHAR(1),
+    comment VARCHAR(60),
+    PRIMARY KEY (orderkey),
+    CONSTRAINT fk_orders_customer FOREIGN KEY (custkey)
+        REFERENCES customer(custkey)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE lineitem (
+    orderkey INT NOT NULL,
+    partkey INT,
+    suppkey INT,
+    linenumber INT NOT NULL,
+    quantity INT,
+    extendedprice DECIMAL(8,2),
+    discount DECIMAL(3,2),
+    tax DECIMAL(3,2),
+    returnflag CHAR(1),
+    linestatus CHAR(1),
+    shipdate DATE,
+    commitdate DATE,
+    receiptdate DATE,
+    shipinstruct CHAR(25),
+    shipmode CHAR(10),
+    comment VARCHAR(40),
+    PRIMARY KEY (orderkey, linenumber),
+    CONSTRAINT fk_lineitem_orders FOREIGN KEY (orderkey)
+        REFERENCES orders(orderkey),
+    CONSTRAINT fk_lineitem_part FOREIGN KEY (partkey)
+        REFERENCES part(partkey),
+    CONSTRAINT fk_lineitem_supplier FOREIGN KEY (suppkey)
+        REFERENCES supplier(suppkey),
+    CONSTRAINT fk_lineitem_partsupp FOREIGN KEY (partkey, suppkey)
+        REFERENCES partsupp(partkey, suppkey)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+截图：八张表列表、partsupp 复合主键、lineitem 外键定义。
+
+1.4 按提供的导入教程导入原始 CSV
+| CSV 文件 | 导入编码 |
+| region.csv | GBK（936／简体中文） |
+| nation.csv | GBK（936／简体中文） |
+| supplier.csv | GBK（936／简体中文） |
+| part.csv | GBK（936／简体中文） |
+| partsupp.csv | UTF-8 |
+| customer.csv | GBK（936／简体中文） |
+| orders.csv | UTF-8 |   年月日映射YMD-
+| lineitem.csv | UTF-8 |
+
+1.5 创建订单日期降序索引 Dindex
+
+USE test;
+CREATE INDEX Dindex ON orders (orderdate DESC);
+SHOW INDEX FROM orders;
+SHOW CREATE TABLE orders;
+
+预期：索引名为 Dindex，索引列为 orderdate；MySQL 8 的降序索引在 SHOW INDEX 的 Collation 中通常显示 D。
+该语句只执行一次，重复执行会提示索引重名。
+索引并不保证所有查询自动按日期降序输出。
+
+1.6 保存实验一成果
+（1）保存建表 SQL 和索引 SQL。
+（2）截图记录建库、八表结构、导入过程、表行数及 Dindex。
+（3）右键 test →“转储 SQL 文件”→“结构和数据”，导出为“实验一完成_原始数据.sql”。
+（4）导出时确认包含八张表的结构及数据。这份文件供后续需要恢复初始数据时使用。
+
+
+二、实验二 数据查询
+
+2.1 操作及统计口径
+
+在 test 新建查询，执行 USE test;。每题单独运行，截图同时包含 SQL 和结果。
+本次原始文件存在空结果，先按原题查询并记录，再按 2.17 中指导书要求的步骤处理，之后重跑原查询。
+
+
+2.2 第 1 题 查询各地区编号和名称
+SELECT regionkey 地区编号, name 地区名称
+FROM region
+ORDER BY regionkey;
+
+2.3 第 2 题 查询供应商及所在国家
+SELECT supplier.suppkey 供应商编号, supplier.name 供应商名称,supplier.address 供应商地址, supplier.phone 供应商电话, nation.name 供应商所在国家名称
+FROM supplier
+LEFT JOIN nation ON nation.nationkey = supplier.nationkey
+ORDER BY supplier.suppkey;
+
+LEFT JOIN 保留国家字段为空的供应商，符合查询“各个供应商”的要求。
+
+2.4 第 3 题 查询 2023 年 9 月订单金额超过 1 万元的订单
+SELECT o.orderkey 订单编号, c.name 顾客姓名,
+       n.name 国家名称, o.orderdate 订单日期
+FROM orders o
+JOIN customer c ON c.custkey = o.custkey
+LEFT JOIN nation n ON n.nationkey = c.nationkey
+WHERE o.orderdate >= '2023-09-01'
+  AND o.orderdate < '2023-10-01'
+  AND o.totalprice > 10000
+ORDER BY o.orderdate, o.orderkey;
+
+2.5 第 4 题 统计顾客 2023 年订购总金额
+SELECT c.custkey 顾客编号, c.name 顾客姓名,
+       SUM(o.totalprice) 订购总金额
+FROM customer c
+JOIN orders o ON o.custkey = c.custkey
+WHERE o.orderdate >= '2023-01-01'
+  AND o.orderdate < '2024-01-01'
+GROUP BY c.custkey, c.name
+ORDER BY 订购总金额 DESC, c.custkey;
+
+此处输出 2023 年有订单的顾客。不要为了统计订单金额而直接连接多行明细后 SUM(o.totalprice)，否则同一订单会被重复计算。
+
+2.6 第 5 题 统计 2023 年销售总金额超过 100 万元的零件
+SELECT p.partkey 零件编号, p.name 零件名称,
+       p.brand 品牌, p.mfgr 制造厂,
+       SUM(l.extendedprice) 销售总金额
+FROM part p
+JOIN lineitem l ON l.partkey = p.partkey
+JOIN orders o ON o.orderkey = l.orderkey
+WHERE o.orderdate >= '2023-01-01'
+  AND o.orderdate < '2024-01-01'
+GROUP BY p.partkey, p.name, p.brand, p.mfgr
+HAVING SUM(l.extendedprice) > 1000000
+ORDER BY 销售总金额 DESC, p.partkey;
+
+年份以 orders.orderdate 为准，不使用装运日期 shipdate。
+
+2.7 第 6 题 统计 2023 年销售总金额超过 100 万元的供应商
+SELECT s.suppkey 供应商编号, s.name 供应商名称,
+       SUM(l.extendedprice) 销售总金额
+FROM supplier s
+JOIN lineitem l ON l.suppkey = s.suppkey
+JOIN orders o ON o.orderkey = l.orderkey
+WHERE o.orderdate >= '2023-01-01'
+  AND o.orderdate < '2024-01-01'
+GROUP BY s.suppkey, s.name
+HAVING SUM(l.extendedprice) > 1000000
+ORDER BY 销售总金额 DESC, s.suppkey;
+
+必须按明细中实际成交的 suppkey 归属销售额，不能仅按零件编号连到所有供应商。
+
+2.8 第 7 题 查询订单平均金额超过 5 万元的顾客
+SELECT c.custkey 顾客编号, c.name 姓名,
+       n.name 国家名称, ROUND(AVG(o.totalprice), 2) 订单平均金额
+FROM customer c
+JOIN orders o ON o.custkey = c.custkey
+LEFT JOIN nation n ON n.nationkey = c.nationkey
+GROUP BY c.custkey, c.name, n.name
+HAVING AVG(o.totalprice) > 50000
+ORDER BY 订单平均金额 DESC, c.custkey;
+
+题目未限制年份，使用全部订单。
+
+2.9 第 8 题 查询与金石印刷有限公司在同一国家的供应商
+SELECT suppkey 供应商编号, name 供应商名称, address 地址
+FROM supplier
+WHERE nationkey IN (
+    SELECT nationkey
+    FROM supplier
+    WHERE name = '金石印刷有限公司'
+)
+ORDER BY suppkey;
+
+按字面要求，结果包含金石印刷有限公司自身。若教师要求“其他供应商”，再补充 AND name <> '金石印刷有限公司'。
+使用 IN 避免企业名称非唯一时标量子查询返回多行。
+
+2.10 第 9 题 查询供应价格小于零售价格的零件及供应商
+SELECT p.partkey 零件编号, p.name 零件名称,
+       p.mfgr 制造厂, p.brand 品牌, p.retailprice 零售价格,
+       s.name 供应商名称, ps.supplycost 供应价格
+FROM partsupp ps
+JOIN part p ON p.partkey = ps.partkey
+JOIN supplier s ON s.suppkey = ps.suppkey
+WHERE ps.supplycost < p.retailprice
+ORDER BY p.partkey, s.suppkey;
+
+2.11 第 10 题 查询曹玉书的订单及其零件明细
+SELECT o.orderkey 订单编号, o.totalprice 订单金额,
+       l.partkey 零件编号, l.quantity 数量,
+       l.extendedprice 订单明细价格
+FROM customer c
+JOIN orders o ON o.custkey = c.custkey
+JOIN lineitem l ON l.orderkey = o.orderkey
+WHERE c.name = '曹玉书'
+ORDER BY o.orderkey, l.linenumber;
+
+同一订单有多条明细时，订单金额重复展示是正常现象，不能把该结果中的订单金额直接求和。
+
+2.12 第 11 题 查询订购南昌矿山机械厂生产的缝盘机的顾客
+SELECT DISTINCT c.custkey 顾客编号, c.name 姓名
+FROM customer c
+JOIN orders o ON o.custkey = c.custkey
+JOIN lineitem l ON l.orderkey = o.orderkey
+JOIN part p ON p.partkey = l.partkey
+WHERE p.mfgr = '南昌矿山机械厂'
+  AND p.name = '缝盘机'
+ORDER BY c.custkey;
+
+这里“制造厂”取自 part.mfgr，不是 supplier.name。
+
+2.13 第 12 题 查询订单平均金额超过 1 万元的中国籍顾客
+SELECT c.custkey 顾客编号, c.name 姓名
+FROM customer c
+JOIN nation n ON n.nationkey = c.nationkey
+WHERE n.name = '中国'
+  AND c.custkey IN (
+      SELECT custkey
+      FROM orders
+      GROUP BY custkey
+      HAVING AVG(totalprice) > 10000
+  )
+ORDER BY c.custkey;
+
+国家名称必须与实际数据一致；如果教师文件使用 CHINA，应根据实际值调整并在报告说明。
+
+2.14 第 13 题 查询刘玉龙和钱岚都订购过的零件
+SELECT p.*
+FROM part p
+WHERE EXISTS (
+    SELECT 1 FROM lineitem l
+    JOIN orders o ON o.orderkey = l.orderkey
+    JOIN customer c ON c.custkey = o.custkey
+    WHERE l.partkey = p.partkey AND c.name = '刘玉龙'
+)
+AND EXISTS (
+    SELECT 1 FROM lineitem l
+    JOIN orders o ON o.orderkey = l.orderkey
+    JOIN customer c ON c.custkey = o.custkey
+    WHERE l.partkey = p.partkey AND c.name = '钱岚'
+)
+ORDER BY p.partkey;
+
+这是交集语义，两个 EXISTS 必须同时成立。
+
+2.15 第 14 题 查询刘玉龙或钱岚订购过的零件
+SELECT p.*
+FROM part p
+WHERE p.partkey IN (
+    SELECT l.partkey FROM lineitem l
+    JOIN orders o ON o.orderkey = l.orderkey
+    JOIN customer c ON c.custkey = o.custkey
+    WHERE c.name = '刘玉龙'
+    UNION
+    SELECT l.partkey FROM lineitem l
+    JOIN orders o ON o.orderkey = l.orderkey
+    JOIN customer c ON c.custkey = o.custkey
+    WHERE c.name = '钱岚'
+)
+ORDER BY p.partkey;
+
+UNION 表示合并并去重，包括两个人都订购过的零件。
+
+2.16 第 15 题 查询刘玉龙订购过而钱岚没订购过的零件
+SELECT p.*
+FROM part p
+WHERE EXISTS (
+    SELECT 1 FROM lineitem l
+    JOIN orders o ON o.orderkey = l.orderkey
+    JOIN customer c ON c.custkey = o.custkey
+    WHERE l.partkey = p.partkey AND c.name = '刘玉龙'
+)
+AND NOT EXISTS (
+    SELECT 1 FROM lineitem l
+    JOIN orders o ON o.orderkey = l.orderkey
+    JOIN customer c ON c.custkey = o.custkey
+    WHERE l.partkey = p.partkey AND c.name = '钱岚'
+)
+ORDER BY p.partkey;
+
+这是差集语义。NOT EXISTS 不会因子查询中出现 NULL 而产生 NOT IN 常见的判断问题。
+
+2.17 原始数据结果核对及按指导书处理空结果
+
+已确定的原因：
+第 3、4 题：原始数据没有 2023 年订单。
+第 5、6 题：既没有 2023 年订单，lineitem.extendedprice 又全部为 0。
+第 13 题：刘玉龙与钱岚原本购买的零件没有交集。
+第 10 题：曹玉书的原始订单号为 10502，两条明细金额显示 0 是原文件的实际内容，不是查询错误。
+第 11 题：原始结果为蔡汉娴（7499）、桂书童（70533）。
+第 14 题：原始零件编号为 26360、38773、65434、65483；第 15 题为 26360、65483。
+
+指导书明确要求“每个查询语句都要有结果；若为空，自行修改所给表的数据，并把修改过程在报告里说明”。下面仅为完成这一要求列出少量补充记录的操作，未在你的数据库或 CSV 中实际执行。
+保持 2023 年、9 月、100 万等题目条件不变，不批量改写原订单日期，也不提前执行实验三的全表明细价格更新。
+先保存原始空结果截图及数据备份，再在课程 test 库手动执行以下步骤。若你已按自己的方案补过数据，则不要再执行这套方案，记录自己的方案即可。
+
+（1）确认原始对象与新编号：
+
+SELECT custkey, name FROM customer WHERE custkey IN (371258,440474);
+SELECT suppkey, name FROM supplier WHERE suppkey = 3479;
+SELECT * FROM part WHERE partkey = 990040;
+SELECT * FROM partsupp WHERE partkey = 990040;
+SELECT * FROM orders WHERE orderkey IN (990041,990042);
+SELECT * FROM lineitem WHERE orderkey IN (990041,990042);
+
+前两条应分别显示刘玉龙、钱岚和金石印刷有限公司；后四条必须为空。
+若任何新编号已存在，停止并选择未占用编号，统一替换下面相关位置，不能覆盖旧数据。
+
+（2）只新增 1 个零件、1 条供应关系、2 张订单及 2 条明细；已有顾客与供应商保持原值：
+INSERT INTO part
+(partkey, name, mfgr, brand, ptype, size, container, retailprice, comment)
+VALUES
+(990040, '实验二补充零件', '实验教学制造厂', '教学品牌', '教学件', 1, '箱', 10000.00, '实验二空结果补充');
+
+INSERT INTO partsupp (partkey, suppkey, availqty, supplycost, comment)
+VALUES (990040, 3479, 200, 8000.00, '实验二空结果补充');
+
+INSERT INTO orders
+(orderkey, custkey, orderstatus, totalprice, orderdate, orderpriority, clerk, shippriority, comment)
+VALUES
+(990041, 371258, 'O', 600000.00, '2023-09-05', '普通', '实验记账员', '1', '实验二空结果补充'),
+(990042, 440474, 'O', 600000.00, '2023-09-06', '普通', '实验记账员', '1', '实验二空结果补充');
+
+INSERT INTO lineitem
+(orderkey, partkey, suppkey, linenumber, quantity, extendedprice, discount, tax, comment)
+VALUES
+(990041, 990040, 3479, 1, 60, 600000.00, 0.00, 0.00, '实验二空结果补充'),
+(990042, 990040, 3479, 1, 60, 600000.00, 0.00, 0.00, '实验二空结果补充');
+
+SELECT * FROM orders WHERE orderkey IN (990041,990042);
+SELECT * FROM lineitem WHERE orderkey IN (990041,990042);
+
+COMMIT;
+
+确认全部成功后，在同一个连接单独执行 COMMIT;；任何语句失败则执行 ROLLBACK;，排查后再做。不要跳过报错继续提交。
+
+（3）重新执行实验二 15 道原查询，保存最终结果，特别核对：
+第 3 题：新增的两张 2023 年 9 月订单符合条件。
+第 4 题：刘玉龙与钱岚的 2023 年订购总金额各为 600000.00。
+第 5 题：新增零件 990040 的 2023 年销售总金额为 1200000.00。
+第 6 题：金石印刷有限公司的 2023 年销售总金额为 1200000.00。
+第 13 题：新增零件 990040 为两人共同订购的零件。
+每条明细 600000.00 没有超出 DECIMAL(8,2)；汇总可以超过该单行范围。
+
+
+三、实验三 数据更新实验
+
+3.1 开始前准备
+下面含 START TRANSACTION 的片段，必须在同一个查询窗口、同一连接中执行。
+每个事务的最后会说明提交操作。正常完成并核对后执行 COMMIT;；
+如中途报错，先执行 ROLLBACK;，排查后整题重做，不要继续下一题。
+CREATE TABLE 等 DDL 会隐式提交，不能依赖 ROLLBACK 撤销，因此建表与数据事务分开进行。
+
+3.2 第 1 题 插入一条供应商记录
+INSERT INTO supplier
+(suppkey, name, address, nationkey, phone, acctbal, comment)
+VALUES
+(990001, '实验新增供应商', '北京市海淀区实验路1号',
+ @china_key, '010-55559999', 50000.00, '实验三第1题新增');
+
+SELECT * FROM supplier WHERE suppkey = 990001;
+
+预期插入 1 条，七列均给出合理值，nationkey 引用现有国家。
+
+3.3 第 2 题 建 customernew 并批量插入中国籍顾客
+CREATE TABLE customernew LIKE customer;
+
+INSERT INTO customernew
+(custkey, name, address, nationkey, phone, acctbal, mktsegment, comment)
+SELECT c.custkey, c.name, c.address, c.nationkey,
+       c.phone, c.acctbal, c.mktsegment, c.comment
+FROM customer c
+JOIN nation n ON n.nationkey = c.nationkey
+WHERE n.name = '中国';
+
+SELECT * FROM customernew ORDER BY custkey;
+
+CREATE TABLE ... LIKE 保留列定义和索引，但不会复制原表的外键定义；本题将 customernew 作为静态副本。
+重复 INSERT 会因主键相同报错，不要整段反复执行。
+
+3.4 第 3 题 建 cusshopping 并统计每位顾客
+CREATE TABLE cusshopping (
+    custkey INT NOT NULL PRIMARY KEY,
+    totalquantity BIGINT NOT NULL,
+    totalprice DECIMAL(20,2) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+INSERT INTO cusshopping (custkey, totalquantity, totalprice)
+SELECT c.custkey,
+       COALESCE(SUM(l.quantity), 0),
+       COALESCE(SUM(l.extendedprice), 0)
+FROM customer c
+LEFT JOIN orders o ON o.custkey = c.custkey
+LEFT JOIN lineitem l ON l.orderkey = o.orderkey
+GROUP BY c.custkey;
+
+SELECT c.custkey, c.name, cs.totalquantity, cs.totalprice
+FROM cusshopping cs
+JOIN customer c ON c.custkey = cs.custkey
+ORDER BY c.custkey;
+
+“购物总数量”按 SUM(quantity) 计算，不是 COUNT(*)；购物总价按明细金额合计。
+LEFT JOIN + COALESCE 使没有购物的顾客也得到数量 0、金额 0。
+该表是此刻的统计快照，后续更新/删除原表不会自动同步。
+按指导书先做本题、后做第 5 题时，原始明细金额仍为 0，统计表中的原始购物金额因此为 0；若执行了 2.17，仅补充订单的明细产生新增金额。照实记录，不擅自调换实验步骤。
+
+3.5 第 4 题 将深圳市鸿运贸易有限公司供价降低 20%
+SELECT ps.*
+FROM partsupp ps
+JOIN supplier s ON s.suppkey = ps.suppkey
+WHERE s.name = '深圳市鸿运贸易有限公司';
+
+START TRANSACTION;
+UPDATE partsupp ps
+JOIN supplier s ON s.suppkey = ps.suppkey
+SET ps.supplycost = ROUND(ps.supplycost * 0.80, 2)
+WHERE s.name = '深圳市鸿运贸易有限公司';
+
+SELECT ps.*
+FROM partsupp ps
+JOIN supplier s ON s.suppkey = ps.suppkey
+WHERE s.name = '深圳市鸿运贸易有限公司';
+
+核对后执行 COMMIT;。本次供应商编号 4783，零件 29440 的供价 1173.65→938.92，零件 60277 的供价 4504.35→3603.48。
+注意只能降价一次；重复执行会继续打八折。
+
+3.6 第 5 题 更新订单明细价格
+先检查新价格是否超过字段范围：
+
+SELECT l.orderkey, l.linenumber, l.extendedprice 原金额,
+       p.retailprice * l.quantity 新金额
+FROM lineitem l
+JOIN part p ON p.partkey = l.partkey
+WHERE p.retailprice * l.quantity > 999999.99
+   OR p.retailprice * l.quantity < -999999.99;
+
+本查询应为空；若非空，应核对数据或与教师确认字段设计，不要让金额被截断。
+价格或数量为空的记录会得到 NULL，可先检查：
+
+SELECT l.orderkey, l.linenumber
+FROM lineitem l
+JOIN part p ON p.partkey = l.partkey
+WHERE p.retailprice IS NULL OR l.quantity IS NULL;
+
+START TRANSACTION;
+UPDATE lineitem l
+JOIN part p ON p.partkey = l.partkey
+SET l.extendedprice = p.retailprice * l.quantity;
+
+SELECT l.orderkey, l.linenumber, l.quantity, p.retailprice,
+       l.extendedprice, p.retailprice * l.quantity 应有金额
+FROM lineitem l
+JOIN part p ON p.partkey = l.partkey
+ORDER BY l.orderkey, l.linenumber;
+
+核对后执行 COMMIT;。本次原始 21961 条明细的金额均为 0，本题才按零售价×数量更新这些记录；文件核对未发现乘积超出 DECIMAL(8,2) 范围。若做过 2.17 的补充，其中两条新增明细本来就满足等式。
+本题仅更新 lineitem，不擅自同步 orders.totalprice；两者是否含折扣税费应由具体业务口径决定。
+
+3.7 第 6 题 删除童帅的订单明细和订单
+SELECT o.orderkey, l.linenumber, l.partkey, l.extendedprice
+FROM customer c
+JOIN orders o ON o.custkey = c.custkey
+LEFT JOIN lineitem l ON l.orderkey = o.orderkey
+WHERE c.name = '童帅';
+
+START TRANSACTION;
+DELETE l
+FROM lineitem l
+JOIN orders o ON o.orderkey = l.orderkey
+JOIN customer c ON c.custkey = o.custkey
+WHERE c.name = '童帅';
+
+DELETE o
+FROM orders o
+JOIN customer c ON c.custkey = o.custkey
+WHERE c.name = '童帅';
+
+SELECT o.*
+FROM orders o
+JOIN customer c ON c.custkey = o.custkey
+WHERE c.name = '童帅';
+
+最后查询应无记录。核对后执行 COMMIT;。
+必须先删 lineitem，再删 orders；本小题保留 customer 中童帅本人。
+本次童帅编号 503318，原始订单 10329，关联明细 2 条；未另行修改时应删除 2 条明细和 1 条订单。
+
+3.8 第 7 题 删除澳大利亚的供应商
+先查看将删除的供应商和依赖记录：
+
+SELECT s.*
+FROM supplier s JOIN nation n ON n.nationkey = s.nationkey
+WHERE n.name = '澳大利亚';
+
+SELECT ps.*
+FROM partsupp ps
+JOIN supplier s ON s.suppkey = ps.suppkey
+JOIN nation n ON n.nationkey = s.nationkey
+WHERE n.name = '澳大利亚';
+
+SELECT l.*
+FROM lineitem l
+JOIN supplier s ON s.suppkey = l.suppkey
+JOIN nation n ON n.nationkey = s.nationkey
+WHERE n.name = '澳大利亚';
+
+本题只要求删除供应商，不扩展为删除订单明细或零件供应关系。
+本次澳大利亚供应商有 216 家，被 215 条 partsupp、161 条 lineitem 记录引用。
+实验一外键采用默认限制规则，因此直接执行下面的删除会因关联记录而失败。这是原数据和既有约束的冲突，不应擅自删除其他表的数据或关闭外键检查。
+
+START TRANSACTION;
+DELETE s
+FROM supplier s
+JOIN nation n ON n.nationkey = s.nationkey
+WHERE n.name = '澳大利亚';
+
+出现外键错误后，在同一连接执行 ROLLBACK;，截图并解释 supplier 被 partsupp/lineitem 引用。
+若数据状态未变，本题不能在同时保留这些引用记录和现有外键的条件下成功删除全部目标供应商。报告如实记录执行失败，不写成成功；是否需要改变关联数据处理方式，以教师额外要求为准。
+
+3.9 第 8 题 删除没有下过订单的顾客
+SELECT c.*
+FROM customer c
+WHERE NOT EXISTS (
+    SELECT 1 FROM orders o WHERE o.custkey = c.custkey
+);
+
+START TRANSACTION;
+DELETE c
+FROM customer c
+LEFT JOIN orders o ON o.custkey = c.custkey
+WHERE o.orderkey IS NULL;
+
+SELECT c.*
+FROM customer c
+WHERE NOT EXISTS (
+    SELECT 1 FROM orders o WHERE o.custkey = c.custkey
+);
+
+最后查询应为空。核对后执行 COMMIT;。
+按顺序执行时，童帅的订单已在第 6 题删完，因此也符合本题“当前没有订单”的条件。
+原始 CSV 中没有订单的顾客为 640629 人；按顺序删完童帅的订单后，这一人数变为 640630。2.17 使用已有下单顾客，不改变该计数。如自行作过其他修改，以操作前 SELECT 为准。
+customernew、cusshopping 是独立快照，不自动删除其中的对应行。
+本题按现有 orders 判断，无法据此证明一个人历史上从未下单。
+
+3.10 实验三收尾
+如在 3.1 改过安全更新设置，在同一窗口恢复：
+SET SESSION sql_safe_updates = @previous_safe_updates;
+保存每题执行 SQL 和前后截图，再导出“实验三完成.sql”。
+
+
+四、实验四 视图实验
+
+4.1 准备
+
+使用管理员连接，新建查询并执行 USE test;。
+先确认下面两个供应商存在：
+
+SELECT suppkey, name FROM supplier
+WHERE name IN ('河北省华信集团', '河北钢铁集团有限公司');
+
+SELECT YEAR(orderdate) 年份, COUNT(*) 订单数
+FROM orders GROUP BY YEAR(orderdate);
+
+本次原始数据已包含 2785 张 2020 年订单，无须为本题改年份或补充 2020 年订单。
+本节 CREATE VIEW 首次执行即可，若重做且已有同名视图，先检查定义，确认是本实验对象后再删除重建。
+
+4.2 第 1 题 创建 Viewpart1
+CREATE VIEW Viewpart1 AS
+SELECT s.suppkey, s.name suppliername,
+       p.partkey, p.name partname,
+       ps.availqty, p.retailprice, ps.supplycost
+FROM supplier s
+JOIN partsupp ps ON ps.suppkey = s.suppkey
+JOIN part p ON p.partkey = ps.partkey
+WHERE s.name = '河北省华信集团';
+
+SELECT * FROM Viewpart1 ORDER BY partkey;
+
+SHOW CREATE VIEW Viewpart1;
+
+本次河北省华信集团编号为 23604，原始供应关系为 3 条。
+视图不是复制一份独立数据，而是保存查询定义；基础表变化后，查询视图会反映变化。
+
+4.3 第 2 题 创建按顾客统计 2020 年订单的 ViewCust1
+先将每个订单的零件数量汇总，再与订单表连接，避免同一订单的 totalprice 被按明细条数重复累计：
+
+CREATE VIEW ViewCust1 AS
+SELECT c.custkey, c.name,
+       SUM(o.totalprice) totalamount,
+       SUM(COALESCE(q.totalquantity, 0)) totalquantity
+FROM customer c
+JOIN orders o ON o.custkey = c.custkey
+LEFT JOIN (
+    SELECT orderkey, SUM(quantity) totalquantity
+    FROM lineitem
+    GROUP BY orderkey
+) q ON q.orderkey = o.orderkey
+WHERE o.orderdate >= '2020-01-01'
+  AND o.orderdate < '2021-01-01'
+GROUP BY c.custkey, c.name;
+
+SELECT * FROM ViewCust1 ORDER BY custkey;
+
+这里“购买总金额”按订单金额合计，“购买零件总数量”按明细数量合计。
+本次原始数据中，购买总金额超过 10 万元的结果为：
+高群（60850）：100147.00，91；
+应伟丽（594081）：136317.00，182。
+这些数量按原始关联明细计算；若后续另行删除过相关明细，数量可能改变，应以实际结果为准。
+
+（1）单独尝试下面的插入语句，预期报错：
+
+INSERT INTO ViewCust1 (custkey, name, totalamount, totalquantity)
+VALUES (990100, '视图测试顾客', 120000, 20);
+
+记录实际错误信息。原因：该视图有 SUM、GROUP BY 等聚合，一条汇总记录无法唯一对应基础表中的一条可插入记录，因此不可直接插入。
+这是本题需要观察的现象，不要把报错理解成前面的建视图失败。
+
+（2）查询购买总金额超过 10 万元的顾客：
+
+SELECT custkey 顾客编号, name 姓名,
+       totalamount 购买总金额, totalquantity 购买零件总数量
+FROM ViewCust1
+WHERE totalamount > 100000
+ORDER BY totalamount DESC, custkey;
+
+4.4 第 3 题 创建 Viewpart2 并通过视图增加、删除、修改供应记录
+
+指导书要求：创建“河北钢铁集团有限公司”供应商供应的零件视图，列出零件编号、供应商编号、可用数量和供应价格；通过该视图分别增加、删除和修改一条供应记录。
+
+使用现有零件，不另建测试零件。本次 CSV 中该供应商编号为 24706，已有供应零件编号为 2206 和 4914；零件 1 已存在，但原始数据中没有 (1,24706) 这条供应关系。
+以下用 (1,24706) 完成增加、删除，用已有的 (2206,24706) 完成修改。若你已改过这些记录，以当前查询结果为准；不要重复插入已经存在的组合。
+在 test 数据库中按下面顺序逐段运行，每段完成后查看结果，不要一次性执行全部语句。
+
+（1）创建视图。
+
+CREATE VIEW Viewpart2 AS
+SELECT partkey, suppkey, availqty, supplycost
+FROM partsupp
+WHERE suppkey IN (
+    SELECT suppkey FROM supplier
+    WHERE name = '河北钢铁集团有限公司'
+);
+
+SELECT * FROM Viewpart2 ORDER BY partkey, suppkey;
+
+如果这个视图已经创建成功，直接使用现有视图，不再重复执行 CREATE VIEW。
+
+（2）通过视图增加一条供应记录。
+
+INSERT INTO Viewpart2 (partkey, suppkey, availqty, supplycost)
+VALUES (1, 24706, 100, 150.00);
+
+插入成功后，在同一查询窗口单独执行提交，再查询该条记录：
+
+COMMIT;
+SELECT * FROM Viewpart2 WHERE partkey = 1 AND suppkey = 24706;
+
+应看到新增的 1 条供应记录。这里新增的是 partsupp 中的供应关系，不是 part 中的零件。
+
+（3）通过视图删除刚新增的供应记录。
+
+DELETE FROM Viewpart2
+WHERE partkey = 1 AND suppkey = 24706;
+
+删除成功后，在同一窗口提交并查看结果：
+
+COMMIT;
+SELECT * FROM Viewpart2 WHERE partkey = 1 AND suppkey = 24706;
+
+应无记录，表示该供应关系已删除；part 表中的零件 1 不会因此删除。
+
+（4）通过视图修改一条现有供应记录。
+
+UPDATE Viewpart2
+SET availqty = 840, supplycost = 6700.00
+WHERE partkey = 2206 AND suppkey = 24706;
+
+修改成功后，在同一窗口提交并查看结果：
+
+COMMIT;
+SELECT * FROM Viewpart2 WHERE partkey = 2206 AND suppkey = 24706;
+
+应显示可用数量 840、供应价格 6700.00。数量和价格是本题修改示例值，指导书没有指定具体新值。
+如果任一操作失败，记录实际错误并解释原因，不继续执行紧随其后的 COMMIT。报告分别记录增加、删除、修改的执行结果。
+
+4.5 第 4 题 创建 Viewpart3 并通过视图增加、删除、修改供应记录
+（1）创建带 WITH CHECK OPTION 的视图。
+
+CREATE VIEW Viewpart3 AS
+SELECT partkey, suppkey, availqty, supplycost
+FROM partsupp
+WHERE suppkey IN (
+    SELECT suppkey FROM supplier
+    WHERE name = '河北钢铁集团有限公司'
+)
+WITH CHECK OPTION;
+
+SELECT * FROM Viewpart3 ORDER BY partkey, suppkey;
+
+如果该视图已按此定义创建成功，使用现有视图，不重复创建。
+
+（2）通过视图增加一条供应记录。
+
+INSERT INTO Viewpart3 (partkey, suppkey, availqty, supplycost)
+VALUES (1, 24706, 100, 150.00);
+
+插入成功后，在同一窗口提交并查看结果：
+
+COMMIT;
+SELECT * FROM Viewpart3 WHERE partkey = 1 AND suppkey = 24706;
+
+应显示新增的供应记录，因为供应商 24706 满足视图中的供应商条件。
+
+（3）通过视图删除刚新增的供应记录。
+
+DELETE FROM Viewpart3
+WHERE partkey = 1 AND suppkey = 24706;
+
+删除成功后，在同一窗口提交并查看结果：
+
+COMMIT;
+SELECT * FROM Viewpart3 WHERE partkey = 1 AND suppkey = 24706;
+
+应无记录。WITH CHECK OPTION 不会阻止删除视图中已有的行。
+
+（4）通过视图修改一条现有供应记录。
+
+UPDATE Viewpart3
+SET availqty = 850, supplycost = 6600.00
+WHERE partkey = 2206 AND suppkey = 24706;
+
+修改成功后，在同一窗口提交并查看结果：
+
+COMMIT;
+SELECT * FROM Viewpart3 WHERE partkey = 2206 AND suppkey = 24706;
+
+应显示可用数量 850、供应价格 6600.00，修改后的供应商仍满足视图条件。
+
+比较第 3、4 题：本例中的记录都属于河北钢铁集团有限公司，两个视图的增加、删除、修改都应成功，说明这两个定义下的视图可更新。
+WITH CHECK OPTION 的作用是要求通过视图插入或修改后的行继续满足视图条件。本题这些操作没有违反条件，因此不会显示额外的拒绝错误；不能据此认为 CHECK OPTION 没有作用，也不能声称已经实际验证了不符合条件时的拒绝行为。
+如果操作不能执行，按指导书要求在报告中记录错误并解释原因。
+
+4.6 第 5 题 创建 ViewCust2 和 ViewCust3
+
+本题将“顾客订购零件明细”解释为一条 lineitem 对应一条视图记录。
+因此后面的平均数是“每条订单明细的平均数量与平均金额”，不是每张订单平均值。
+
+CREATE VIEW ViewCust2 AS
+SELECT c.custkey, c.name,
+       l.quantity quantity,
+       l.extendedprice amount
+FROM customer c
+JOIN orders o ON o.custkey = c.custkey
+JOIN lineitem l ON l.orderkey = o.orderkey;
+
+SELECT * FROM ViewCust2 ORDER BY custkey, amount;
+
+CREATE VIEW ViewCust3 AS
+SELECT custkey, name,
+       AVG(quantity) avgquantity,
+       AVG(amount) avgamount
+FROM ViewCust2
+GROUP BY custkey, name;
+
+SELECT custkey 顾客编号, name 姓名,
+       ROUND(avgquantity, 2) 平均购买零件数,
+       ROUND(avgamount, 2) 平均金额
+FROM ViewCust3
+ORDER BY custkey;
+
+保存两个视图查询结果后，按题意删除 ViewCust2：
+
+DROP VIEW ViewCust2;
+
+删除 ViewCust2 后，依赖它的 ViewCust3 将失效；删除视图本身不删除基础表中的数据。

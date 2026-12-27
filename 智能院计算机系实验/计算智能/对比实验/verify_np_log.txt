@@ -1,0 +1,36 @@
+/home/user/.local/lib/python3.12/site-packages/opfunu/cec_based/cec.py:8: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+组合数: 18 = 3NP × 6函数 × 300万评价
+  进度 1/18 用时 151s
+  进度 2/18 用时 183s
+  进度 3/18 用时 562s
+  进度 4/18 用时 697s
+  进度 5/18 用时 838s
+  进度 6/18 用时 843s
+  进度 7/18 用时 990s
+  进度 8/18 用时 1026s
+  进度 9/18 用时 1401s
+  进度 10/18 用时 1539s
+  进度 11/18 用时 1682s
+  进度 12/18 用时 1690s
+  进度 13/18 用时 1835s
+  进度 14/18 用时 1874s
+  进度 15/18 用时 2249s
+  进度 16/18 用时 2386s
+  进度 17/18 用时 2530s
+  进度 18/18 用时 2532s
+已保存 results/tune_verify_np.csv，总用时 2532s
+
+=== 各函数 best vs NP (300万预算) ===
+func | NP=700 | NP=900 | NP=1200 | 最优NP
+F1   | 1.54e-23 | 7.25e-23 | 3.99e-22 | NP=700
+F4   | 2.30e+10 | 3.59e+10 | 8.06e+10 | NP=700
+F10  | 1.07e+03 | 8.62e+02 | 6.91e+02 | NP=1200
+F14  | 2.07e+07 | 2.21e+07 | 2.69e+07 | NP=700
+F19  | 6.37e+05 | 8.45e+05 | 1.29e+06 | NP=700
+F20  | 1.02e+03 | 9.32e+02 | 9.05e+02 | NP=1200
+
+=== 平均排名 ===
+NP=700: 平均排名 1.67
+NP=900: 平均排名 2.00
+NP=1200: 平均排名 2.33

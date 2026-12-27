@@ -1,0 +1,11 @@
+﻿rank,antecedent,consequent,count,support,confidence,lift
+1,relationship=Wife & workclass=Private,marital-status=Married-civ-spouse & race=White & sex=Female,581,0.05086674838031868,0.8789712556732224,10.924493669531607
+2,marital-status=Married-civ-spouse & sex=Female & workclass=Private,race=White & relationship=Wife,581,0.05086674838031868,0.8671641791044776,10.908314156091787
+3,marital-status=Married-civ-spouse & race=White & sex=Female,relationship=Wife,899,0.07870775696025215,0.9782372143634385,10.795580156965405
+4,relationship=Wife,marital-status=Married-civ-spouse & race=White & sex=Female,899,0.07870775696025215,0.8685990338164251,10.795580156965405
+5,marital-status=Married-civ-spouse & race=White & sex=Female & workclass=Private,relationship=Wife,581,0.05086674838031868,0.9764705882352941,10.776084114805341
+6,race=White & relationship=Wife,marital-status=Married-civ-spouse & sex=Female,899,0.07870775696025215,0.9900881057268722,10.770272708202224
+7,marital-status=Married-civ-spouse & sex=Female,race=White & relationship=Wife,899,0.07870775696025215,0.8561904761904762,10.770272708202222
+8,relationship=Wife,marital-status=Married-civ-spouse & sex=Female,1024,0.0896515496410436,0.9893719806763285,10.762482631700022
+9,marital-status=Married-civ-spouse & sex=Female,relationship=Wife,1024,0.0896515496410436,0.9752380952380952,10.762482631700022
+10,race=White & relationship=Wife & workclass=Private,marital-status=Married-civ-spouse & sex=Female,581,0.05086674838031868,0.9880952380952381,10.74859410430839

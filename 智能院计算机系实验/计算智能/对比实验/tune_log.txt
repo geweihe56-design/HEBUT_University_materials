@@ -1,0 +1,23 @@
+/home/user/.local/lib/python3.12/site-packages/opfunu/cec_based/cec.py:8: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+总组合数: 180 = 6NP × 5φ × 6函数
+  进度 30/180, 用时 786s
+  进度 60/180, 用时 1577s
+  进度 90/180, 用时 2368s
+  进度 120/180, 用时 3169s
+  进度 150/180, 用时 3966s
+  进度 180/180, 用时 4767s
+原始结果已保存: results/tune_results.csv (用时 4767s)
+汇总已保存: results/tune_summary.csv
+
+=== 平均排名 Top 10 配置 ===
+  NP= 700  φ=0.2  平均排名=3.67  平均适应度=8.78e+05
+  NP= 700  φ=0.3  平均排名=3.83  平均适应度=1.17e+06
+  NP= 800  φ=0.3  平均排名=4.83  平均适应度=1.28e+06
+  NP= 800  φ=0.2  平均排名=5.17  平均适应度=9.74e+05
+  NP= 900  φ=0.2  平均排名=5.33  平均适应度=1.20e+06
+  NP= 900  φ=0.3  平均排名=5.50  平均适应度=1.28e+06
+  NP= 700  φ=0.4  平均排名=6.67  平均适应度=1.98e+06
+  NP= 800  φ=0.4  平均排名=8.00  平均适应度=1.98e+06
+  NP=1000  φ=0.2  平均排名=10.17  平均适应度=1.58e+06
+  NP=1000  φ=0.3  平均排名=10.33  平均适应度=2.41e+06

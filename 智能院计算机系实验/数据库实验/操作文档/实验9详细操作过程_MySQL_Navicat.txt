@@ -1,0 +1,484 @@
+﻿实验九 数据库设计——校园内部二手物品交易系统
+依据：《实验九数据库设计.docx》，选题：校园内部二手物品交易系统。
+环境：MySQL 8.0.16及以上、Navicat Premium。
+
+原题要求：个人注册、二手物品信息维护、订单管理、支付管理、统计分析。
+9.1—9.4为实验报告设计内容，9.5起为Navicat操作；按实验九通用要求编排。字段、数据及具体交易规则是本实验自行设计。
+支付操作仅记录模拟付款结果，不连接真实支付平台，不发生真实扣款。本文件完成数据库部分的设计和操作演示。
+
+9.1 需求分析及E-R图
+（1）注册：保存用户名、手机号、注册时间，用户名与手机号分别唯一。
+（2）物品维护：用户发布物品，填写类别、名称、描述、价格，可修改在售物品的信息。
+（3）订单：一个订单购买一件物品，记录买家、物品、下单时价格及订单状态。
+（4）支付：一个订单最多有一条成功付款记录，付款成功后订单改为已支付，物品改为已售。
+（5）统计：查询物品、订单及付款明细，统计各类别数量和成交额，生成指定日期范围的成交报表。
+
+简化规则：
+一行物品代表一件物品；用户可同时担任买家和卖家，但不能购买自己的物品。
+待支付订单不预占物品，付款时重新检查物品是否在售，避免重复售出。
+订单价格为下单时的快照，不随物品改价而改变。
+支付表只保存成功付款，失败尝试以报错表示。新增订单、付款的跨表规则在9.9用触发器实现。
+不扩展购物车、物流、退款等额外业务。
+
+需求查阅资料：
+中国科学院大学服务大厅：https://service.ucas.ac.cn/gkdHall/
+其中“跳蚤市场”介绍了校内二手物品信息发布和线下交易，可作为发布及交易需求的参考；订单与模拟支付按本实验规则设计。
+
+画E-R图：在报告中用矩形表示实体、菱形表示联系、椭圆表示属性，主键属性加下划线；联系两端标基数。
+实体及属性：
+用户：用户编号（主键）、用户名、手机号、注册时间。
+类别：类别编号（主键）、类别名称。
+物品：物品编号（主键）、名称、描述、价格、状态。
+订单：订单编号（主键）、订单价格、订单状态、下单时间。
+支付：支付编号（主键）、金额、支付方式、付款时间。
+联系：
+用户（1）——发布——（N）物品
+类别（1）——分类——（N）物品
+用户（1）——购买——（N）订单
+物品（1）——被订购——（N）订单
+订单（1）——支付——（0或1）支付
+联系无独立属性。物品可对应多条未付款或取消订单，但只能完成一次售出；未付款订单没有支付记录。
+
+9.2 转换为关系模式
+campus_user(user_id, username, phone, registered_at)
+主键user_id；username、phone分别为候选键。
+item_category(category_id, category_name)
+主键category_id；category_name为候选键。
+secondhand_item(item_id, seller_id, category_id, title, description, price, status)
+主键item_id；seller_id参照campus_user，category_id参照item_category。
+trade_order(order_id, buyer_id, item_id, order_price, order_status, created_at)
+主键order_id；buyer_id参照campus_user，item_id参照secondhand_item。
+payment(payment_id, order_id, amount, pay_method, paid_at)
+主键payment_id；order_id为唯一外键，参照trade_order。
+
+9.3 逻辑设计和表结构
+规范化说明：各字段是单值，满足1NF；候选键为单属性，无部分依赖，满足2NF；用户名称、类别名称分别保存，不在订单中重复保存，没有非主属性间的传递依赖，满足3NF。订单价格与物品当前售价含义不同。
+
+报告按“字段名、中文含义、类型、约束、备注”制作以下表格。
+表1 用户表campus_user
+字段名 | 中文含义 | 类型 | 约束 | 备注
+user_id | 用户编号 | INT | 主键 | 唯一标识
+username | 用户名 | VARCHAR(30) | 非空、唯一 | 注册信息
+phone | 手机号 | CHAR(11) | 非空、唯一 | 测试联系方式
+registered_at | 注册时间 | DATETIME | 非空 | 注册时填写
+
+表2 类别表item_category
+字段名 | 中文含义 | 类型 | 约束 | 备注
+category_id | 类别编号 | INT | 主键 | 唯一标识
+category_name | 类别名称 | VARCHAR(30) | 非空、唯一 | 分类名称
+
+表3 物品表secondhand_item
+字段名 | 中文含义 | 类型 | 约束 | 备注
+item_id | 物品编号 | INT | 主键 | 一件物品
+seller_id | 卖家编号 | INT | 非空、外键 | 参照用户表
+category_id | 类别编号 | INT | 非空、外键 | 参照类别表
+title | 名称 | VARCHAR(100) | 非空 | 物品名称
+description | 描述 | VARCHAR(500) | 非空 | 物品情况
+price | 当前售价 | DECIMAL(10,2) | 非空、CHECK大于0 | 单位元
+status | 状态 | VARCHAR(10) | 非空、CHECK | available在售、sold已售
+
+表4 订单表trade_order
+字段名 | 中文含义 | 类型 | 约束 | 备注
+order_id | 订单编号 | INT | 主键 | 唯一标识
+buyer_id | 买家编号 | INT | 非空、外键 | 参照用户表
+item_id | 物品编号 | INT | 非空、外键 | 参照物品表
+order_price | 订单价格 | DECIMAL(10,2) | 非空、CHECK大于0 | 下单时金额
+order_status | 订单状态 | VARCHAR(10) | 非空、CHECK | pending待支付、paid已支付、cancelled已取消
+created_at | 下单时间 | DATETIME | 非空 | 下单时填写
+
+表5 支付表payment
+字段名 | 中文含义 | 类型 | 约束 | 备注
+payment_id | 支付编号 | INT | 主键 | 唯一标识
+order_id | 订单编号 | INT | 非空、唯一、外键 | 参照订单表
+amount | 金额 | DECIMAL(10,2) | 非空、CHECK大于0 | 必须等于订单金额
+pay_method | 支付方式 | VARCHAR(10) | 非空、CHECK | wechat、alipay、cash
+paid_at | 付款时间 | DATETIME | 非空 | 成功付款时间
+
+主键实现实体完整性，外键实现参照完整性，CHECK实现价格和状态等自定义完整性；跨表规则见9.9。
+
+9.4 物理设计及DBMS比较
+MySQL采用服务器集中管理，InnoDB支持事务、外键，也符合指导书指定环境；SQLite适合轻量本地文件存储，本题选择MySQL。
+所有表用InnoDB、utf8mb4；主键用INT，金额用DECIMAL，避免用浮点数保存金额。
+对物品状态和价格建联合索引，方便在售筛选、价格排序。InnoDB会为需要的外键建立索引，不再重复手工添加。
+时间效率：索引有助于查询，跨表报表仍需要读取和汇总相关记录。
+空间效率：用户和类别独立存储减少名称重复；索引增加空间和写入维护成本，所以只添加必要索引。
+这些是定性评价，不填写未经实测的速度提升百分比。
+参考：MySQL https://dev.mysql.com/doc/refman/8.0/en/innodb-introduction.html
+SQLite https://www.sqlite.org/whentouse.html
+
+9.5 建库建表
+1. 在Navicat双击原来的localhost_3306管理员连接（通常为root），不要使用实验5中的受限用户。
+2. 点击“新建查询”，只复制【SQL开始】和【SQL结束】之间的内容。
+3. 选中当前SQL，点击“运行已选择的”。CREATE、INSERT成功一次即可，不要重复运行全文。
+4. 建库后刷新左侧连接，双击campus_trade_lab9；查询窗口数据库下拉框也选campus_trade_lab9。
+
+创建数据库
+【SQL开始】
+CREATE DATABASE campus_trade_lab9 DEFAULT CHARACTER SET utf8mb4;
+USE campus_trade_lab9;
+【SQL结束】
+
+
+按依赖顺序创建5张表
+【SQL开始】
+CREATE TABLE campus_user (
+ user_id INT PRIMARY KEY, username VARCHAR(30) NOT NULL UNIQUE,
+ phone CHAR(11) NOT NULL UNIQUE, registered_at DATETIME NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+CREATE TABLE item_category (
+ category_id INT PRIMARY KEY, category_name VARCHAR(30) NOT NULL UNIQUE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+CREATE TABLE secondhand_item (
+ item_id INT PRIMARY KEY, seller_id INT NOT NULL, category_id INT NOT NULL,
+ title VARCHAR(100) NOT NULL, description VARCHAR(500) NOT NULL,
+ price DECIMAL(10,2) NOT NULL CHECK (price>0),
+ status VARCHAR(10) NOT NULL CHECK (status IN ('available','sold')),
+ FOREIGN KEY (seller_id) REFERENCES campus_user(user_id),
+ FOREIGN KEY (category_id) REFERENCES item_category(category_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+CREATE TABLE trade_order (
+ order_id INT PRIMARY KEY, buyer_id INT NOT NULL, item_id INT NOT NULL,
+ order_price DECIMAL(10,2) NOT NULL CHECK (order_price>0),
+ order_status VARCHAR(10) NOT NULL CHECK (order_status IN ('pending','paid','cancelled')),
+ created_at DATETIME NOT NULL,
+ FOREIGN KEY (buyer_id) REFERENCES campus_user(user_id),
+ FOREIGN KEY (item_id) REFERENCES secondhand_item(item_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+CREATE TABLE payment (
+ payment_id INT PRIMARY KEY, order_id INT NOT NULL UNIQUE,
+ amount DECIMAL(10,2) NOT NULL CHECK (amount>0),
+ pay_method VARCHAR(10) NOT NULL CHECK (pay_method IN ('wechat','alipay','cash')),
+ paid_at DATETIME NOT NULL,
+ FOREIGN KEY (order_id) REFERENCES trade_order(order_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+【SQL结束】
+刷新左侧“表”，应出现5张表。
+
+9.6 插入测试数据
+指导书允许直接INSERT，无需CSV。历史订单1已支付，物品和付款状态保持一致；订单2待支付。9.9再创建触发器演示后续交易。
+【SQL开始】
+INSERT INTO campus_user VALUES
+(1,'小林','13800000001','2026-11-01 09:00:00'),
+(2,'小王','13800000002','2026-11-01 10:00:00'),
+(3,'小陈','13800000003','2026-11-01 11:00:00');
+INSERT INTO item_category VALUES (1,'学习用品'),(2,'生活用品');
+INSERT INTO secondhand_item VALUES
+(1,1,2,'二手自行车','可正常骑行',150.00,'sold'),
+(2,2,1,'计算器','功能正常',60.00,'available'),
+(3,1,1,'数据库教材','有少量笔记',30.00,'available'),
+(4,1,2,'台灯','九成新',200.00,'available');
+INSERT INTO trade_order VALUES
+(1,2,1,150.00,'paid','2026-11-02 09:00:00'),
+(2,1,2,60.00,'pending','2026-11-03 09:00:00');
+INSERT INTO payment VALUES (1,1,150.00,'wechat','2026-11-02 09:10:00');
+COMMIT;
+【SQL结束】
+应分别插入3、2、4、2、1行。包含COMMIT一起执行，用于提交数据。以后查询只选SELECT，不重复INSERT。
+
+9.7 自定义问题及SQL实现
+连同建表及插入，SQL超过12条，包含指导书要求的全部类型。
+（一）建立索引
+【SQL开始】
+CREATE INDEX idx_item_status_price ON secondhand_item(status,price);
+【SQL结束】
+
+
+（二）创建在售物品视图
+【SQL开始】
+CREATE VIEW v_available_item AS
+SELECT i.item_id,i.title,i.description,i.price,u.username AS seller_name,c.category_name
+FROM secondhand_item i
+JOIN campus_user u ON i.seller_id=u.user_id
+JOIN item_category c ON i.category_id=c.category_id
+WHERE i.status='available';
+【SQL结束】
+
+
+（三）查询1：浏览在售物品，按价格排序
+【SQL开始】
+SELECT * FROM v_available_item ORDER BY price,item_id;
+【SQL结束】
+预期编号3、2、4，价格30、60、200元。截图SQL及结果。
+
+（四）查询2：在售学习用品
+【SQL开始】
+SELECT item_id,title,price,seller_name FROM v_available_item
+WHERE category_name='学习用品' ORDER BY price,item_id;
+【SQL结束】
+预期教材30元、计算器60元。截图。
+
+（五）查询3：小林的购买订单
+【SQL开始】
+SELECT o.order_id,i.title,u.username AS seller_name,o.order_price,o.order_status
+FROM trade_order o JOIN secondhand_item i ON o.item_id=i.item_id
+JOIN campus_user u ON i.seller_id=u.user_id
+WHERE o.buyer_id=1 ORDER BY o.order_id;
+【SQL结束】
+预期订单2、计算器、小王、60元、pending。截图。
+
+（六）查询4：至少有2件在售物品的类别
+【SQL开始】
+SELECT c.category_name,COUNT(*) AS item_count,AVG(i.price) AS avg_price
+FROM item_category c JOIN secondhand_item i ON c.category_id=i.category_id
+WHERE i.status='available'
+GROUP BY c.category_id,c.category_name
+HAVING COUNT(*)>=2 ORDER BY item_count DESC,c.category_id;
+【SQL结束】
+预期学习用品2件，平均45元；包含FROM、WHERE、GROUP BY、HAVING、ORDER BY。截图。
+
+（七）查询5：付款明细
+【SQL开始】
+SELECT p.payment_id,o.order_id,i.title,u.username AS buyer_name,p.amount,p.pay_method,p.paid_at
+FROM payment p JOIN trade_order o ON p.order_id=o.order_id
+JOIN secondhand_item i ON o.item_id=i.item_id
+JOIN campus_user u ON o.buyer_id=u.user_id ORDER BY p.paid_at,p.payment_id;
+【SQL结束】
+预期小王购买自行车，150元，wechat。截图。
+
+（八）查询6：各类别成交数量和金额
+【SQL开始】
+SELECT c.category_name,COUNT(p.payment_id) AS trade_count,COALESCE(SUM(p.amount),0) AS total_amount
+FROM item_category c LEFT JOIN secondhand_item i ON c.category_id=i.category_id
+LEFT JOIN trade_order o ON i.item_id=o.item_id
+LEFT JOIN payment p ON o.order_id=p.order_id
+GROUP BY c.category_id,c.category_name ORDER BY c.category_id;
+【SQL结束】
+预期学习用品0笔0元，生活用品1笔150元。未付款不计成交。截图。
+
+（九）个人注册
+【SQL开始】
+INSERT INTO campus_user VALUES (4,'小赵','13800000004','2026-11-04 09:00:00');
+COMMIT;
+SELECT * FROM campus_user WHERE user_id=4;
+【SQL结束】
+预期新增用户4，截图。这是业务资料，不是MySQL登录账号。
+
+（十）物品维护：修改自己的在售台灯价格
+【SQL开始】
+UPDATE secondhand_item SET price=180.00
+WHERE item_id=4 AND seller_id=1 AND status='available';
+COMMIT;
+SELECT item_id,title,price FROM secondhand_item WHERE item_id=4;
+【SQL结束】
+预期180元。截图。之后在售查询也会显示新价格。
+
+（十一）删除刚注册、尚未交易的测试用户4
+【SQL开始】
+DELETE FROM campus_user WHERE user_id=4;
+COMMIT;
+SELECT COUNT(*) AS remaining_count FROM campus_user WHERE user_id=4;
+【SQL结束】
+预期0，截图。保留WHERE条件；被物品或订单引用的用户不能直接删除。
+
+（十二）授权
+仍使用管理员连接，无需新建连接。下面密码仅为新实验账号密码，不是root密码。
+【SQL开始】
+CREATE USER 'lab22_reader'@'localhost' IDENTIFIED BY 'Lab22_Read#2026';
+GRANT SELECT ON campus_trade_lab9.v_available_item TO 'lab22_reader'@'localhost';
+SHOW GRANTS FOR 'lab22_reader'@'localhost';
+【SQL结束】
+应出现对v_available_item的SELECT授权。
+
+（十三）收回授权
+【SQL开始】
+REVOKE SELECT ON campus_trade_lab9.v_available_item FROM 'lab22_reader'@'localhost';
+SHOW GRANTS FOR 'lab22_reader'@'localhost';
+【SQL结束】
+结果不再包含上述SELECT授权；USAGE表示账号仍存在。
+
+9.8 保存查询结果截图
+每条SELECT运行后截图，保留完整SQL和结果。保存9.7六道查询及注册、修改、删除后的查询截图，9.9的验证查询和CALL也截图。这是整理已有操作，不用增加查询题。
+
+9.9 存储过程、触发器及验证
+（一）创建日期范围成交报表存储过程
+先检查日期，再按物品类别分组统计。一次查询即可返回所有类别，无需游标。
+在campus_trade_lab9查询窗口，完整复制DELIMITER $$到DELIMITER ;并整段运行，不要只选BEGIN内一行。
+【SQL开始】
+DELIMITER $$
+CREATE PROCEDURE p_trade_report(IN p_start DATE, IN p_end DATE)
+BEGIN
+    IF p_start IS NULL OR p_end IS NULL OR p_start >= p_end THEN
+        SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Invalid date range';
+    END IF;
+
+    SELECT c.category_name,
+           COUNT(p.payment_id) AS trade_count,
+           IFNULL(SUM(p.amount), 0) AS total_amount
+    FROM item_category c
+    LEFT JOIN secondhand_item i ON c.category_id = i.category_id
+    LEFT JOIN trade_order o ON i.item_id = o.item_id
+    LEFT JOIN payment p ON o.order_id = p.order_id
+                       AND p.paid_at >= p_start
+                       AND p.paid_at < p_end
+    GROUP BY c.category_id, c.category_name
+    ORDER BY c.category_id;
+END$$
+DELIMITER ;
+【SQL结束】
+
+
+运行整月报表
+【SQL开始】
+CALL p_trade_report('2026-11-01','2026-12-01');
+【SQL结束】
+学习用品0笔0元，生活用品1笔150元。截图。日期包含起始日、不包含结束日，按付款时间统计。
+
+改变范围验证筛选
+【SQL开始】
+CALL p_trade_report('2026-11-03','2026-12-01');
+【SQL结束】
+两个类别都为0笔0元，截图。
+
+（二）建立触发器
+新增订单检查：物品在售、不能买自己的物品、价格正确、状态为待支付。
+新增付款检查：待支付订单、金额等于订单价格、物品仍在售；付款成功后自动更新订单与物品状态。
+以下为新增订单和付款流程；普通用户不应直接修改付款历史或直接将订单改为已支付。
+两个 BEFORE 触发器先声明局部变量，再声明查不到记录时使用的 HANDLER。用 SELECT ... INTO 取出数据后，根据 NEW 中的值进行判断。
+完整运行下面一段。
+【SQL开始】
+DELIMITER $$
+CREATE TRIGGER trg_order_insert
+BEFORE INSERT ON trade_order
+FOR EACH ROW
+BEGIN
+    DECLARE v_seller INT;
+    DECLARE v_price DECIMAL(10,2);
+    DECLARE v_status VARCHAR(10);
+    DECLARE EXIT HANDLER FOR NOT FOUND
+        SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Item is not available';
+
+    SELECT seller_id, price, status
+    INTO v_seller, v_price, v_status
+    FROM secondhand_item
+    WHERE item_id = NEW.item_id
+    FOR UPDATE;
+
+    IF v_status <> 'available' THEN
+        SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Item is not available';
+    END IF;
+    IF NEW.buyer_id = v_seller THEN
+        SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Cannot buy your own item';
+    END IF;
+    IF NEW.order_status <> 'pending' OR NEW.order_price <> v_price THEN
+        SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Invalid new order';
+    END IF;
+END$$
+
+CREATE TRIGGER trg_payment_check
+BEFORE INSERT ON payment
+FOR EACH ROW
+BEGIN
+    DECLARE v_item INT;
+    DECLARE v_price DECIMAL(10,2);
+    DECLARE v_order_status VARCHAR(10);
+    DECLARE v_item_status VARCHAR(10);
+    DECLARE EXIT HANDLER FOR NOT FOUND
+        SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Order or item not found';
+
+    SELECT item_id, order_price, order_status
+    INTO v_item, v_price, v_order_status
+    FROM trade_order
+    WHERE order_id = NEW.order_id
+    FOR UPDATE;
+
+    IF v_order_status <> 'pending' THEN
+        SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Order is not pending';
+    END IF;
+
+    SELECT status INTO v_item_status
+    FROM secondhand_item
+    WHERE item_id = v_item
+    FOR UPDATE;
+
+    IF v_item_status <> 'available' OR NEW.amount <> v_price THEN
+        SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Item unavailable or amount mismatch';
+    END IF;
+END$$
+
+CREATE TRIGGER trg_payment_finish
+AFTER INSERT ON payment
+FOR EACH ROW
+BEGIN
+    DECLARE v_item INT;
+
+    SELECT item_id INTO v_item
+    FROM trade_order
+    WHERE order_id = NEW.order_id;
+
+    UPDATE trade_order
+    SET order_status = 'paid'
+    WHERE order_id = NEW.order_id;
+
+    UPDATE secondhand_item
+    SET status = 'sold'
+    WHERE item_id = v_item;
+END$$
+DELIMITER ;
+【SQL结束】
+
+
+（三）正常下单：小王购买小林的教材
+【SQL开始】
+INSERT INTO trade_order VALUES (3,2,3,30.00,'pending','2026-11-05 09:00:00');
+COMMIT;
+SELECT * FROM trade_order WHERE order_id=3;
+【SQL结束】
+预期订单3，30元，pending。截图。
+
+（四）非法下单：小林买自己的台灯
+这是一条故意测试规则的错误SQL，必须单独运行。
+【SQL开始】
+INSERT INTO trade_order VALUES (4,1,4,180.00,'pending','2026-11-05 09:05:00');
+【SQL结束】
+预期1644错误：Cannot buy your own item。截图报错，不要删除触发器。
+
+检查非法订单没有写入
+【SQL开始】
+SELECT COUNT(*) AS invalid_order_count FROM trade_order WHERE order_id=4;
+【SQL结束】
+预期0，截图。
+
+（五）正常付款：订单2付款60元
+【SQL开始】
+INSERT INTO payment VALUES (2,2,60.00,'alipay','2026-11-05 10:00:00');
+COMMIT;
+SELECT o.order_id,o.order_status,i.item_id,i.status,p.amount
+FROM trade_order o JOIN secondhand_item i ON o.item_id=i.item_id
+JOIN payment p ON o.order_id=p.order_id WHERE o.order_id=2;
+【SQL结束】
+预期订单paid、物品sold、金额60。截图，状态由触发器更新，不需手工UPDATE。
+
+（六）错误付款：30元的订单3付款29元
+单独运行此条错误SQL：
+【SQL开始】
+INSERT INTO payment VALUES (3,3,29.00,'wechat','2026-11-05 10:10:00');
+【SQL结束】
+预期1644错误：Item unavailable or amount mismatch。截图。
+
+验证错误付款未写入
+【SQL开始】
+SELECT o.order_id,o.order_status,i.status,p.payment_id
+FROM trade_order o JOIN secondhand_item i ON o.item_id=i.item_id
+LEFT JOIN payment p ON o.order_id=p.order_id WHERE o.order_id=3;
+【SQL结束】
+预期订单pending，物品available，payment_id为NULL。截图。
+
+（七）正确付款：订单3付款30元
+【SQL开始】
+INSERT INTO payment VALUES (3,3,30.00,'wechat','2026-11-05 10:15:00');
+COMMIT;
+SELECT o.order_id,o.order_status,i.status,p.amount
+FROM trade_order o JOIN secondhand_item i ON o.item_id=i.item_id
+JOIN payment p ON o.order_id=p.order_id WHERE o.order_id=3;
+【SQL结束】
+预期paid、sold、30元，截图。
+
+重新生成月度报表
+【SQL开始】
+CALL p_trade_report('2026-11-01','2026-12-01');
+【SQL结束】
+预期学习用品2笔90元，生活用品1笔150元。截图。此时在售视图只剩台灯180元。
+
+按9.1—9.9整理实验报告；数据随着操作变化，请在相应步骤截图，不用最初的预期结果判断最后的数据。
+SQL语法参考：https://dev.mysql.com/doc/refman/8.0/en/trigger-syntax.html
+
