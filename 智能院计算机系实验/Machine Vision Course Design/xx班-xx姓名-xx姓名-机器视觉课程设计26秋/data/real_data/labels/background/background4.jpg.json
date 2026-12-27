@@ -1,0 +1,59 @@
+{
+  "filename": "background/background4.jpg",
+  "size": [
+    2274,
+    1280
+  ],
+  "objects": [
+    {
+      "box": [
+        500,
+        477,
+        1802,
+        1280
+      ],
+      "view": "near_side",
+      "occlusion": "none"
+    },
+    {
+      "box": [
+        250,
+        624,
+        571,
+        944
+      ],
+      "view": "near_side",
+      "occlusion": "heavy"
+    },
+    {
+      "box": [
+        134,
+        548,
+        675,
+        770
+      ],
+      "view": "near_side",
+      "occlusion": "partial"
+    },
+    {
+      "box": [
+        63,
+        523,
+        467,
+        684
+      ],
+      "view": "near_side",
+      "occlusion": "heavy"
+    },
+    {
+      "box": [
+        58,
+        520,
+        311,
+        588
+      ],
+      "view": "side",
+      "occlusion": "heavy"
+    }
+  ]
+}

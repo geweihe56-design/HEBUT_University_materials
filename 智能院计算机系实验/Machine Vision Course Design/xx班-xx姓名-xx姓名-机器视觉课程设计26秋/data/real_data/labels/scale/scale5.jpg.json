@@ -1,0 +1,39 @@
+{
+  "filename": "scale/scale5.jpg",
+  "size": [
+    2275,
+    1280
+  ],
+  "objects": [
+    {
+      "box": [
+        563,
+        171,
+        2019,
+        1027
+      ],
+      "view": "near_side",
+      "occlusion": "none"
+    },
+    {
+      "box": [
+        0,
+        97,
+        384,
+        316
+      ],
+      "view": "side",
+      "occlusion": "partial"
+    },
+    {
+      "box": [
+        1729,
+        137,
+        1900,
+        216
+      ],
+      "view": "near_side",
+      "occlusion": "none"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "filename": "background/background7.jpg",
+  "size": [
+    2274,
+    1280
+  ],
+  "objects": [
+    {
+      "box": [
+        437,
+        353,
+        2029,
+        1280
+      ],
+      "view": "near_side",
+      "occlusion": "none"
+    }
+  ]
+}

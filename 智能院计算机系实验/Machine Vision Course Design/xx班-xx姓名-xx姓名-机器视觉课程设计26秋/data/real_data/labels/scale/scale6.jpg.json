@@ -1,0 +1,29 @@
+{
+  "filename": "scale/scale6.jpg",
+  "size": [
+    2274,
+    1280
+  ],
+  "objects": [
+    {
+      "box": [
+        193,
+        202,
+        2214,
+        1075
+      ],
+      "view": "near_side",
+      "occlusion": "none"
+    },
+    {
+      "box": [
+        1416,
+        139,
+        2030,
+        353
+      ],
+      "view": "side",
+      "occlusion": "partial"
+    }
+  ]
+}

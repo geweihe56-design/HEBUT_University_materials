@@ -1,0 +1,166 @@
+{
+  "model": "augmented",
+  "grid": {
+    "near": [
+      128,
+      160,
+      192,
+      224
+    ],
+    "vertical": [
+      0.65,
+      0.75,
+      0.9,
+      1.0
+    ],
+    "far": [
+      256,
+      320,
+      384
+    ],
+    "bonus": [
+      0.0,
+      0.35,
+      0.7
+    ]
+  },
+  "cuts": [
+    0.55,
+    0.7,
+    0.8,
+    0.9,
+    1.0,
+    1.1,
+    1.2,
+    1.3,
+    1.4,
+    1.5,
+    1.6
+  ],
+  "choices": {
+    "original": {
+      "near": 160,
+      "vertical": 0.75,
+      "far": 320,
+      "bonus": 0.0,
+      "threshold": 1.1,
+      "original_f1": 0.8275862068965517,
+      "original_f2": 0.8108108108108109,
+      "original_precision": 0.8571428571428571,
+      "enlarged_f1": 0.78125,
+      "enlarged_f2": 0.8116883116883117,
+      "enlarged_precision": 0.7352941176470589,
+      "mixed_f1": 0.5376344086021505,
+      "mixed_f2": 0.45787545787545786,
+      "mixed_precision": 0.7575757575757576,
+      "tall_f1": 0.7076923076923077,
+      "tall_f2": 0.7419354838709677,
+      "tall_precision": 0.6571428571428571,
+      "near_f1": 0.7666666666666667,
+      "near_f2": 0.8333333333333334,
+      "near_precision": 0.6764705882352942,
+      "far_f1": 0.6792452830188679,
+      "far_f2": 0.6293706293706294,
+      "far_precision": 0.782608695652174,
+      "mean_f1": 0.7166791454794241,
+      "mean_f2": 0.714169004491585,
+      "mean_precision": 0.7443724788993332
+    },
+    "balanced": {
+      "near": 224,
+      "vertical": 0.9,
+      "far": 384,
+      "bonus": 0.35,
+      "threshold": 1.4,
+      "original_f1": 0.8214285714285714,
+      "original_f2": 0.7876712328767124,
+      "original_precision": 0.8846153846153846,
+      "enlarged_f1": 0.8852459016393442,
+      "enlarged_f2": 0.8940397350993378,
+      "enlarged_precision": 0.8709677419354839,
+      "mixed_f1": 0.6060606060606061,
+      "mixed_f2": 0.5376344086021505,
+      "mixed_precision": 0.7692307692307693,
+      "tall_f1": 0.8615384615384616,
+      "tall_f2": 0.9032258064516129,
+      "tall_precision": 0.8,
+      "near_f1": 0.8070175438596491,
+      "near_f2": 0.8518518518518519,
+      "near_precision": 0.7419354838709677,
+      "far_f1": 0.7307692307692307,
+      "far_f2": 0.6690140845070423,
+      "far_precision": 0.8636363636363636,
+      "mean_f1": 0.7853433858826439,
+      "mean_f2": 0.7739061865647846,
+      "mean_precision": 0.8217309572148283
+    },
+    "recall": {
+      "near": 224,
+      "vertical": 0.9,
+      "far": 384,
+      "bonus": 0.35,
+      "threshold": 1.3,
+      "original_f1": 0.8813559322033898,
+      "original_f2": 0.87248322147651,
+      "original_precision": 0.896551724137931,
+      "enlarged_f1": 0.8888888888888888,
+      "enlarged_f2": 0.9150326797385621,
+      "enlarged_precision": 0.8484848484848485,
+      "mixed_f1": 0.594059405940594,
+      "mixed_f2": 0.5338078291814946,
+      "mixed_precision": 0.7317073170731707,
+      "tall_f1": 0.8484848484848485,
+      "tall_f2": 0.8974358974358975,
+      "tall_precision": 0.7777777777777778,
+      "near_f1": 0.7540983606557377,
+      "near_f2": 0.8273381294964028,
+      "near_precision": 0.6571428571428571,
+      "far_f1": 0.7307692307692307,
+      "far_f2": 0.6690140845070423,
+      "far_precision": 0.8636363636363636,
+      "mean_f1": 0.7829427778237816,
+      "mean_f2": 0.7858519736393182,
+      "mean_precision": 0.7958834813754915
+    }
+  },
+  "sha256": {
+    "configs/config.json": "47af0fc871e2e2d79cd2727b7b068c75b09a0b4468c6269c604a73d2deca69d5",
+    "results/multiscale/robust_main.pkl": "035be631800cb42fad16273991a99ed6d7df677bcf582e580b51c73a7fc53d32",
+    "data/public/visible_scene_val.json": "046c415710ae9844561944f5693aee373cc0234de6866a8c539d6aece7c9ce5a",
+    "data/public/scene_val.json": "9ba15b959afe48f90dab3b2d54e5ec1f15e7cabb74d85c310f5d36219fb25491",
+    "data/public/patch_val.json": "6fe02919de5eb3dc91a4c8cd06a7088c5d377ed3d44ad44d1f1f262d69b89389",
+    "src/traditional_tune.py": "09f3e1c34ce35067c065c3b40b56ea48bc65d50ccd395a9b025b0a60107d0844",
+    "src/multiscale_search.py": "297f755ba286155bc5612e9a0ac44cef4d7991bb59fa6dbd6dab0012a210da62",
+    "src/multiscale_experiment.py": "874f47cfd67742dbd37ff1ac69fd9499b6ff869a88011bb51a7ab592eaa7dbd9",
+    "src/detectors.py": "b95e2b704d8d799a229ae360a6e242e1da8a91580cd9745f2745aee9e888b752",
+    "src/evaluation.py": "b0572427aa45db5d8d0f5f25f0babd9b3444958bf325b9ca4b01eb8ff0158e85",
+    "src/validation_views.py": "50bf1759f40f8185a12bcbf312a51f3f4a800aaeb09ee46d63dce89dbbfd5634"
+  },
+  "criterion": "macro F1, then F2 / macro F2 with macro precision >= 0.75, then F1",
+  "validation": {
+    "original": {
+      "images": 30,
+      "objects": 30
+    },
+    "enlarged": {
+      "images": 30,
+      "objects": 30
+    },
+    "mixed": {
+      "images": 30,
+      "objects": 60
+    },
+    "tall": {
+      "images": 30,
+      "objects": 30
+    },
+    "near": {
+      "images": 30,
+      "objects": 26
+    },
+    "far": {
+      "images": 30,
+      "objects": 30
+    }
+  }
+}

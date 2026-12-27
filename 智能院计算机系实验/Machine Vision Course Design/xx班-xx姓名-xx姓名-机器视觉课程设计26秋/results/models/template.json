@@ -1,0 +1,16 @@
+{
+  "method": "template",
+  "options": {},
+  "time_s": 0.26660660000015923,
+  "info": {
+    "method": "template",
+    "seed": 2601,
+    "train_positive": 440,
+    "train_negative": 400,
+    "augmented_positive": 0,
+    "mined": 0,
+    "mined_above_zero": 0,
+    "spatial_contrast": false,
+    "hard_per_image": 0
+  }
+}

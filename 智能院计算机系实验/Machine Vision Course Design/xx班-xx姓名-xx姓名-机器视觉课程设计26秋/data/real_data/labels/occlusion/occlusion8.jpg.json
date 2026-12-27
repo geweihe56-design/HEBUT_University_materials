@@ -1,0 +1,19 @@
+{
+  "filename": "occlusion/occlusion8.jpg",
+  "size": [
+    1706,
+    1280
+  ],
+  "objects": [
+    {
+      "box": [
+        0,
+        328,
+        1380,
+        884
+      ],
+      "view": "side",
+      "occlusion": "partial"
+    }
+  ]
+}

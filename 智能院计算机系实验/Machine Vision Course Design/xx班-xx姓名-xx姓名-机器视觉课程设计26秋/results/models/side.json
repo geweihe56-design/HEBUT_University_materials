@@ -1,0 +1,19 @@
+{
+  "method": "side",
+  "options": {},
+  "time_s": 0.7971276999996917,
+  "info": {
+    "method": "side",
+    "seed": 2601,
+    "train_positive": 440,
+    "train_negative": 400,
+    "augmented_positive": 0,
+    "mined": 0,
+    "mined_above_zero": 0,
+    "spatial_contrast": false,
+    "hard_per_image": 0,
+    "trees": 48,
+    "tree_nodes": 15140,
+    "deepest_tree": 23
+  }
+}

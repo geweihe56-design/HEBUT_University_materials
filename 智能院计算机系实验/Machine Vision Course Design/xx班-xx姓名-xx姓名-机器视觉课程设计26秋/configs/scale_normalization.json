@@ -1,0 +1,36 @@
+{
+  "cap": 224,
+  "candidate_caps": [
+    160,
+    192,
+    224,
+    256,
+    320,
+    640
+  ],
+  "synthetic_magnification": 4,
+  "selection": "max mean F1 across original and 4x versions of the same UIUC scene_val images, then mean AP, then smaller cap",
+  "model": "main",
+  "threshold": 0.31763505935668945,
+  "search": {
+    "widths": [
+      64,
+      80,
+      100,
+      125,
+      156,
+      195
+    ],
+    "stride": 8,
+    "iou": 0.2
+  },
+  "sha256": {
+    "configs/config.json": "47af0fc871e2e2d79cd2727b7b068c75b09a0b4468c6269c604a73d2deca69d5",
+    "results/models/main.pkl": "c0f71e6fc74421c1dfc8c4f645fa512b1465228fd345932c9be25c42b8806696",
+    "data/public/scene_val.json": "9ba15b959afe48f90dab3b2d54e5ec1f15e7cabb74d85c310f5d36219fb25491",
+    "src/scale_normalization.py": "6ab3480f3c8e93d1c72df3dc89e0a8664f1730e32e00c3911a85795d76f359e7",
+    "src/detectors.py": "b95e2b704d8d799a229ae360a6e242e1da8a91580cd9745f2745aee9e888b752",
+    "src/run_experiments.py": "6b0b52a812fadd63f6f6d991430de10e94c02798facf05d56fd15a5d14effd63",
+    "src/evaluation.py": "b0572427aa45db5d8d0f5f25f0babd9b3444958bf325b9ca4b01eb8ff0158e85"
+  }
+}

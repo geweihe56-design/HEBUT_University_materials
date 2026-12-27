@@ -1,0 +1,89 @@
+{
+  "filename": "occlusion/occlusion6.jpg",
+  "size": [
+    2275,
+    1280
+  ],
+  "objects": [
+    {
+      "box": [
+        215,
+        316,
+        1893,
+        1073
+      ],
+      "view": "side",
+      "occlusion": "partial"
+    },
+    {
+      "box": [
+        0,
+        483,
+        185,
+        544
+      ],
+      "view": "near_side",
+      "occlusion": "partial"
+    },
+    {
+      "box": [
+        76,
+        465,
+        253,
+        521
+      ],
+      "view": "near_side",
+      "occlusion": "partial"
+    },
+    {
+      "box": [
+        116,
+        443,
+        313,
+        498
+      ],
+      "view": "near_side",
+      "occlusion": "heavy"
+    },
+    {
+      "box": [
+        253,
+        435,
+        379,
+        483
+      ],
+      "view": "near_side",
+      "occlusion": "heavy"
+    },
+    {
+      "box": [
+        306,
+        417,
+        425,
+        455
+      ],
+      "view": "near_side",
+      "occlusion": "heavy"
+    },
+    {
+      "box": [
+        372,
+        405,
+        458,
+        448
+      ],
+      "view": "near_side",
+      "occlusion": "heavy"
+    },
+    {
+      "box": [
+        415,
+        390,
+        523,
+        430
+      ],
+      "view": "near_side",
+      "occlusion": "heavy"
+    }
+  ]
+}

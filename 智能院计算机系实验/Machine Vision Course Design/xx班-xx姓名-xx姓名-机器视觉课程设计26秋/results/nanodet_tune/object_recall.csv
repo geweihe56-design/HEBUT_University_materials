@@ -1,0 +1,17 @@
+﻿method,field,value,images,objects,tp,fn,recall
+f1,occlusion,heavy,16,31,0,31,0.0
+f1,occlusion,none,32,34,31,3,0.9117647058823529
+f1,occlusion,partial,24,38,19,19,0.5
+f1,relative_width,large,41,50,40,10,0.8
+f1,relative_width,medium,13,18,7,11,0.3888888888888889
+f1,relative_width,small,19,35,3,32,0.08571428571428572
+f1,view,near_side,32,70,33,37,0.4714285714285714
+f1,view,side,24,33,17,16,0.5151515151515151
+f2,occlusion,heavy,16,31,0,31,0.0
+f2,occlusion,none,32,34,31,3,0.9117647058823529
+f2,occlusion,partial,24,38,19,19,0.5
+f2,relative_width,large,41,50,40,10,0.8
+f2,relative_width,medium,13,18,7,11,0.3888888888888889
+f2,relative_width,small,19,35,3,32,0.08571428571428572
+f2,view,near_side,32,70,33,37,0.4714285714285714
+f2,view,side,24,33,17,16,0.5151515151515151

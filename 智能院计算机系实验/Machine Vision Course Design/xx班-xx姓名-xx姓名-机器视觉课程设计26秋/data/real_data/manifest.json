@@ -1,0 +1,2497 @@
+[
+  {
+    "filename": "background/background1.jpg",
+    "scene": "12教学楼前",
+    "background": "学院楼周边铺砖停车位",
+    "group": "background",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "background/background1.jpg",
+    "path": "data/real_data/images/background/background1.jpg",
+    "width": 1706,
+    "height": 1280,
+    "boxes": [
+      [
+        0,
+        351,
+        1621,
+        1271
+      ],
+      [
+        0,
+        343,
+        643,
+        650
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          0,
+          351,
+          1621,
+          1271
+        ],
+        "view": "near_side",
+        "occlusion": "none"
+      },
+      {
+        "box": [
+          0,
+          343,
+          643,
+          650
+        ],
+        "view": "side",
+        "occlusion": "heavy"
+      }
+    ]
+  },
+  {
+    "filename": "background/background2.jpg",
+    "scene": "12教学楼前",
+    "background": "学院楼周边铺砖停车位",
+    "group": "background",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "background/background2.jpg",
+    "path": "data/real_data/images/background/background2.jpg",
+    "width": 2274,
+    "height": 1280,
+    "boxes": [
+      [
+        71,
+        199,
+        2021,
+        1202
+      ],
+      [
+        124,
+        121,
+        735,
+        376
+      ],
+      [
+        720,
+        151,
+        791,
+        189
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          71,
+          199,
+          2021,
+          1202
+        ],
+        "view": "near_side",
+        "occlusion": "none"
+      },
+      {
+        "box": [
+          124,
+          121,
+          735,
+          376
+        ],
+        "view": "near_side",
+        "occlusion": "partial"
+      },
+      {
+        "box": [
+          720,
+          151,
+          791,
+          189
+        ],
+        "view": "near_side",
+        "occlusion": "partial"
+      }
+    ]
+  },
+  {
+    "filename": "background/background3.jpg",
+    "scene": "12教学楼前",
+    "background": "学院楼周边铺砖停车位",
+    "group": "background",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "background/background3.jpg",
+    "path": "data/real_data/images/background/background3.jpg",
+    "width": 1706,
+    "height": 1280,
+    "boxes": [
+      [
+        44,
+        237,
+        1477,
+        1181
+      ],
+      [
+        0,
+        207,
+        324,
+        465
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          44,
+          237,
+          1477,
+          1181
+        ],
+        "view": "near_side",
+        "occlusion": "none"
+      },
+      {
+        "box": [
+          0,
+          207,
+          324,
+          465
+        ],
+        "view": "side",
+        "occlusion": "heavy"
+      }
+    ]
+  },
+  {
+    "filename": "background/background4.jpg",
+    "scene": "12教学楼前",
+    "background": "学院楼周边铺砖停车位",
+    "group": "background",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "background/background4.jpg",
+    "path": "data/real_data/images/background/background4.jpg",
+    "width": 2274,
+    "height": 1280,
+    "boxes": [
+      [
+        500,
+        477,
+        1802,
+        1280
+      ],
+      [
+        250,
+        624,
+        571,
+        944
+      ],
+      [
+        134,
+        548,
+        675,
+        770
+      ],
+      [
+        63,
+        523,
+        467,
+        684
+      ],
+      [
+        58,
+        520,
+        311,
+        588
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          500,
+          477,
+          1802,
+          1280
+        ],
+        "view": "near_side",
+        "occlusion": "none"
+      },
+      {
+        "box": [
+          250,
+          624,
+          571,
+          944
+        ],
+        "view": "near_side",
+        "occlusion": "heavy"
+      },
+      {
+        "box": [
+          134,
+          548,
+          675,
+          770
+        ],
+        "view": "near_side",
+        "occlusion": "partial"
+      },
+      {
+        "box": [
+          63,
+          523,
+          467,
+          684
+        ],
+        "view": "near_side",
+        "occlusion": "heavy"
+      },
+      {
+        "box": [
+          58,
+          520,
+          311,
+          588
+        ],
+        "view": "side",
+        "occlusion": "heavy"
+      }
+    ]
+  },
+  {
+    "filename": "background/background5.jpg",
+    "scene": "12教学楼前",
+    "background": "学院楼周边铺砖停车位",
+    "group": "background",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "background/background5.jpg",
+    "path": "data/real_data/images/background/background5.jpg",
+    "width": 2274,
+    "height": 1280,
+    "boxes": [
+      [
+        470,
+        487,
+        1925,
+        1280
+      ],
+      [
+        109,
+        290,
+        1155,
+        790
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          470,
+          487,
+          1925,
+          1280
+        ],
+        "view": "near_side",
+        "occlusion": "none"
+      },
+      {
+        "box": [
+          109,
+          290,
+          1155,
+          790
+        ],
+        "view": "near_side",
+        "occlusion": "partial"
+      }
+    ]
+  },
+  {
+    "filename": "background/background7.jpg",
+    "scene": "12教学楼前",
+    "background": "学院楼周边铺砖停车位",
+    "group": "background",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "background/background7.jpg",
+    "path": "data/real_data/images/background/background7.jpg",
+    "width": 2274,
+    "height": 1280,
+    "boxes": [
+      [
+        437,
+        353,
+        2029,
+        1280
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          437,
+          353,
+          2029,
+          1280
+        ],
+        "view": "near_side",
+        "occlusion": "none"
+      }
+    ]
+  },
+  {
+    "filename": "background/background9.jpg",
+    "scene": "12教学楼前",
+    "background": "学院楼周边铺砖停车位",
+    "group": "background",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "background/background9.jpg",
+    "path": "data/real_data/images/background/background9.jpg",
+    "width": 2274,
+    "height": 1280,
+    "boxes": [
+      [
+        520,
+        472,
+        1976,
+        1280
+      ],
+      [
+        154,
+        406,
+        1038,
+        831
+      ],
+      [
+        43,
+        273,
+        763,
+        586
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          520,
+          472,
+          1976,
+          1280
+        ],
+        "view": "near_side",
+        "occlusion": "none"
+      },
+      {
+        "box": [
+          154,
+          406,
+          1038,
+          831
+        ],
+        "view": "near_side",
+        "occlusion": "partial"
+      },
+      {
+        "box": [
+          43,
+          273,
+          763,
+          586
+        ],
+        "view": "near_side",
+        "occlusion": "partial"
+      }
+    ]
+  },
+  {
+    "filename": "background/no car1.jpg",
+    "scene": "12教学楼前",
+    "background": "园区步道与铺装广场",
+    "group": "background",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "background/no car1.jpg",
+    "path": "data/real_data/images/background/no car1.jpg",
+    "width": 1706,
+    "height": 1280,
+    "boxes": [],
+    "objects": []
+  },
+  {
+    "filename": "background/no car2.jpg",
+    "scene": "12教学楼前",
+    "background": "学院楼周边铺砖停车位",
+    "group": "background",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-10",
+    "sequence": "B3（楼间道路及相邻车位）",
+    "id": "background/no car2.jpg",
+    "path": "data/real_data/images/background/no car2.jpg",
+    "width": 2274,
+    "height": 1280,
+    "boxes": [],
+    "objects": []
+  },
+  {
+    "filename": "light/light1.jpg",
+    "scene": "电气工程学院和人工智能学院停车场",
+    "background": "林荫道路及路侧车位",
+    "group": "light",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-10",
+    "sequence": "B2（路侧停车排）",
+    "id": "light/light1.jpg",
+    "path": "data/real_data/images/light/light1.jpg",
+    "width": 2275,
+    "height": 1280,
+    "boxes": [
+      [
+        88,
+        20,
+        1780,
+        1067
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          88,
+          20,
+          1780,
+          1067
+        ],
+        "view": "near_side",
+        "occlusion": "none"
+      }
+    ]
+  },
+  {
+    "filename": "light/light2.jpg",
+    "scene": "电气工程学院和人工智能学院停车场",
+    "background": "学院楼沿街建筑与路侧车位",
+    "group": "light",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-10",
+    "sequence": "B2（路侧停车排）",
+    "id": "light/light2.jpg",
+    "path": "data/real_data/images/light/light2.jpg",
+    "width": 2275,
+    "height": 1280,
+    "boxes": [
+      [
+        324,
+        174,
+        2215,
+        1280
+      ],
+      [
+        1800,
+        174,
+        2039,
+        273
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          324,
+          174,
+          2215,
+          1280
+        ],
+        "view": "near_side",
+        "occlusion": "none"
+      },
+      {
+        "box": [
+          1800,
+          174,
+          2039,
+          273
+        ],
+        "view": "near_side",
+        "occlusion": "none"
+      }
+    ]
+  },
+  {
+    "filename": "light/light3.jpg",
+    "scene": "电气工程学院和人工智能学院停车场",
+    "background": "学院楼周边铺砖停车位",
+    "group": "light",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-10",
+    "sequence": "B3（楼间道路及相邻车位）",
+    "id": "light/light3.jpg",
+    "path": "data/real_data/images/light/light3.jpg",
+    "width": 1706,
+    "height": 1280,
+    "boxes": [
+      [
+        213,
+        429,
+        1375,
+        1011
+      ],
+      [
+        0,
+        418,
+        98,
+        484
+      ],
+      [
+        85,
+        425,
+        183,
+        480
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          213,
+          429,
+          1375,
+          1011
+        ],
+        "view": "near_side",
+        "occlusion": "none"
+      },
+      {
+        "box": [
+          0,
+          418,
+          98,
+          484
+        ],
+        "view": "near_side",
+        "occlusion": "partial"
+      },
+      {
+        "box": [
+          85,
+          425,
+          183,
+          480
+        ],
+        "view": "near_side",
+        "occlusion": "partial"
+      }
+    ]
+  },
+  {
+    "filename": "light/light4.jpg",
+    "scene": "电气工程学院和人工智能学院停车场",
+    "background": "学院楼周边铺砖停车位",
+    "group": "light",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "light/light4.jpg",
+    "path": "data/real_data/images/light/light4.jpg",
+    "width": 1706,
+    "height": 1280,
+    "boxes": [
+      [
+        149,
+        659,
+        1407,
+        1111
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          149,
+          659,
+          1407,
+          1111
+        ],
+        "view": "side",
+        "occlusion": "none"
+      }
+    ]
+  },
+  {
+    "filename": "light/light5.jpg",
+    "scene": "电气工程学院和人工智能学院停车场",
+    "background": "学院楼周边铺砖停车位",
+    "group": "light",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-10",
+    "sequence": "B3（楼间道路及相邻车位）",
+    "id": "light/light5.jpg",
+    "path": "data/real_data/images/light/light5.jpg",
+    "width": 2274,
+    "height": 1280,
+    "boxes": [
+      [
+        478,
+        506,
+        2095,
+        1220
+      ],
+      [
+        0,
+        435,
+        404,
+        617
+      ],
+      [
+        293,
+        466,
+        551,
+        594
+      ],
+      [
+        728,
+        486,
+        867,
+        560
+      ],
+      [
+        850,
+        489,
+        966,
+        552
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          478,
+          506,
+          2095,
+          1220
+        ],
+        "view": "near_side",
+        "occlusion": "none"
+      },
+      {
+        "box": [
+          0,
+          435,
+          404,
+          617
+        ],
+        "view": "near_side",
+        "occlusion": "partial"
+      },
+      {
+        "box": [
+          293,
+          466,
+          551,
+          594
+        ],
+        "view": "near_side",
+        "occlusion": "heavy"
+      },
+      {
+        "box": [
+          728,
+          486,
+          867,
+          560
+        ],
+        "view": "near_side",
+        "occlusion": "partial"
+      },
+      {
+        "box": [
+          850,
+          489,
+          966,
+          552
+        ],
+        "view": "near_side",
+        "occlusion": "partial"
+      }
+    ]
+  },
+  {
+    "filename": "light/light7.jpg",
+    "scene": "电气工程学院和人工智能学院停车场",
+    "background": "学院楼周边铺砖停车位",
+    "group": "light",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "light/light7.jpg",
+    "path": "data/real_data/images/light/light7.jpg",
+    "width": 2275,
+    "height": 1280,
+    "boxes": [
+      [
+        97,
+        299,
+        1831,
+        1143
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          97,
+          299,
+          1831,
+          1143
+        ],
+        "view": "near_side",
+        "occlusion": "none"
+      }
+    ]
+  },
+  {
+    "filename": "light/light9.jpg",
+    "scene": "电气工程学院和人工智能学院停车场",
+    "background": "林荫道路及路侧车位",
+    "group": "light",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "light/light9.jpg",
+    "path": "data/real_data/images/light/light9.jpg",
+    "width": 2275,
+    "height": 1280,
+    "boxes": [
+      [
+        310,
+        324,
+        2249,
+        1280
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          310,
+          324,
+          2249,
+          1280
+        ],
+        "view": "side",
+        "occlusion": "none"
+      }
+    ]
+  },
+  {
+    "filename": "light/no car2.jpg",
+    "scene": "电气工程学院和人工智能学院停车场",
+    "background": "园区步道与铺装广场",
+    "group": "light",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "light/no car2.jpg",
+    "path": "data/real_data/images/light/no car2.jpg",
+    "width": 1706,
+    "height": 1280,
+    "boxes": [],
+    "objects": []
+  },
+  {
+    "filename": "light/no car4.jpg",
+    "scene": "电气工程学院和人工智能学院停车场",
+    "background": "学院楼周边铺砖停车位",
+    "group": "light",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "light/no car4.jpg",
+    "path": "data/real_data/images/light/no car4.jpg",
+    "width": 2274,
+    "height": 1280,
+    "boxes": [],
+    "objects": []
+  },
+  {
+    "filename": "normal/no car1.jpg",
+    "scene": "实验楼和行政楼周围",
+    "background": "学院楼周边铺砖停车位",
+    "group": "normal",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "normal/no car1.jpg",
+    "path": "data/real_data/images/normal/no car1.jpg",
+    "width": 1706,
+    "height": 1280,
+    "boxes": [],
+    "objects": []
+  },
+  {
+    "filename": "normal/no car3.jpg",
+    "scene": "实验楼和行政楼周围",
+    "background": "学院楼周边铺砖停车位",
+    "group": "normal",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "normal/no car3.jpg",
+    "path": "data/real_data/images/normal/no car3.jpg",
+    "width": 2274,
+    "height": 1280,
+    "boxes": [],
+    "objects": []
+  },
+  {
+    "filename": "normal/normal1.jpg",
+    "scene": "实验楼和行政楼周围",
+    "background": "林荫道路及路侧车位",
+    "group": "normal",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-10",
+    "sequence": "B2（路侧停车排）",
+    "id": "normal/normal1.jpg",
+    "path": "data/real_data/images/normal/normal1.jpg",
+    "width": 2275,
+    "height": 1280,
+    "boxes": [
+      [
+        505,
+        201,
+        1560,
+        901
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          505,
+          201,
+          1560,
+          901
+        ],
+        "view": "near_side",
+        "occlusion": "none"
+      }
+    ]
+  },
+  {
+    "filename": "normal/normal11.jpg",
+    "scene": "实验楼和行政楼周围",
+    "background": "学院楼周边铺砖停车位",
+    "group": "normal",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "normal/normal11.jpg",
+    "path": "data/real_data/images/normal/normal11.jpg",
+    "width": 2274,
+    "height": 1280,
+    "boxes": [
+      [
+        434,
+        319,
+        1572,
+        1076
+      ],
+      [
+        1120,
+        297,
+        1997,
+        740
+      ],
+      [
+        1300,
+        281,
+        1995,
+        505
+      ],
+      [
+        1584,
+        282,
+        1770,
+        373
+      ],
+      [
+        1977,
+        281,
+        2074,
+        304
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          434,
+          319,
+          1572,
+          1076
+        ],
+        "view": "near_side",
+        "occlusion": "none"
+      },
+      {
+        "box": [
+          1120,
+          297,
+          1997,
+          740
+        ],
+        "view": "near_side",
+        "occlusion": "partial"
+      },
+      {
+        "box": [
+          1300,
+          281,
+          1995,
+          505
+        ],
+        "view": "near_side",
+        "occlusion": "heavy"
+      },
+      {
+        "box": [
+          1584,
+          282,
+          1770,
+          373
+        ],
+        "view": "near_side",
+        "occlusion": "heavy"
+      },
+      {
+        "box": [
+          1977,
+          281,
+          2074,
+          304
+        ],
+        "view": "side",
+        "occlusion": "heavy"
+      }
+    ]
+  },
+  {
+    "filename": "normal/normal12.jpg",
+    "scene": "实验楼和行政楼周围",
+    "background": "学院楼周边铺砖停车位",
+    "group": "normal",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "normal/normal12.jpg",
+    "path": "data/real_data/images/normal/normal12.jpg",
+    "width": 2274,
+    "height": 1280,
+    "boxes": [
+      [
+        358,
+        287,
+        1901,
+        999
+      ],
+      [
+        542,
+        282,
+        1192,
+        548
+      ],
+      [
+        454,
+        311,
+        912,
+        520
+      ],
+      [
+        507,
+        316,
+        585,
+        335
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          358,
+          287,
+          1901,
+          999
+        ],
+        "view": "near_side",
+        "occlusion": "none"
+      },
+      {
+        "box": [
+          542,
+          282,
+          1192,
+          548
+        ],
+        "view": "near_side",
+        "occlusion": "heavy"
+      },
+      {
+        "box": [
+          454,
+          311,
+          912,
+          520
+        ],
+        "view": "near_side",
+        "occlusion": "partial"
+      },
+      {
+        "box": [
+          507,
+          316,
+          585,
+          335
+        ],
+        "view": "near_side",
+        "occlusion": "heavy"
+      }
+    ]
+  },
+  {
+    "filename": "normal/normal13.jpg",
+    "scene": "实验楼和行政楼周围",
+    "background": "学院楼周边铺砖停车位",
+    "group": "normal",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "normal/normal13.jpg",
+    "path": "data/real_data/images/normal/normal13.jpg",
+    "width": 2274,
+    "height": 1280,
+    "boxes": [
+      [
+        339,
+        202,
+        1637,
+        974
+      ],
+      [
+        1480,
+        198,
+        1896,
+        354
+      ],
+      [
+        15,
+        285,
+        91,
+        314
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          339,
+          202,
+          1637,
+          974
+        ],
+        "view": "side",
+        "occlusion": "none"
+      },
+      {
+        "box": [
+          1480,
+          198,
+          1896,
+          354
+        ],
+        "view": "side",
+        "occlusion": "partial"
+      },
+      {
+        "box": [
+          15,
+          285,
+          91,
+          314
+        ],
+        "view": "side",
+        "occlusion": "heavy"
+      }
+    ]
+  },
+  {
+    "filename": "normal/normal2.jpg",
+    "scene": "实验楼和行政楼周围",
+    "background": "学院楼周边铺砖停车位",
+    "group": "normal",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "normal/normal2.jpg",
+    "path": "data/real_data/images/normal/normal2.jpg",
+    "width": 1706,
+    "height": 1280,
+    "boxes": [
+      [
+        9,
+        245,
+        1706,
+        953
+      ],
+      [
+        1108,
+        260,
+        1216,
+        309
+      ],
+      [
+        1183,
+        257,
+        1306,
+        306
+      ],
+      [
+        1290,
+        255,
+        1440,
+        293
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          9,
+          245,
+          1706,
+          953
+        ],
+        "view": "side",
+        "occlusion": "none"
+      },
+      {
+        "box": [
+          1108,
+          260,
+          1216,
+          309
+        ],
+        "view": "near_side",
+        "occlusion": "heavy"
+      },
+      {
+        "box": [
+          1183,
+          257,
+          1306,
+          306
+        ],
+        "view": "near_side",
+        "occlusion": "heavy"
+      },
+      {
+        "box": [
+          1290,
+          255,
+          1440,
+          293
+        ],
+        "view": "side",
+        "occlusion": "heavy"
+      }
+    ]
+  },
+  {
+    "filename": "normal/normal3.jpg",
+    "scene": "实验楼和行政楼周围",
+    "background": "林荫道路及路侧车位",
+    "group": "normal",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-10",
+    "sequence": "B2（路侧停车排）",
+    "id": "normal/normal3.jpg",
+    "path": "data/real_data/images/normal/normal3.jpg",
+    "width": 2275,
+    "height": 1280,
+    "boxes": [
+      [
+        162,
+        200,
+        1517,
+        1064
+      ],
+      [
+        1202,
+        162,
+        1328,
+        204
+      ],
+      [
+        1309,
+        117,
+        1489,
+        197
+      ],
+      [
+        1573,
+        133,
+        1675,
+        167
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          162,
+          200,
+          1517,
+          1064
+        ],
+        "view": "near_side",
+        "occlusion": "none"
+      },
+      {
+        "box": [
+          1202,
+          162,
+          1328,
+          204
+        ],
+        "view": "near_side",
+        "occlusion": "heavy"
+      },
+      {
+        "box": [
+          1309,
+          117,
+          1489,
+          197
+        ],
+        "view": "side",
+        "occlusion": "heavy"
+      },
+      {
+        "box": [
+          1573,
+          133,
+          1675,
+          167
+        ],
+        "view": "side",
+        "occlusion": "heavy"
+      }
+    ]
+  },
+  {
+    "filename": "normal/normal4.jpg",
+    "scene": "实验楼和行政楼周围",
+    "background": "学院楼周边铺砖停车位",
+    "group": "normal",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "normal/normal4.jpg",
+    "path": "data/real_data/images/normal/normal4.jpg",
+    "width": 1706,
+    "height": 1280,
+    "boxes": [
+      [
+        24,
+        171,
+        1694,
+        881
+      ],
+      [
+        309,
+        202,
+        415,
+        273
+      ],
+      [
+        392,
+        173,
+        563,
+        250
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          24,
+          171,
+          1694,
+          881
+        ],
+        "view": "side",
+        "occlusion": "none"
+      },
+      {
+        "box": [
+          309,
+          202,
+          415,
+          273
+        ],
+        "view": "near_side",
+        "occlusion": "heavy"
+      },
+      {
+        "box": [
+          392,
+          173,
+          563,
+          250
+        ],
+        "view": "near_side",
+        "occlusion": "heavy"
+      }
+    ]
+  },
+  {
+    "filename": "normal/normal5.jpg",
+    "scene": "实验楼和行政楼周围",
+    "background": "学院楼周边铺砖停车位",
+    "group": "normal",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "normal/normal5.jpg",
+    "path": "data/real_data/images/normal/normal5.jpg",
+    "width": 2275,
+    "height": 1280,
+    "boxes": [
+      [
+        217,
+        303,
+        2230,
+        1247
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          217,
+          303,
+          2230,
+          1247
+        ],
+        "view": "near_side",
+        "occlusion": "none"
+      }
+    ]
+  },
+  {
+    "filename": "normal/normal6.jpg",
+    "scene": "实验楼和行政楼周围",
+    "background": "林荫道路及路侧车位",
+    "group": "normal",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "normal/normal6.jpg",
+    "path": "data/real_data/images/normal/normal6.jpg",
+    "width": 1706,
+    "height": 1280,
+    "boxes": [
+      [
+        168,
+        431,
+        1682,
+        1184
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          168,
+          431,
+          1682,
+          1184
+        ],
+        "view": "near_side",
+        "occlusion": "none"
+      }
+    ]
+  },
+  {
+    "filename": "normal/normal7.jpg",
+    "scene": "实验楼和行政楼周围",
+    "background": "学院楼周边铺砖停车位",
+    "group": "normal",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "normal/normal7.jpg",
+    "path": "data/real_data/images/normal/normal7.jpg",
+    "width": 2275,
+    "height": 1280,
+    "boxes": [
+      [
+        199,
+        279,
+        1843,
+        998
+      ],
+      [
+        1163,
+        218,
+        2026,
+        572
+      ],
+      [
+        1568,
+        215,
+        2216,
+        502
+      ],
+      [
+        1855,
+        190,
+        2145,
+        316
+      ],
+      [
+        1835,
+        176,
+        2275,
+        362
+      ],
+      [
+        2145,
+        187,
+        2275,
+        231
+      ],
+      [
+        0,
+        261,
+        152,
+        305
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          199,
+          279,
+          1843,
+          998
+        ],
+        "view": "near_side",
+        "occlusion": "none"
+      },
+      {
+        "box": [
+          1163,
+          218,
+          2026,
+          572
+        ],
+        "view": "near_side",
+        "occlusion": "partial"
+      },
+      {
+        "box": [
+          1568,
+          215,
+          2216,
+          502
+        ],
+        "view": "near_side",
+        "occlusion": "partial"
+      },
+      {
+        "box": [
+          1855,
+          190,
+          2145,
+          316
+        ],
+        "view": "near_side",
+        "occlusion": "heavy"
+      },
+      {
+        "box": [
+          1835,
+          176,
+          2275,
+          362
+        ],
+        "view": "near_side",
+        "occlusion": "partial"
+      },
+      {
+        "box": [
+          2145,
+          187,
+          2275,
+          231
+        ],
+        "view": "side",
+        "occlusion": "heavy"
+      },
+      {
+        "box": [
+          0,
+          261,
+          152,
+          305
+        ],
+        "view": "side",
+        "occlusion": "partial"
+      }
+    ]
+  },
+  {
+    "filename": "normal/normal8.jpg",
+    "scene": "实验楼和行政楼周围",
+    "background": "学院楼周边铺砖停车位",
+    "group": "normal",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "normal/normal8.jpg",
+    "path": "data/real_data/images/normal/normal8.jpg",
+    "width": 2275,
+    "height": 1280,
+    "boxes": [
+      [
+        294,
+        167,
+        1779,
+        1118
+      ],
+      [
+        2110,
+        197,
+        2275,
+        253
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          294,
+          167,
+          1779,
+          1118
+        ],
+        "view": "near_side",
+        "occlusion": "none"
+      },
+      {
+        "box": [
+          2110,
+          197,
+          2275,
+          253
+        ],
+        "view": "side",
+        "occlusion": "heavy"
+      }
+    ]
+  },
+  {
+    "filename": "normal/normal9.jpg",
+    "scene": "实验楼和行政楼周围",
+    "background": "林荫道路及路侧车位",
+    "group": "normal",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "normal/normal9.jpg",
+    "path": "data/real_data/images/normal/normal9.jpg",
+    "width": 2275,
+    "height": 1280,
+    "boxes": [
+      [
+        421,
+        411,
+        1790,
+        1057
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          421,
+          411,
+          1790,
+          1057
+        ],
+        "view": "near_side",
+        "occlusion": "none"
+      }
+    ]
+  },
+  {
+    "filename": "occlusion/no car1.jpg",
+    "scene": "行政楼附近",
+    "background": "学院楼周边铺砖停车位",
+    "group": "occlusion",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-10",
+    "sequence": "B3（楼间道路及相邻车位）",
+    "id": "occlusion/no car1.jpg",
+    "path": "data/real_data/images/occlusion/no car1.jpg",
+    "width": 2275,
+    "height": 1280,
+    "boxes": [],
+    "objects": []
+  },
+  {
+    "filename": "occlusion/no car4.jpg",
+    "scene": "行政楼附近",
+    "background": "园区步道与铺装广场",
+    "group": "occlusion",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "occlusion/no car4.jpg",
+    "path": "data/real_data/images/occlusion/no car4.jpg",
+    "width": 2275,
+    "height": 1280,
+    "boxes": [],
+    "objects": []
+  },
+  {
+    "filename": "occlusion/occlusion1.jpg",
+    "scene": "行政楼附近",
+    "background": "林荫道路及路侧车位",
+    "group": "occlusion",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "occlusion/occlusion1.jpg",
+    "path": "data/real_data/images/occlusion/occlusion1.jpg",
+    "width": 1706,
+    "height": 1280,
+    "boxes": [
+      [
+        70,
+        319,
+        1420,
+        783
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          70,
+          319,
+          1420,
+          783
+        ],
+        "view": "side",
+        "occlusion": "partial"
+      }
+    ]
+  },
+  {
+    "filename": "occlusion/occlusion2.jpg",
+    "scene": "行政楼附近",
+    "background": "林荫道路及路侧车位",
+    "group": "occlusion",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "occlusion/occlusion2.jpg",
+    "path": "data/real_data/images/occlusion/occlusion2.jpg",
+    "width": 1706,
+    "height": 1280,
+    "boxes": [
+      [
+        25,
+        595,
+        1484,
+        1102
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          25,
+          595,
+          1484,
+          1102
+        ],
+        "view": "near_side",
+        "occlusion": "partial"
+      }
+    ]
+  },
+  {
+    "filename": "occlusion/occlusion3.jpg",
+    "scene": "行政楼附近",
+    "background": "林荫道路及路侧车位",
+    "group": "occlusion",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "occlusion/occlusion3.jpg",
+    "path": "data/real_data/images/occlusion/occlusion3.jpg",
+    "width": 1706,
+    "height": 1280,
+    "boxes": [
+      [
+        172,
+        362,
+        1630,
+        884
+      ],
+      [
+        745,
+        284,
+        948,
+        353
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          172,
+          362,
+          1630,
+          884
+        ],
+        "view": "side",
+        "occlusion": "partial"
+      },
+      {
+        "box": [
+          745,
+          284,
+          948,
+          353
+        ],
+        "view": "side",
+        "occlusion": "partial"
+      }
+    ]
+  },
+  {
+    "filename": "occlusion/occlusion4.jpg",
+    "scene": "行政楼附近",
+    "background": "林荫道路及路侧车位",
+    "group": "occlusion",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "occlusion/occlusion4.jpg",
+    "path": "data/real_data/images/occlusion/occlusion4.jpg",
+    "width": 2275,
+    "height": 1280,
+    "boxes": [
+      [
+        1097,
+        506,
+        2212,
+        880
+      ],
+      [
+        301,
+        415,
+        1135,
+        815
+      ],
+      [
+        1994,
+        390,
+        2227,
+        476
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          1097,
+          506,
+          2212,
+          880
+        ],
+        "view": "near_side",
+        "occlusion": "partial"
+      },
+      {
+        "box": [
+          301,
+          415,
+          1135,
+          815
+        ],
+        "view": "near_side",
+        "occlusion": "partial"
+      },
+      {
+        "box": [
+          1994,
+          390,
+          2227,
+          476
+        ],
+        "view": "side",
+        "occlusion": "partial"
+      }
+    ]
+  },
+  {
+    "filename": "occlusion/occlusion5.jpg",
+    "scene": "行政楼附近",
+    "background": "林荫道路及路侧车位",
+    "group": "occlusion",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "occlusion/occlusion5.jpg",
+    "path": "data/real_data/images/occlusion/occlusion5.jpg",
+    "width": 2275,
+    "height": 1280,
+    "boxes": [
+      [
+        708,
+        471,
+        1999,
+        918
+      ],
+      [
+        0,
+        428,
+        541,
+        895
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          708,
+          471,
+          1999,
+          918
+        ],
+        "view": "side",
+        "occlusion": "partial"
+      },
+      {
+        "box": [
+          0,
+          428,
+          541,
+          895
+        ],
+        "view": "near_side",
+        "occlusion": "heavy"
+      }
+    ]
+  },
+  {
+    "filename": "occlusion/occlusion6.jpg",
+    "scene": "行政楼附近",
+    "background": "林荫道路及路侧车位",
+    "group": "occlusion",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-10",
+    "sequence": "B2（路侧停车排）",
+    "id": "occlusion/occlusion6.jpg",
+    "path": "data/real_data/images/occlusion/occlusion6.jpg",
+    "width": 2275,
+    "height": 1280,
+    "boxes": [
+      [
+        215,
+        316,
+        1893,
+        1073
+      ],
+      [
+        0,
+        483,
+        185,
+        544
+      ],
+      [
+        76,
+        465,
+        253,
+        521
+      ],
+      [
+        116,
+        443,
+        313,
+        498
+      ],
+      [
+        253,
+        435,
+        379,
+        483
+      ],
+      [
+        306,
+        417,
+        425,
+        455
+      ],
+      [
+        372,
+        405,
+        458,
+        448
+      ],
+      [
+        415,
+        390,
+        523,
+        430
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          215,
+          316,
+          1893,
+          1073
+        ],
+        "view": "side",
+        "occlusion": "partial"
+      },
+      {
+        "box": [
+          0,
+          483,
+          185,
+          544
+        ],
+        "view": "near_side",
+        "occlusion": "partial"
+      },
+      {
+        "box": [
+          76,
+          465,
+          253,
+          521
+        ],
+        "view": "near_side",
+        "occlusion": "partial"
+      },
+      {
+        "box": [
+          116,
+          443,
+          313,
+          498
+        ],
+        "view": "near_side",
+        "occlusion": "heavy"
+      },
+      {
+        "box": [
+          253,
+          435,
+          379,
+          483
+        ],
+        "view": "near_side",
+        "occlusion": "heavy"
+      },
+      {
+        "box": [
+          306,
+          417,
+          425,
+          455
+        ],
+        "view": "near_side",
+        "occlusion": "heavy"
+      },
+      {
+        "box": [
+          372,
+          405,
+          458,
+          448
+        ],
+        "view": "near_side",
+        "occlusion": "heavy"
+      },
+      {
+        "box": [
+          415,
+          390,
+          523,
+          430
+        ],
+        "view": "near_side",
+        "occlusion": "heavy"
+      }
+    ]
+  },
+  {
+    "filename": "occlusion/occlusion7.jpg",
+    "scene": "行政楼附近",
+    "background": "林荫道路及路侧车位",
+    "group": "occlusion",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "occlusion/occlusion7.jpg",
+    "path": "data/real_data/images/occlusion/occlusion7.jpg",
+    "width": 1706,
+    "height": 1280,
+    "boxes": [
+      [
+        0,
+        336,
+        1560,
+        925
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          0,
+          336,
+          1560,
+          925
+        ],
+        "view": "side",
+        "occlusion": "partial"
+      }
+    ]
+  },
+  {
+    "filename": "occlusion/occlusion8.jpg",
+    "scene": "行政楼附近",
+    "background": "学院楼周边铺砖停车位",
+    "group": "occlusion",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "occlusion/occlusion8.jpg",
+    "path": "data/real_data/images/occlusion/occlusion8.jpg",
+    "width": 1706,
+    "height": 1280,
+    "boxes": [
+      [
+        0,
+        328,
+        1380,
+        884
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          0,
+          328,
+          1380,
+          884
+        ],
+        "view": "side",
+        "occlusion": "partial"
+      }
+    ]
+  },
+  {
+    "filename": "scale/no car1.jpg",
+    "scene": "电气工程学院和智能学院楼附近",
+    "background": "园区步道与铺装广场",
+    "group": "scale",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "scale/no car1.jpg",
+    "path": "data/real_data/images/scale/no car1.jpg",
+    "width": 1706,
+    "height": 1280,
+    "boxes": [],
+    "objects": []
+  },
+  {
+    "filename": "scale/no car2.jpg",
+    "scene": "电气工程学院和智能学院楼附近",
+    "background": "园区步道与铺装广场",
+    "group": "scale",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "scale/no car2.jpg",
+    "path": "data/real_data/images/scale/no car2.jpg",
+    "width": 1706,
+    "height": 1280,
+    "boxes": [],
+    "objects": []
+  },
+  {
+    "filename": "scale/scale1.jpg",
+    "scene": "电气工程学院和智能学院楼附近",
+    "background": "林荫道路及路侧车位",
+    "group": "scale",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "scale/scale1.jpg",
+    "path": "data/real_data/images/scale/scale1.jpg",
+    "width": 1706,
+    "height": 1280,
+    "boxes": [
+      [
+        431,
+        512,
+        1642,
+        960
+      ],
+      [
+        267,
+        527,
+        968,
+        926
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          431,
+          512,
+          1642,
+          960
+        ],
+        "view": "side",
+        "occlusion": "none"
+      },
+      {
+        "box": [
+          267,
+          527,
+          968,
+          926
+        ],
+        "view": "side",
+        "occlusion": "partial"
+      }
+    ]
+  },
+  {
+    "filename": "scale/scale2.jpg",
+    "scene": "电气工程学院和智能学院楼附近",
+    "background": "林荫道路及路侧车位",
+    "group": "scale",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "scale/scale2.jpg",
+    "path": "data/real_data/images/scale/scale2.jpg",
+    "width": 1706,
+    "height": 1280,
+    "boxes": [
+      [
+        47,
+        427,
+        1395,
+        1067
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          47,
+          427,
+          1395,
+          1067
+        ],
+        "view": "near_side",
+        "occlusion": "none"
+      }
+    ]
+  },
+  {
+    "filename": "scale/scale3.jpg",
+    "scene": "电气工程学院和智能学院楼附近",
+    "background": "学院楼周边铺砖停车位",
+    "group": "scale",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "scale/scale3.jpg",
+    "path": "data/real_data/images/scale/scale3.jpg",
+    "width": 1706,
+    "height": 1280,
+    "boxes": [
+      [
+        461,
+        514,
+        1591,
+        1015
+      ],
+      [
+        0,
+        444,
+        226,
+        529
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          461,
+          514,
+          1591,
+          1015
+        ],
+        "view": "side",
+        "occlusion": "none"
+      },
+      {
+        "box": [
+          0,
+          444,
+          226,
+          529
+        ],
+        "view": "near_side",
+        "occlusion": "partial"
+      }
+    ]
+  },
+  {
+    "filename": "scale/scale4.jpg",
+    "scene": "电气工程学院和智能学院楼附近",
+    "background": "学院楼沿街建筑与路侧车位",
+    "group": "scale",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-10",
+    "sequence": "B2（路侧停车排）",
+    "id": "scale/scale4.jpg",
+    "path": "data/real_data/images/scale/scale4.jpg",
+    "width": 2275,
+    "height": 1280,
+    "boxes": [
+      [
+        668,
+        270,
+        2090,
+        1106
+      ],
+      [
+        663,
+        191,
+        1118,
+        361
+      ],
+      [
+        2110,
+        210,
+        2275,
+        255
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          668,
+          270,
+          2090,
+          1106
+        ],
+        "view": "near_side",
+        "occlusion": "none"
+      },
+      {
+        "box": [
+          663,
+          191,
+          1118,
+          361
+        ],
+        "view": "near_side",
+        "occlusion": "partial"
+      },
+      {
+        "box": [
+          2110,
+          210,
+          2275,
+          255
+        ],
+        "view": "near_side",
+        "occlusion": "heavy"
+      }
+    ]
+  },
+  {
+    "filename": "scale/scale5.jpg",
+    "scene": "电气工程学院和智能学院楼附近",
+    "background": "学院楼沿街建筑与路侧车位",
+    "group": "scale",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-10",
+    "sequence": "B2（路侧停车排）",
+    "id": "scale/scale5.jpg",
+    "path": "data/real_data/images/scale/scale5.jpg",
+    "width": 2275,
+    "height": 1280,
+    "boxes": [
+      [
+        563,
+        171,
+        2019,
+        1027
+      ],
+      [
+        0,
+        97,
+        384,
+        316
+      ],
+      [
+        1729,
+        137,
+        1900,
+        216
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          563,
+          171,
+          2019,
+          1027
+        ],
+        "view": "near_side",
+        "occlusion": "none"
+      },
+      {
+        "box": [
+          0,
+          97,
+          384,
+          316
+        ],
+        "view": "side",
+        "occlusion": "partial"
+      },
+      {
+        "box": [
+          1729,
+          137,
+          1900,
+          216
+        ],
+        "view": "near_side",
+        "occlusion": "none"
+      }
+    ]
+  },
+  {
+    "filename": "scale/scale6.jpg",
+    "scene": "电气工程学院和智能学院楼附近",
+    "background": "学院楼周边铺砖停车位",
+    "group": "scale",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "scale/scale6.jpg",
+    "path": "data/real_data/images/scale/scale6.jpg",
+    "width": 2274,
+    "height": 1280,
+    "boxes": [
+      [
+        193,
+        202,
+        2214,
+        1075
+      ],
+      [
+        1416,
+        139,
+        2030,
+        353
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          193,
+          202,
+          2214,
+          1075
+        ],
+        "view": "near_side",
+        "occlusion": "none"
+      },
+      {
+        "box": [
+          1416,
+          139,
+          2030,
+          353
+        ],
+        "view": "side",
+        "occlusion": "partial"
+      }
+    ]
+  },
+  {
+    "filename": "scale/scale7.jpg",
+    "scene": "电气工程学院和智能学院楼附近",
+    "background": "学院楼周边铺砖停车位",
+    "group": "scale",
+    "device": "vivo X100s",
+    "captured_at": "2026-12-08",
+    "sequence": "B1（首批拍摄照片）",
+    "id": "scale/scale7.jpg",
+    "path": "data/real_data/images/scale/scale7.jpg",
+    "width": 1706,
+    "height": 1280,
+    "boxes": [
+      [
+        100,
+        149,
+        1706,
+        873
+      ],
+      [
+        1015,
+        139,
+        1220,
+        203
+      ],
+      [
+        1122,
+        139,
+        1237,
+        196
+      ]
+    ],
+    "objects": [
+      {
+        "box": [
+          100,
+          149,
+          1706,
+          873
+        ],
+        "view": "side",
+        "occlusion": "partial"
+      },
+      {
+        "box": [
+          1015,
+          139,
+          1220,
+          203
+        ],
+        "view": "side",
+        "occlusion": "partial"
+      },
+      {
+        "box": [
+          1122,
+          139,
+          1237,
+          196
+        ],
+        "view": "side",
+        "occlusion": "heavy"
+      }
+    ]
+  }
+]

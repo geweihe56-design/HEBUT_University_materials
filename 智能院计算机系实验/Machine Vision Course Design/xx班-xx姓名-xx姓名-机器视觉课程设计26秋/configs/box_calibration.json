@@ -1,0 +1,15 @@
+{
+  "sha256": {
+    "scene_val.json": "9ba15b959afe48f90dab3b2d54e5ec1f15e7cabb74d85c310f5d36219fb25491",
+    "visible_scene_val.json": "046c415710ae9844561944f5693aee373cc0234de6866a8c539d6aece7c9ce5a"
+  },
+  "count": 30,
+  "split": "scene_val",
+  "rule": "median signed edge offsets relative to width or height, after NMS",
+  "delta_ltrb": [
+    0.052635629088110814,
+    0.19803921568627453,
+    -0.0426575698505523,
+    -0.1361019736842105
+  ]
+}

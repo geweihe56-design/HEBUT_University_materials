@@ -1,0 +1,19 @@
+{
+  "filename": "scale/scale2.jpg",
+  "size": [
+    1706,
+    1280
+  ],
+  "objects": [
+    {
+      "box": [
+        47,
+        427,
+        1395,
+        1067
+      ],
+      "view": "near_side",
+      "occlusion": "none"
+    }
+  ]
+}

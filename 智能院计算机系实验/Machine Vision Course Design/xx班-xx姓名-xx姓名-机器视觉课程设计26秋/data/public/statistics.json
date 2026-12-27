@@ -1,0 +1,40 @@
+{
+  "train": {
+    "images": 840,
+    "groups": {
+      "background": 400,
+      "car": 440
+    },
+    "objects": 440
+  },
+  "patch_val": {
+    "images": 210,
+    "groups": {
+      "background": 100,
+      "car": 110
+    },
+    "objects": 110
+  },
+  "patch_excluded": {
+    "images": 0,
+    "groups": {},
+    "objects": 0,
+    "ids": []
+  },
+  "scene_val": {
+    "images": 24,
+    "groups": {
+      "multi": 12,
+      "single": 12
+    },
+    "objects": 30
+  },
+  "public_test": {
+    "images": 60,
+    "groups": {
+      "multi": 30,
+      "single": 30
+    },
+    "objects": 69
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "filename": "normal/normal1.jpg",
+  "size": [
+    2275,
+    1280
+  ],
+  "objects": [
+    {
+      "box": [
+        505,
+        201,
+        1560,
+        901
+      ],
+      "view": "near_side",
+      "occlusion": "none"
+    }
+  ]
+}

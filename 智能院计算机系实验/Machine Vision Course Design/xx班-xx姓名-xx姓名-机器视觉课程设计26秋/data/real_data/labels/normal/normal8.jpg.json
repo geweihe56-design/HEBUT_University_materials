@@ -1,0 +1,29 @@
+{
+  "filename": "normal/normal8.jpg",
+  "size": [
+    2275,
+    1280
+  ],
+  "objects": [
+    {
+      "box": [
+        294,
+        167,
+        1779,
+        1118
+      ],
+      "view": "near_side",
+      "occlusion": "none"
+    },
+    {
+      "box": [
+        2110,
+        197,
+        2275,
+        253
+      ],
+      "view": "side",
+      "occlusion": "heavy"
+    }
+  ]
+}

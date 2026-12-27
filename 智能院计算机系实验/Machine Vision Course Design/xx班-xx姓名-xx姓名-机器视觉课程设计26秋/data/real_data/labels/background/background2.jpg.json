@@ -1,0 +1,39 @@
+{
+  "filename": "background/background2.jpg",
+  "size": [
+    2274,
+    1280
+  ],
+  "objects": [
+    {
+      "box": [
+        71,
+        199,
+        2021,
+        1202
+      ],
+      "view": "near_side",
+      "occlusion": "none"
+    },
+    {
+      "box": [
+        124,
+        121,
+        735,
+        376
+      ],
+      "view": "near_side",
+      "occlusion": "partial"
+    },
+    {
+      "box": [
+        720,
+        151,
+        791,
+        189
+      ],
+      "view": "near_side",
+      "occlusion": "partial"
+    }
+  ]
+}

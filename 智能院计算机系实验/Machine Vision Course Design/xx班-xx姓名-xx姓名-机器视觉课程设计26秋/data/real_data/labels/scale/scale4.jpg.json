@@ -1,0 +1,39 @@
+{
+  "filename": "scale/scale4.jpg",
+  "size": [
+    2275,
+    1280
+  ],
+  "objects": [
+    {
+      "box": [
+        668,
+        270,
+        2090,
+        1106
+      ],
+      "view": "near_side",
+      "occlusion": "none"
+    },
+    {
+      "box": [
+        663,
+        191,
+        1118,
+        361
+      ],
+      "view": "near_side",
+      "occlusion": "partial"
+    },
+    {
+      "box": [
+        2110,
+        210,
+        2275,
+        255
+      ],
+      "view": "near_side",
+      "occlusion": "heavy"
+    }
+  ]
+}

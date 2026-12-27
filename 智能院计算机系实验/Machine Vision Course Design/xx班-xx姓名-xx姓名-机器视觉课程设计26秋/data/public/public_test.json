@@ -1,0 +1,1016 @@
+[
+  {
+    "id": "m0",
+    "path": "data/CarData/TestImages_Scale/test-0.pgm",
+    "group": "multi",
+    "width": 176,
+    "height": 144,
+    "boxes": [
+      [
+        0,
+        67,
+        155,
+        129
+      ]
+    ],
+    "cluster": "m0"
+  },
+  {
+    "id": "m100",
+    "path": "data/CarData/TestImages_Scale/test-100.pgm",
+    "group": "multi",
+    "width": 277,
+    "height": 163,
+    "boxes": [
+      [
+        36,
+        92,
+        163,
+        142
+      ],
+      [
+        179,
+        102,
+        268,
+        137
+      ]
+    ],
+    "cluster": "m100"
+  },
+  {
+    "id": "m107",
+    "path": "data/CarData/TestImages_Scale/test-107.pgm",
+    "group": "multi",
+    "width": 352,
+    "height": 153,
+    "boxes": [
+      [
+        12,
+        71,
+        159,
+        129
+      ],
+      [
+        140,
+        80,
+        247,
+        122
+      ]
+    ],
+    "cluster": "m107"
+  },
+  {
+    "id": "m12",
+    "path": "data/CarData/TestImages_Scale/test-12.pgm",
+    "group": "multi",
+    "width": 310,
+    "height": 157,
+    "boxes": [
+      [
+        8,
+        55,
+        202,
+        132
+      ]
+    ],
+    "cluster": "m12"
+  },
+  {
+    "id": "m17",
+    "path": "data/CarData/TestImages_Scale/test-17.pgm",
+    "group": "multi",
+    "width": 262,
+    "height": 170,
+    "boxes": [
+      [
+        39,
+        69,
+        231,
+        145
+      ]
+    ],
+    "cluster": "m14"
+  },
+  {
+    "id": "m2",
+    "path": "data/CarData/TestImages_Scale/test-2.pgm",
+    "group": "multi",
+    "width": 352,
+    "height": 185,
+    "boxes": [
+      [
+        73,
+        123,
+        222,
+        182
+      ]
+    ],
+    "cluster": "m2"
+  },
+  {
+    "id": "m20",
+    "path": "data/CarData/TestImages_Scale/test-20.pgm",
+    "group": "multi",
+    "width": 352,
+    "height": 167,
+    "boxes": [
+      [
+        75,
+        42,
+        275,
+        122
+      ]
+    ],
+    "cluster": "m10"
+  },
+  {
+    "id": "m25",
+    "path": "data/CarData/TestImages_Scale/test-25.pgm",
+    "group": "multi",
+    "width": 216,
+    "height": 147,
+    "boxes": [
+      [
+        9,
+        53,
+        202,
+        130
+      ]
+    ],
+    "cluster": "m24"
+  },
+  {
+    "id": "m30",
+    "path": "data/CarData/TestImages_Scale/test-30.pgm",
+    "group": "multi",
+    "width": 209,
+    "height": 144,
+    "boxes": [
+      [
+        13,
+        84,
+        145,
+        136
+      ]
+    ],
+    "cluster": "m30"
+  },
+  {
+    "id": "m38",
+    "path": "data/CarData/TestImages_Scale/test-38.pgm",
+    "group": "multi",
+    "width": 275,
+    "height": 142,
+    "boxes": [
+      [
+        23,
+        44,
+        223,
+        124
+      ]
+    ],
+    "cluster": "m38"
+  },
+  {
+    "id": "m43",
+    "path": "data/CarData/TestImages_Scale/test-43.pgm",
+    "group": "multi",
+    "width": 352,
+    "height": 129,
+    "boxes": [
+      [
+        98,
+        65,
+        193,
+        103
+      ]
+    ],
+    "cluster": "m43"
+  },
+  {
+    "id": "m45",
+    "path": "data/CarData/TestImages_Scale/test-45.pgm",
+    "group": "multi",
+    "width": 200,
+    "height": 138,
+    "boxes": [
+      [
+        39,
+        83,
+        152,
+        128
+      ]
+    ],
+    "cluster": "m45"
+  },
+  {
+    "id": "m49",
+    "path": "data/CarData/TestImages_Scale/test-49.pgm",
+    "group": "multi",
+    "width": 264,
+    "height": 180,
+    "boxes": [
+      [
+        17,
+        47,
+        215,
+        126
+      ]
+    ],
+    "cluster": "m49"
+  },
+  {
+    "id": "m51",
+    "path": "data/CarData/TestImages_Scale/test-51.pgm",
+    "group": "multi",
+    "width": 331,
+    "height": 177,
+    "boxes": [
+      [
+        69,
+        105,
+        272,
+        177
+      ]
+    ],
+    "cluster": "m50"
+  },
+  {
+    "id": "m52",
+    "path": "data/CarData/TestImages_Scale/test-52.pgm",
+    "group": "multi",
+    "width": 311,
+    "height": 139,
+    "boxes": [
+      [
+        154,
+        79,
+        253,
+        118
+      ]
+    ],
+    "cluster": "m52"
+  },
+  {
+    "id": "m53",
+    "path": "data/CarData/TestImages_Scale/test-53.pgm",
+    "group": "multi",
+    "width": 284,
+    "height": 187,
+    "boxes": [
+      [
+        55,
+        42,
+        250,
+        120
+      ]
+    ],
+    "cluster": "m53"
+  },
+  {
+    "id": "m57",
+    "path": "data/CarData/TestImages_Scale/test-57.pgm",
+    "group": "multi",
+    "width": 197,
+    "height": 134,
+    "boxes": [
+      [
+        15,
+        35,
+        165,
+        95
+      ]
+    ],
+    "cluster": "m57"
+  },
+  {
+    "id": "m59",
+    "path": "data/CarData/TestImages_Scale/test-59.pgm",
+    "group": "multi",
+    "width": 276,
+    "height": 164,
+    "boxes": [
+      [
+        9,
+        99,
+        152,
+        156
+      ]
+    ],
+    "cluster": "m58"
+  },
+  {
+    "id": "m63",
+    "path": "data/CarData/TestImages_Scale/test-63.pgm",
+    "group": "multi",
+    "width": 352,
+    "height": 136,
+    "boxes": [
+      [
+        88,
+        61,
+        269,
+        133
+      ]
+    ],
+    "cluster": "m63"
+  },
+  {
+    "id": "m65",
+    "path": "data/CarData/TestImages_Scale/test-65.pgm",
+    "group": "multi",
+    "width": 250,
+    "height": 123,
+    "boxes": [
+      [
+        37,
+        62,
+        173,
+        116
+      ]
+    ],
+    "cluster": "m105"
+  },
+  {
+    "id": "m67",
+    "path": "data/CarData/TestImages_Scale/test-67.pgm",
+    "group": "multi",
+    "width": 282,
+    "height": 192,
+    "boxes": [
+      [
+        47,
+        30,
+        241,
+        107
+      ]
+    ],
+    "cluster": "m67"
+  },
+  {
+    "id": "m70",
+    "path": "data/CarData/TestImages_Scale/test-70.pgm",
+    "group": "multi",
+    "width": 214,
+    "height": 120,
+    "boxes": [
+      [
+        25,
+        67,
+        135,
+        111
+      ]
+    ],
+    "cluster": "m70"
+  },
+  {
+    "id": "m71",
+    "path": "data/CarData/TestImages_Scale/test-71.pgm",
+    "group": "multi",
+    "width": 273,
+    "height": 165,
+    "boxes": [
+      [
+        108,
+        81,
+        246,
+        136
+      ]
+    ],
+    "cluster": "m71"
+  },
+  {
+    "id": "m72",
+    "path": "data/CarData/TestImages_Scale/test-72.pgm",
+    "group": "multi",
+    "width": 311,
+    "height": 166,
+    "boxes": [
+      [
+        101,
+        89,
+        307,
+        166
+      ]
+    ],
+    "cluster": "m72"
+  },
+  {
+    "id": "m75",
+    "path": "data/CarData/TestImages_Scale/test-75.pgm",
+    "group": "multi",
+    "width": 194,
+    "height": 90,
+    "boxes": [
+      [
+        34,
+        47,
+        157,
+        90
+      ]
+    ],
+    "cluster": "m74"
+  },
+  {
+    "id": "m78",
+    "path": "data/CarData/TestImages_Scale/test-78.pgm",
+    "group": "multi",
+    "width": 338,
+    "height": 157,
+    "boxes": [
+      [
+        19,
+        88,
+        143,
+        137
+      ],
+      [
+        175,
+        86,
+        327,
+        146
+      ]
+    ],
+    "cluster": "m78"
+  },
+  {
+    "id": "m88",
+    "path": "data/CarData/TestImages_Scale/test-88.pgm",
+    "group": "multi",
+    "width": 316,
+    "height": 177,
+    "boxes": [
+      [
+        18,
+        103,
+        175,
+        165
+      ],
+      [
+        185,
+        106,
+        298,
+        151
+      ]
+    ],
+    "cluster": "m35"
+  },
+  {
+    "id": "m9",
+    "path": "data/CarData/TestImages_Scale/test-9.pgm",
+    "group": "multi",
+    "width": 317,
+    "height": 169,
+    "boxes": [
+      [
+        56,
+        98,
+        220,
+        163
+      ]
+    ],
+    "cluster": "m9"
+  },
+  {
+    "id": "m92",
+    "path": "data/CarData/TestImages_Scale/test-92.pgm",
+    "group": "multi",
+    "width": 352,
+    "height": 198,
+    "boxes": [
+      [
+        0,
+        92,
+        186,
+        173
+      ],
+      [
+        140,
+        95,
+        262,
+        143
+      ]
+    ],
+    "cluster": "m40"
+  },
+  {
+    "id": "m99",
+    "path": "data/CarData/TestImages_Scale/test-99.pgm",
+    "group": "multi",
+    "width": 352,
+    "height": 140,
+    "boxes": [
+      [
+        100,
+        61,
+        194,
+        98
+      ],
+      [
+        175,
+        58,
+        303,
+        109
+      ]
+    ],
+    "cluster": "m99"
+  },
+  {
+    "id": "s1",
+    "path": "data/CarData/TestImages/test-1.pgm",
+    "group": "single",
+    "width": 275,
+    "height": 137,
+    "boxes": [
+      [
+        20,
+        61,
+        120,
+        101
+      ],
+      [
+        140,
+        63,
+        240,
+        103
+      ]
+    ],
+    "cluster": "s1"
+  },
+  {
+    "id": "s114",
+    "path": "data/CarData/TestImages/test-114.pgm",
+    "group": "single",
+    "width": 138,
+    "height": 73,
+    "boxes": [
+      [
+        16,
+        31,
+        116,
+        71
+      ]
+    ],
+    "cluster": "s114"
+  },
+  {
+    "id": "s121",
+    "path": "data/CarData/TestImages/test-121.pgm",
+    "group": "single",
+    "width": 186,
+    "height": 116,
+    "boxes": [
+      [
+        32,
+        48,
+        132,
+        88
+      ]
+    ],
+    "cluster": "s121"
+  },
+  {
+    "id": "s125",
+    "path": "data/CarData/TestImages/test-125.pgm",
+    "group": "single",
+    "width": 189,
+    "height": 110,
+    "boxes": [
+      [
+        30,
+        40,
+        130,
+        80
+      ]
+    ],
+    "cluster": "s125"
+  },
+  {
+    "id": "s129",
+    "path": "data/CarData/TestImages/test-129.pgm",
+    "group": "single",
+    "width": 261,
+    "height": 156,
+    "boxes": [
+      [
+        115,
+        72,
+        215,
+        112
+      ]
+    ],
+    "cluster": "s129"
+  },
+  {
+    "id": "s13",
+    "path": "data/CarData/TestImages/test-13.pgm",
+    "group": "single",
+    "width": 260,
+    "height": 195,
+    "boxes": [
+      [
+        36,
+        58,
+        136,
+        98
+      ]
+    ],
+    "cluster": "s13"
+  },
+  {
+    "id": "s133",
+    "path": "data/CarData/TestImages/test-133.pgm",
+    "group": "single",
+    "width": 174,
+    "height": 96,
+    "boxes": [
+      [
+        44,
+        35,
+        144,
+        75
+      ]
+    ],
+    "cluster": "s133"
+  },
+  {
+    "id": "s14",
+    "path": "data/CarData/TestImages/test-14.pgm",
+    "group": "single",
+    "width": 180,
+    "height": 135,
+    "boxes": [
+      [
+        74,
+        53,
+        174,
+        93
+      ]
+    ],
+    "cluster": "s14"
+  },
+  {
+    "id": "s144",
+    "path": "data/CarData/TestImages/test-144.pgm",
+    "group": "single",
+    "width": 146,
+    "height": 89,
+    "boxes": [
+      [
+        0,
+        31,
+        100,
+        71
+      ]
+    ],
+    "cluster": "s143"
+  },
+  {
+    "id": "s147",
+    "path": "data/CarData/TestImages/test-147.pgm",
+    "group": "single",
+    "width": 142,
+    "height": 92,
+    "boxes": [
+      [
+        11,
+        45,
+        111,
+        85
+      ]
+    ],
+    "cluster": "s147"
+  },
+  {
+    "id": "s156",
+    "path": "data/CarData/TestImages/test-156.pgm",
+    "group": "single",
+    "width": 175,
+    "height": 108,
+    "boxes": [
+      [
+        20,
+        37,
+        120,
+        77
+      ]
+    ],
+    "cluster": "s156"
+  },
+  {
+    "id": "s158",
+    "path": "data/CarData/TestImages/test-158.pgm",
+    "group": "single",
+    "width": 167,
+    "height": 99,
+    "boxes": [
+      [
+        18,
+        36,
+        118,
+        76
+      ]
+    ],
+    "cluster": "s158"
+  },
+  {
+    "id": "s2",
+    "path": "data/CarData/TestImages/test-2.pgm",
+    "group": "single",
+    "width": 175,
+    "height": 90,
+    "boxes": [
+      [
+        55,
+        25,
+        155,
+        65
+      ]
+    ],
+    "cluster": "m56"
+  },
+  {
+    "id": "s20",
+    "path": "data/CarData/TestImages/test-20.pgm",
+    "group": "single",
+    "width": 170,
+    "height": 98,
+    "boxes": [
+      [
+        30,
+        35,
+        130,
+        75
+      ]
+    ],
+    "cluster": "s20"
+  },
+  {
+    "id": "s21",
+    "path": "data/CarData/TestImages/test-21.pgm",
+    "group": "single",
+    "width": 190,
+    "height": 101,
+    "boxes": [
+      [
+        65,
+        54,
+        165,
+        94
+      ]
+    ],
+    "cluster": "s21"
+  },
+  {
+    "id": "s25",
+    "path": "data/CarData/TestImages/test-25.pgm",
+    "group": "single",
+    "width": 165,
+    "height": 102,
+    "boxes": [
+      [
+        0,
+        36,
+        95,
+        76
+      ]
+    ],
+    "cluster": "s25"
+  },
+  {
+    "id": "s29",
+    "path": "data/CarData/TestImages/test-29.pgm",
+    "group": "single",
+    "width": 183,
+    "height": 123,
+    "boxes": [
+      [
+        59,
+        50,
+        159,
+        90
+      ]
+    ],
+    "cluster": "s29"
+  },
+  {
+    "id": "s3",
+    "path": "data/CarData/TestImages/test-3.pgm",
+    "group": "single",
+    "width": 229,
+    "height": 112,
+    "boxes": [
+      [
+        18,
+        33,
+        118,
+        73
+      ],
+      [
+        118,
+        35,
+        218,
+        75
+      ]
+    ],
+    "cluster": "s3"
+  },
+  {
+    "id": "s31",
+    "path": "data/CarData/TestImages/test-31.pgm",
+    "group": "single",
+    "width": 132,
+    "height": 106,
+    "boxes": [
+      [
+        26,
+        42,
+        126,
+        82
+      ]
+    ],
+    "cluster": "s31"
+  },
+  {
+    "id": "s37",
+    "path": "data/CarData/TestImages/test-37.pgm",
+    "group": "single",
+    "width": 225,
+    "height": 143,
+    "boxes": [
+      [
+        109,
+        73,
+        209,
+        113
+      ]
+    ],
+    "cluster": "s37"
+  },
+  {
+    "id": "s47",
+    "path": "data/CarData/TestImages/test-47.pgm",
+    "group": "single",
+    "width": 128,
+    "height": 77,
+    "boxes": [
+      [
+        0,
+        30,
+        100,
+        70
+      ]
+    ],
+    "cluster": "s47"
+  },
+  {
+    "id": "s52",
+    "path": "data/CarData/TestImages/test-52.pgm",
+    "group": "single",
+    "width": 160,
+    "height": 109,
+    "boxes": [
+      [
+        45,
+        23,
+        145,
+        63
+      ]
+    ],
+    "cluster": "s52"
+  },
+  {
+    "id": "s56",
+    "path": "data/CarData/TestImages/test-56.pgm",
+    "group": "single",
+    "width": 135,
+    "height": 93,
+    "boxes": [
+      [
+        15,
+        25,
+        115,
+        65
+      ]
+    ],
+    "cluster": "s56"
+  },
+  {
+    "id": "s58",
+    "path": "data/CarData/TestImages/test-58.pgm",
+    "group": "single",
+    "width": 119,
+    "height": 90,
+    "boxes": [
+      [
+        6,
+        31,
+        106,
+        71
+      ]
+    ],
+    "cluster": "s58"
+  },
+  {
+    "id": "s67",
+    "path": "data/CarData/TestImages/test-67.pgm",
+    "group": "single",
+    "width": 170,
+    "height": 91,
+    "boxes": [
+      [
+        17,
+        27,
+        117,
+        67
+      ]
+    ],
+    "cluster": "s67"
+  },
+  {
+    "id": "s81",
+    "path": "data/CarData/TestImages/test-81.pgm",
+    "group": "single",
+    "width": 250,
+    "height": 156,
+    "boxes": [
+      [
+        122,
+        59,
+        222,
+        99
+      ]
+    ],
+    "cluster": "s80"
+  },
+  {
+    "id": "s83",
+    "path": "data/CarData/TestImages/test-83.pgm",
+    "group": "single",
+    "width": 144,
+    "height": 98,
+    "boxes": [
+      [
+        31,
+        36,
+        131,
+        76
+      ]
+    ],
+    "cluster": "s83"
+  },
+  {
+    "id": "s85",
+    "path": "data/CarData/TestImages/test-85.pgm",
+    "group": "single",
+    "width": 180,
+    "height": 123,
+    "boxes": [
+      [
+        17,
+        54,
+        117,
+        94
+      ]
+    ],
+    "cluster": "s85"
+  },
+  {
+    "id": "s88",
+    "path": "data/CarData/TestImages/test-88.pgm",
+    "group": "single",
+    "width": 216,
+    "height": 159,
+    "boxes": [
+      [
+        90,
+        74,
+        190,
+        114
+      ]
+    ],
+    "cluster": "s88"
+  },
+  {
+    "id": "s9",
+    "path": "data/CarData/TestImages/test-9.pgm",
+    "group": "single",
+    "width": 213,
+    "height": 98,
+    "boxes": [
+      [
+        1,
+        27,
+        101,
+        67
+      ],
+      [
+        100,
+        28,
+        200,
+        68
+      ]
+    ],
+    "cluster": "s9"
+  }
+]

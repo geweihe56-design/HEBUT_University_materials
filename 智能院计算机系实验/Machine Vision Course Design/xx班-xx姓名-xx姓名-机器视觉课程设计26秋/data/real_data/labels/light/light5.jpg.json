@@ -1,0 +1,59 @@
+{
+  "filename": "light/light5.jpg",
+  "size": [
+    2274,
+    1280
+  ],
+  "objects": [
+    {
+      "box": [
+        478,
+        506,
+        2095,
+        1220
+      ],
+      "view": "near_side",
+      "occlusion": "none"
+    },
+    {
+      "box": [
+        0,
+        435,
+        404,
+        617
+      ],
+      "view": "near_side",
+      "occlusion": "partial"
+    },
+    {
+      "box": [
+        293,
+        466,
+        551,
+        594
+      ],
+      "view": "near_side",
+      "occlusion": "heavy"
+    },
+    {
+      "box": [
+        728,
+        486,
+        867,
+        560
+      ],
+      "view": "near_side",
+      "occlusion": "partial"
+    },
+    {
+      "box": [
+        850,
+        489,
+        966,
+        552
+      ],
+      "view": "near_side",
+      "occlusion": "partial"
+    }
+  ]
+}

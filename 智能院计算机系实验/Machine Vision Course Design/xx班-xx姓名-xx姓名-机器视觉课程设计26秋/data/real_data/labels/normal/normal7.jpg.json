@@ -1,0 +1,79 @@
+{
+  "filename": "normal/normal7.jpg",
+  "size": [
+    2275,
+    1280
+  ],
+  "objects": [
+    {
+      "box": [
+        199,
+        279,
+        1843,
+        998
+      ],
+      "view": "near_side",
+      "occlusion": "none"
+    },
+    {
+      "box": [
+        1163,
+        218,
+        2026,
+        572
+      ],
+      "view": "near_side",
+      "occlusion": "partial"
+    },
+    {
+      "box": [
+        1568,
+        215,
+        2216,
+        502
+      ],
+      "view": "near_side",
+      "occlusion": "partial"
+    },
+    {
+      "box": [
+        1855,
+        190,
+        2145,
+        316
+      ],
+      "view": "near_side",
+      "occlusion": "heavy"
+    },
+    {
+      "box": [
+        1835,
+        176,
+        2275,
+        362
+      ],
+      "view": "near_side",
+      "occlusion": "partial"
+    },
+    {
+      "box": [
+        2145,
+        187,
+        2275,
+        231
+      ],
+      "view": "side",
+      "occlusion": "heavy"
+    },
+    {
+      "box": [
+        0,
+        261,
+        152,
+        305
+      ],
+      "view": "side",
+      "occlusion": "partial"
+    }
+  ]
+}

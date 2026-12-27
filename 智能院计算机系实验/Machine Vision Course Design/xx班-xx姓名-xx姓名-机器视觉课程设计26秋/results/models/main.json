@@ -1,0 +1,23 @@
+{
+  "method": "main",
+  "options": {},
+  "time_s": 4.857080499999938,
+  "info": {
+    "method": "main",
+    "seed": 2601,
+    "train_positive": 440,
+    "train_negative": 400,
+    "augmented_positive": 440,
+    "mined": 695,
+    "mined_above_zero": 42,
+    "spatial_contrast": true,
+    "hard_per_image": 2,
+    "solver_iterations_initial": 96,
+    "mined_source_images": 373,
+    "mined_windows_by_scale": {
+      "0.65": 469,
+      "0.85": 226
+    },
+    "solver_iterations_final": 105
+  }
+}

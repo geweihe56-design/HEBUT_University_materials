@@ -1,0 +1,52 @@
+﻿photo,group,targets,NanoDet_tp,NanoDet_fp,NanoDet_fn,NanoDet_hit_ids,NanoDet_primary,Tiles F1_tp,Tiles F1_fp,Tiles F1_fn,Tiles F1_hit_ids,Tiles F1_primary,Tiles F2_tp,Tiles F2_fp,Tiles F2_fn,Tiles F2_hit_ids,Tiles F2_primary,HOG balanced_tp,HOG balanced_fp,HOG balanced_fn,HOG balanced_hit_ids,HOG balanced_primary,HOG recall_tp,HOG recall_fp,HOG recall_fn,HOG recall_hit_ids,HOG recall_primary
+background/background1.jpg,background,2,1,0,1,1,1,0,0,2,,0,0,0,2,,0,0,1,2,,0,0,1,2,,0
+background/background2.jpg,background,3,2,1,1,1 2,1,2,0,1,1 2,1,2,0,1,1 2,1,0,1,3,,0,0,1,3,,0
+background/background3.jpg,background,2,2,0,0,1 2,1,0,0,2,,0,0,0,2,,0,0,2,2,,0,0,2,2,,0
+background/background4.jpg,background,5,1,0,4,1,1,1,0,4,1,1,1,0,4,1,1,0,1,5,,0,0,1,5,,0
+background/background5.jpg,background,2,2,0,0,1 2,1,2,0,0,1 2,1,2,0,0,1 2,1,0,2,2,,0,0,3,2,,0
+background/background7.jpg,background,1,0,0,1,,0,0,0,1,,0,0,0,1,,0,0,0,1,,0,0,0,1,,0
+background/background9.jpg,background,3,1,0,2,1,1,1,0,2,1,1,1,0,2,1,1,0,1,3,,0,0,1,3,,0
+background/no car1.jpg,background,0,0,0,0,,,0,0,0,,,0,0,0,,,0,0,0,,,0,0,0,,
+background/no car2.jpg,background,0,0,0,0,,,0,0,0,,,0,0,0,,,0,0,0,,,0,0,0,,
+light/light1.jpg,light,1,1,1,0,1,1,1,0,0,1,1,1,0,0,1,1,0,1,1,,0,0,1,1,,0
+light/light2.jpg,light,2,2,1,0,1 2,1,2,0,0,1 2,1,2,1,0,1 2,1,0,0,2,,0,0,2,2,,0
+light/light3.jpg,light,3,1,0,2,1,1,1,1,2,1,1,1,1,2,1,1,0,1,3,,0,0,1,3,,0
+light/light4.jpg,light,1,1,0,0,1,1,1,0,0,1,1,1,0,0,1,1,1,0,0,1,1,1,0,0,1,1
+light/light5.jpg,light,5,1,2,4,1,1,3,1,2,1 2 4,1,3,1,2,1 2 4,1,1,0,4,2,0,1,0,4,2,0
+light/light7.jpg,light,1,1,0,0,1,1,1,0,0,1,1,1,0,0,1,1,0,0,1,,0,0,0,1,,0
+light/light9.jpg,light,1,1,1,0,1,1,1,0,0,1,1,1,0,0,1,1,0,1,1,,0,0,1,1,,0
+light/no car2.jpg,light,0,0,0,0,,,0,0,0,,,0,0,0,,,0,0,0,,,0,0,0,,
+light/no car4.jpg,light,0,0,0,0,,,0,0,0,,,0,0,0,,,0,0,0,,,0,0,0,,
+normal/no car1.jpg,normal,0,0,0,0,,,0,0,0,,,0,0,0,,,0,0,0,,,0,0,0,,
+normal/no car3.jpg,normal,0,0,0,0,,,0,0,0,,,0,0,0,,,0,0,0,,,0,0,0,,
+normal/normal1.jpg,normal,1,1,1,0,1,1,1,1,0,1,1,1,1,0,1,1,0,0,1,,0,0,1,1,,0
+normal/normal11.jpg,normal,5,1,0,4,1,1,1,0,4,1,1,1,0,4,1,1,1,0,4,1,1,1,1,4,1,1
+normal/normal12.jpg,normal,4,1,0,3,1,1,1,0,3,1,1,1,0,3,1,1,0,1,4,,0,0,1,4,,0
+normal/normal13.jpg,normal,3,2,0,1,1 2,1,2,0,1,1 2,1,2,0,1,1 2,1,2,0,1,1 2,1,2,1,1,1 2,1
+normal/normal2.jpg,normal,4,1,0,3,1,1,1,0,3,1,1,1,0,3,1,1,0,0,4,,0,0,0,4,,0
+normal/normal3.jpg,normal,4,1,1,3,1,1,1,0,3,1,1,1,0,3,1,1,0,0,4,,0,0,0,4,,0
+normal/normal4.jpg,normal,3,1,0,2,1,1,1,0,2,1,1,1,0,2,1,1,0,0,3,,0,0,0,3,,0
+normal/normal5.jpg,normal,1,1,0,0,1,1,1,0,0,1,1,1,0,0,1,1,0,0,1,,0,0,0,1,,0
+normal/normal6.jpg,normal,1,1,0,0,1,1,1,0,0,1,1,1,0,0,1,1,0,2,1,,0,1,2,0,1,1
+normal/normal7.jpg,normal,7,3,0,4,1 2 3,1,2,0,5,1 2,1,2,0,5,1 2,1,0,1,7,,0,0,2,7,,0
+normal/normal8.jpg,normal,2,1,0,1,1,1,1,0,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1
+normal/normal9.jpg,normal,1,1,0,0,1,1,1,0,0,1,1,1,1,0,1,1,0,0,1,,0,0,1,1,,0
+occlusion/no car1.jpg,occlusion,0,0,0,0,,,0,0,0,,,0,0,0,,,0,1,0,,,0,1,0,,
+occlusion/no car4.jpg,occlusion,0,0,0,0,,,0,0,0,,,0,0,0,,,0,0,0,,,0,0,0,,
+occlusion/occlusion1.jpg,occlusion,1,1,0,0,1,1,1,0,0,1,1,1,0,0,1,1,1,1,0,1,1,1,1,0,1,1
+occlusion/occlusion2.jpg,occlusion,1,1,1,0,1,1,1,0,0,1,1,1,0,0,1,1,0,0,1,,0,0,0,1,,0
+occlusion/occlusion3.jpg,occlusion,2,1,0,1,1,1,1,0,1,1,1,1,0,1,1,1,0,1,2,,0,0,1,2,,0
+occlusion/occlusion4.jpg,occlusion,3,1,0,2,1,1,1,0,2,1,1,1,0,2,1,1,0,0,3,,0,0,0,3,,0
+occlusion/occlusion5.jpg,occlusion,2,2,2,0,1 2,1,1,0,1,1,1,1,0,1,1,1,0,0,2,,0,1,0,1,1,1
+occlusion/occlusion6.jpg,occlusion,8,1,0,7,1,1,1,0,7,1,1,1,0,7,1,1,1,0,7,1,1,1,1,7,1,1
+occlusion/occlusion7.jpg,occlusion,1,1,0,0,1,1,1,0,0,1,1,1,0,0,1,1,0,0,1,,0,0,0,1,,0
+occlusion/occlusion8.jpg,occlusion,1,1,0,0,1,1,1,0,0,1,1,1,0,0,1,1,1,0,0,1,1,1,0,0,1,1
+scale/no car1.jpg,scale,0,0,0,0,,,0,0,0,,,0,0,0,,,0,0,0,,,0,0,0,,
+scale/no car2.jpg,scale,0,0,0,0,,,0,0,0,,,0,0,0,,,0,0,0,,,0,0,0,,
+scale/scale1.jpg,scale,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3,1,1,1,1,4,1,1,1
+scale/scale2.jpg,scale,1,1,1,0,1,1,1,0,0,1,1,1,0,0,1,1,0,1,1,,0,0,2,1,,0
+scale/scale3.jpg,scale,2,2,1,0,1 2,1,2,1,0,1 2,1,2,1,0,1 2,1,2,0,0,1 2,1,2,0,0,1 2,1
+scale/scale4.jpg,scale,3,2,1,1,1 2,1,2,0,1,1 2,1,2,0,1,1 2,1,1,1,2,2,0,1,1,2,2,0
+scale/scale5.jpg,scale,3,2,1,1,1 2,1,3,0,0,1 2 3,1,3,0,0,1 2 3,1,0,2,3,,0,0,2,3,,0
+scale/scale6.jpg,scale,2,2,0,0,1 2,1,2,0,0,1 2,1,2,1,0,1 2,1,1,1,1,2,0,1,1,1,2,0
+scale/scale7.jpg,scale,3,1,0,2,1,1,1,0,2,1,1,1,0,2,1,1,0,2,3,,0,0,2,3,,0

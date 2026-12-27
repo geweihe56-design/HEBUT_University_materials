@@ -1,0 +1,29 @@
+{
+  "filename": "background/background3.jpg",
+  "size": [
+    1706,
+    1280
+  ],
+  "objects": [
+    {
+      "box": [
+        44,
+        237,
+        1477,
+        1181
+      ],
+      "view": "near_side",
+      "occlusion": "none"
+    },
+    {
+      "box": [
+        0,
+        207,
+        324,
+        465
+      ],
+      "view": "side",
+      "occlusion": "heavy"
+    }
+  ]
+}

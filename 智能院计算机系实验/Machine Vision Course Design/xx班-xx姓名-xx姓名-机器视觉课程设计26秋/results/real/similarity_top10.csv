@@ -1,0 +1,11 @@
+﻿photo1,photo2,max_correlation,flipped
+background/background1.jpg,normal/normal5.jpg,0.6600296097512521,False
+background/background7.jpg,light/light5.jpg,0.6373712439212148,False
+light/light5.jpg,normal/normal5.jpg,0.5912250821746882,False
+background/background7.jpg,light/light3.jpg,0.5762706555736913,False
+background/background7.jpg,light/light7.jpg,0.5757353740002512,True
+background/background7.jpg,scale/scale3.jpg,0.572926568508629,False
+light/light5.jpg,light/no car2.jpg,0.5712520891172719,True
+light/light7.jpg,normal/normal9.jpg,0.5657919379499002,False
+light/no car2.jpg,scale/scale3.jpg,0.5629873706780304,True
+light/light5.jpg,light/light7.jpg,0.557383205779209,True

@@ -1,0 +1,49 @@
+{
+  "filename": "normal/normal2.jpg",
+  "size": [
+    1706,
+    1280
+  ],
+  "objects": [
+    {
+      "box": [
+        9,
+        245,
+        1706,
+        953
+      ],
+      "view": "side",
+      "occlusion": "none"
+    },
+    {
+      "box": [
+        1108,
+        260,
+        1216,
+        309
+      ],
+      "view": "near_side",
+      "occlusion": "heavy"
+    },
+    {
+      "box": [
+        1183,
+        257,
+        1306,
+        306
+      ],
+      "view": "near_side",
+      "occlusion": "heavy"
+    },
+    {
+      "box": [
+        1290,
+        255,
+        1440,
+        293
+      ],
+      "view": "side",
+      "occlusion": "heavy"
+    }
+  ]
+}

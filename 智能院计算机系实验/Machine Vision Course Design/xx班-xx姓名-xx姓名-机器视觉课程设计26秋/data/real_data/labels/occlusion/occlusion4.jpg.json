@@ -1,0 +1,39 @@
+{
+  "filename": "occlusion/occlusion4.jpg",
+  "size": [
+    2275,
+    1280
+  ],
+  "objects": [
+    {
+      "box": [
+        1097,
+        506,
+        2212,
+        880
+      ],
+      "view": "near_side",
+      "occlusion": "partial"
+    },
+    {
+      "box": [
+        301,
+        415,
+        1135,
+        815
+      ],
+      "view": "near_side",
+      "occlusion": "partial"
+    },
+    {
+      "box": [
+        1994,
+        390,
+        2227,
+        476
+      ],
+      "view": "side",
+      "occlusion": "partial"
+    }
+  ]
+}

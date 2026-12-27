@@ -1,0 +1,59 @@
+{
+  "filename": "normal/normal11.jpg",
+  "size": [
+    2274,
+    1280
+  ],
+  "objects": [
+    {
+      "box": [
+        434,
+        319,
+        1572,
+        1076
+      ],
+      "view": "near_side",
+      "occlusion": "none"
+    },
+    {
+      "box": [
+        1120,
+        297,
+        1997,
+        740
+      ],
+      "view": "near_side",
+      "occlusion": "partial"
+    },
+    {
+      "box": [
+        1300,
+        281,
+        1995,
+        505
+      ],
+      "view": "near_side",
+      "occlusion": "heavy"
+    },
+    {
+      "box": [
+        1584,
+        282,
+        1770,
+        373
+      ],
+      "view": "near_side",
+      "occlusion": "heavy"
+    },
+    {
+      "box": [
+        1977,
+        281,
+        2074,
+        304
+      ],
+      "view": "side",
+      "occlusion": "heavy"
+    }
+  ]
+}

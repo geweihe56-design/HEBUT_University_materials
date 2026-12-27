@@ -1,0 +1,92 @@
+{
+  "choices": {
+    "f1": {
+      "grid": 2,
+      "ratio": 1.5,
+      "nms": 0.3,
+      "cut": 0.45,
+      "original_f1": 0.68,
+      "original_f2": 0.6071428571428571,
+      "original_ap": 0.6750745693740834,
+      "mixed_f1": 0.8527131782945736,
+      "mixed_f2": 0.889967637540453,
+      "mixed_ap": 0.9099880860535563,
+      "tall_f1": 0.8181818181818182,
+      "tall_f2": 0.8653846153846154,
+      "tall_ap": 0.9247663461296377,
+      "mosaic_f1": 0.8888888888888888,
+      "mosaic_f2": 0.9150326797385621,
+      "mosaic_ap": 0.9741849816849818,
+      "f1": 0.8099459713413202,
+      "f2": 0.8193819474516219,
+      "ap": 0.8710034958105648
+    },
+    "f2": {
+      "grid": 2,
+      "ratio": 1.5,
+      "nms": 0.3,
+      "cut": 0.41423672437667847,
+      "original_f1": 0.7017543859649122,
+      "original_f2": 0.6802721088435374,
+      "original_ap": 0.6750745693740834,
+      "mixed_f1": 0.8115942028985508,
+      "mixed_f2": 0.8805031446540881,
+      "mixed_ap": 0.9099880860535563,
+      "tall_f1": 0.8115942028985508,
+      "tall_f2": 0.8805031446540881,
+      "tall_ap": 0.9247663461296377,
+      "mosaic_f1": 0.8888888888888888,
+      "mosaic_f2": 0.9150326797385621,
+      "mosaic_ap": 0.9741849816849818,
+      "f1": 0.8034579201627257,
+      "f2": 0.839077769472569,
+      "ap": 0.8710034958105648
+    }
+  },
+  "views": {
+    "original": {
+      "images": 30,
+      "objects": 30
+    },
+    "mixed": {
+      "images": 30,
+      "objects": 60
+    },
+    "tall": {
+      "images": 30,
+      "objects": 30
+    },
+    "mosaic": {
+      "images": 7,
+      "objects": 30
+    }
+  },
+  "grid_fraction": {
+    "1": 1.0,
+    "2": 0.6,
+    "3": 0.42
+  },
+  "model": {
+    "url": "https://media.githubusercontent.com/media/opencv/opencv_zoo/main/models/object_detection_nanodet/object_detection_nanodet_2022nov.onnx",
+    "sha256": "4b82da9944b88577175ee23a459dce2e26e6e4be573def65b1055dc2d9720186",
+    "side": 416,
+    "class_index": 2,
+    "nms": 0.5,
+    "max_detections": 100,
+    "pretrained": "OpenCV Zoo NanoDet-Plus-m 1.5x, COCO, frozen",
+    "scene_val_sha256": "9ba15b959afe48f90dab3b2d54e5ec1f15e7cabb74d85c310f5d36219fb25491"
+  },
+  "sha256": {
+    "configs/nanodet.json": "0c7b5c04c2c3225941e320a42b3d8ddc37ee96c9ff99ef7e0a62d4e1cf1f78d1",
+    "data/public/scene_val.json": "9ba15b959afe48f90dab3b2d54e5ec1f15e7cabb74d85c310f5d36219fb25491",
+    "data/public/visible_scene_val.json": "046c415710ae9844561944f5693aee373cc0234de6866a8c539d6aece7c9ce5a",
+    "data/public/patch_val.json": "6fe02919de5eb3dc91a4c8cd06a7088c5d377ed3d44ad44d1f1f262d69b89389",
+    "src/nanodet_tune.py": "e3ec8d34fcf676c36505e4ac2e62c0ddf3e92fc487ca428a410b1c0ef1b1e272",
+    "src/nanodet_study.py": "dae5e08a3d3bfa8e3efd32eeb79f1b0b77a237137fe4fe9f5fd50423959f9383",
+    "src/validation_views.py": "50bf1759f40f8185a12bcbf312a51f3f4a800aaeb09ee46d63dce89dbbfd5634",
+    "src/multiscale_experiment.py": "874f47cfd67742dbd37ff1ac69fd9499b6ff869a88011bb51a7ab592eaa7dbd9",
+    "src/detectors.py": "b95e2b704d8d799a229ae360a6e242e1da8a91580cd9745f2745aee9e888b752",
+    "src/evaluation.py": "b0572427aa45db5d8d0f5f25f0babd9b3444958bf325b9ca4b01eb8ff0158e85"
+  },
+  "rule": "max mean metric, AP, fewer passes, lower aspect limit, higher threshold"
+}

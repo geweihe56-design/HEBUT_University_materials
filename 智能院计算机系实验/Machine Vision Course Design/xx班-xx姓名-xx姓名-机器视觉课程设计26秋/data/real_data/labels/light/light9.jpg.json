@@ -1,0 +1,19 @@
+{
+  "filename": "light/light9.jpg",
+  "size": [
+    2275,
+    1280
+  ],
+  "objects": [
+    {
+      "box": [
+        310,
+        324,
+        2249,
+        1280
+      ],
+      "view": "side",
+      "occlusion": "none"
+    }
+  ]
+}

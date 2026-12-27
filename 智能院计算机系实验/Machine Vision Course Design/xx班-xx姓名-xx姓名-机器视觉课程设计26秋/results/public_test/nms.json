@@ -1,0 +1,62 @@
+{
+  "before": {
+    "images": 60,
+    "objects": 69,
+    "tp": 64,
+    "fp": 533,
+    "fn": 5,
+    "precision": 0.10720268006700168,
+    "recall": 0.927536231884058,
+    "f1": 0.1921921921921922,
+    "ap50": 0.48731312759648276,
+    "empty_images": 0,
+    "empty_fp": 0,
+    "empty_fp_per_image": null,
+    "threshold": 0.31763505935668945,
+    "ms_per_image": 19.95136666664621,
+    "mean_tp_iou": 0.7964182228445547,
+    "mean_center_dx_per_gt_width": 0.00959902111428639,
+    "mean_center_dy_per_gt_height": -0.0493331203194956,
+    "mean_width_ratio": 0.9802995647473776,
+    "mean_height_ratio": 0.9864326420198738
+  },
+  "after": {
+    "images": 60,
+    "objects": 69,
+    "tp": 64,
+    "fp": 10,
+    "fn": 5,
+    "precision": 0.8648648648648649,
+    "recall": 0.927536231884058,
+    "f1": 0.8951048951048951,
+    "ap50": 0.9480051354740843,
+    "empty_images": 0,
+    "empty_fp": 0,
+    "empty_fp_per_image": null,
+    "threshold": 0.31763505935668945,
+    "ms_per_image": 20.51482999968357,
+    "mean_tp_iou": 0.7964182228445547,
+    "mean_center_dx_per_gt_width": 0.00959902111428639,
+    "mean_center_dy_per_gt_height": -0.0493331203194956,
+    "mean_width_ratio": 0.9802995647473776,
+    "mean_height_ratio": 0.9864326420198738
+  },
+  "before_errors": {
+    "search": 0,
+    "classifier": 5,
+    "nms": 0,
+    "assignment": 0,
+    "duplicate": 471,
+    "localization": 58,
+    "background": 4
+  },
+  "after_errors": {
+    "search": 0,
+    "classifier": 5,
+    "nms": 0,
+    "assignment": 0,
+    "duplicate": 0,
+    "localization": 8,
+    "background": 2
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "filename": "occlusion/occlusion3.jpg",
+  "size": [
+    1706,
+    1280
+  ],
+  "objects": [
+    {
+      "box": [
+        172,
+        362,
+        1630,
+        884
+      ],
+      "view": "side",
+      "occlusion": "partial"
+    },
+    {
+      "box": [
+        745,
+        284,
+        948,
+        353
+      ],
+      "view": "side",
+      "occlusion": "partial"
+    }
+  ]
+}

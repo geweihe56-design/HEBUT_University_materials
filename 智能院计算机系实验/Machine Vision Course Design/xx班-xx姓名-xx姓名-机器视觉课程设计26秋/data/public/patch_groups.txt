@@ -1,0 +1,14 @@
+# 按训练样本联系表补充同一机位或连续位移帧。五张相邻批次和相关性筛查由脚本另行执行。
+pos-0 pos-7
+pos-217 pos-301
+pos-242 pos-329
+pos-322 pos-341
+pos-18 pos-27
+pos-400 pos-401 pos-402
+pos-436 pos-437 pos-440 pos-441
+pos-526 pos-527 pos-528 pos-531 pos-532 pos-533 pos-534
+pos-350 pos-355 pos-360
+pos-507 pos-508
+pos-475 pos-479 pos-483
+pos-390 pos-391
+pos-4 pos-5

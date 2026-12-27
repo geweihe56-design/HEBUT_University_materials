@@ -1,0 +1,282 @@
+[
+  {
+    "id": "light/light5.jpg",
+    "kind": "FN",
+    "stage": "nms",
+    "gt_index": 1,
+    "target": [
+      0,
+      435,
+      404,
+      617
+    ],
+    "example": {
+      "box": [
+        85.275,
+        426.66666666666663,
+        529.415625,
+        604.4444444444445
+      ],
+      "score": 0.7692867517471313,
+      "iou": 0.5483965959864162
+    },
+    "max_candidate_iou": 0.8146486009755682,
+    "threshold": 0.31763505935668945,
+    "overlapping_kept": {
+      "box": [
+        113.7,
+        426.66666666666663,
+        557.840625,
+        604.4444444444445
+      ],
+      "score": 0.9529374837875366,
+      "iou_with_candidate": 0.8796992481203003
+    },
+    "file": "error_01.png"
+  },
+  {
+    "id": "background/background1.jpg",
+    "kind": "FN",
+    "stage": "search",
+    "gt_index": 0,
+    "target": [
+      0,
+      351,
+      1621,
+      1271
+    ],
+    "example": {
+      "box": [
+        554.4499999999999,
+        362.66666666666663,
+        1074.246875,
+        570.6666666666666
+      ],
+      "score": -0.5021010637283325,
+      "iou": 0.07249802188665078
+    },
+    "max_candidate_iou": 0.07249802188665078,
+    "threshold": 0.31763505935668945,
+    "file": "error_02.png"
+  },
+  {
+    "id": "normal/normal11.jpg",
+    "kind": "FN",
+    "stage": "classifier",
+    "gt_index": 2,
+    "target": [
+      1300,
+      281,
+      1995,
+      505
+    ],
+    "example": {
+      "box": [
+        1222.275,
+        256.0,
+        1915.134375,
+        533.3333333333333
+      ],
+      "score": -0.7400330305099487,
+      "iou": 0.6560093200008194
+    },
+    "max_candidate_iou": 0.7943946736606,
+    "threshold": 0.31763505935668945,
+    "file": "error_03.png"
+  },
+  {
+    "id": "occlusion/occlusion2.jpg",
+    "kind": "FP",
+    "stage": "localization",
+    "score": 0.3222087621688843,
+    "box": [
+      554.4499999999999,
+      618.6666666666666,
+      1074.246875,
+      826.6666666666666
+    ],
+    "iou": 0.1461617546264565,
+    "target": [
+      25,
+      595,
+      1484,
+      1102
+    ],
+    "threshold": 0.31763505935668945,
+    "file": "error_04.png"
+  },
+  {
+    "id": "background/no car2.jpg",
+    "kind": "FP",
+    "stage": "background",
+    "score": 1.2810673713684082,
+    "box": [
+      1137.0,
+      1080.888888888889,
+      1364.4,
+      1173.3333333333333
+    ],
+    "iou": 0.0,
+    "target": null,
+    "threshold": 0.31763505935668945,
+    "file": "error_05.png"
+  },
+  {
+    "id": "scale/scale1.jpg",
+    "kind": "FN",
+    "stage": "search",
+    "gt_index": 0,
+    "target": [
+      431,
+      512,
+      1642,
+      960
+    ],
+    "example": {
+      "box": [
+        554.4499999999999,
+        512.0,
+        1074.246875,
+        720.0
+      ],
+      "score": -3.090334892272949,
+      "iou": 0.19928510602217772
+    },
+    "max_candidate_iou": 0.19928510602217772,
+    "threshold": 0.31763505935668945,
+    "file": "error_06.png"
+  },
+  {
+    "id": "background/background2.jpg",
+    "kind": "FN",
+    "stage": "classifier",
+    "gt_index": 1,
+    "target": [
+      124,
+      121,
+      735,
+      376
+    ],
+    "example": {
+      "box": [
+        198.975,
+        142.22222222222223,
+        753.2625,
+        362.66666666666663
+      ],
+      "score": 0.3171960115432739,
+      "iou": 0.7393048401581169
+    },
+    "max_candidate_iou": 0.8108382382788715,
+    "threshold": 0.31763505935668945,
+    "file": "error_07.png"
+  },
+  {
+    "id": "background/background3.jpg",
+    "kind": "FP",
+    "stage": "localization",
+    "score": 1.0088542699813843,
+    "box": [
+      0.0,
+      170.66666666666666,
+      333.203125,
+      304.0
+    ],
+    "iou": 0.32537164834918336,
+    "target": [
+      0,
+      207,
+      324,
+      465
+    ],
+    "threshold": 0.31763505935668945,
+    "file": "error_08.png"
+  },
+  {
+    "id": "light/no car2.jpg",
+    "kind": "FP",
+    "stage": "background",
+    "score": 0.5662344694137573,
+    "box": [
+      916.975,
+      384.0,
+      1087.575,
+      453.3333333333333
+    ],
+    "iou": 0.0,
+    "target": null,
+    "threshold": 0.31763505935668945,
+    "file": "error_09.png"
+  },
+  {
+    "id": "background/background4.jpg",
+    "kind": "FN",
+    "stage": "search",
+    "gt_index": 0,
+    "target": [
+      500,
+      477,
+      1802,
+      1280
+    ],
+    "example": {
+      "box": [
+        511.65000000000003,
+        796.4444444444443,
+        1204.509375,
+        1073.7777777777778
+      ],
+      "score": -1.4259780645370483,
+      "iou": 0.1837894761005677
+    },
+    "max_candidate_iou": 0.1837894761005677,
+    "threshold": 0.31763505935668945,
+    "file": "error_10.png"
+  },
+  {
+    "id": "background/background9.jpg",
+    "kind": "FN",
+    "stage": "classifier",
+    "gt_index": 1,
+    "target": [
+      154,
+      406,
+      1038,
+      831
+    ],
+    "example": {
+      "box": [
+        170.55,
+        426.66666666666663,
+        863.4093750000001,
+        704.0
+      ],
+      "score": -1.3986341953277588,
+      "iou": 0.5114532871972319
+    },
+    "max_candidate_iou": 0.511453287197232,
+    "threshold": 0.31763505935668945,
+    "file": "error_11.png"
+  },
+  {
+    "id": "background/background5.jpg",
+    "kind": "FP",
+    "stage": "localization",
+    "score": 0.9153910875320435,
+    "box": [
+      255.82500000000002,
+      398.2222222222222,
+      699.965625,
+      576.0
+    ],
+    "iou": 0.15097195666029323,
+    "target": [
+      109,
+      290,
+      1155,
+      790
+    ],
+    "threshold": 0.31763505935668945,
+    "file": "error_12.png"
+  }
+]

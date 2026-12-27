@@ -1,0 +1,19 @@
+{
+  "filename": "light/light1.jpg",
+  "size": [
+    2275,
+    1280
+  ],
+  "objects": [
+    {
+      "box": [
+        88,
+        20,
+        1780,
+        1067
+      ],
+      "view": "near_side",
+      "occlusion": "none"
+    }
+  ]
+}

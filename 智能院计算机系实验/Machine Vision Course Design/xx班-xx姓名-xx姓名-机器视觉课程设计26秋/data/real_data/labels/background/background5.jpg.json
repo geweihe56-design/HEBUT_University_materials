@@ -1,0 +1,29 @@
+{
+  "filename": "background/background5.jpg",
+  "size": [
+    2274,
+    1280
+  ],
+  "objects": [
+    {
+      "box": [
+        470,
+        487,
+        1925,
+        1280
+      ],
+      "view": "near_side",
+      "occlusion": "none"
+    },
+    {
+      "box": [
+        109,
+        290,
+        1155,
+        790
+      ],
+      "view": "near_side",
+      "occlusion": "partial"
+    }
+  ]
+}

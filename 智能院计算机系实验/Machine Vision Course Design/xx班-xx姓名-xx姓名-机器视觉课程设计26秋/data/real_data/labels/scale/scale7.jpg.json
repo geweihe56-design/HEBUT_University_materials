@@ -1,0 +1,39 @@
+{
+  "filename": "scale/scale7.jpg",
+  "size": [
+    1706,
+    1280
+  ],
+  "objects": [
+    {
+      "box": [
+        100,
+        149,
+        1706,
+        873
+      ],
+      "view": "side",
+      "occlusion": "partial"
+    },
+    {
+      "box": [
+        1015,
+        139,
+        1220,
+        203
+      ],
+      "view": "side",
+      "occlusion": "partial"
+    },
+    {
+      "box": [
+        1122,
+        139,
+        1237,
+        196
+      ],
+      "view": "side",
+      "occlusion": "heavy"
+    }
+  ]
+}

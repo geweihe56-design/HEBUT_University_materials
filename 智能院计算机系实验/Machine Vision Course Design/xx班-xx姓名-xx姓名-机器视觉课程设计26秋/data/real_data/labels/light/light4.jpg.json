@@ -1,0 +1,19 @@
+{
+  "filename": "light/light4.jpg",
+  "size": [
+    1706,
+    1280
+  ],
+  "objects": [
+    {
+      "box": [
+        149,
+        659,
+        1407,
+        1111
+      ],
+      "view": "side",
+      "occlusion": "none"
+    }
+  ]
+}

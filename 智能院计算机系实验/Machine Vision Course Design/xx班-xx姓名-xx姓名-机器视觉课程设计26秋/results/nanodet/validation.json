@@ -1,0 +1,21 @@
+{
+  "images": 24,
+  "objects": 30,
+  "tp": 20,
+  "fp": 12,
+  "fn": 10,
+  "precision": 0.625,
+  "recall": 0.6666666666666666,
+  "f1": 0.6451612903225806,
+  "ap50": 0.5547612951368488,
+  "empty_images": 0,
+  "empty_fp": 0,
+  "empty_fp_per_image": null,
+  "threshold": 0.41423672437667847,
+  "ms_per_image": 72.0873916667415,
+  "mean_tp_iou": 0.6120006002746,
+  "mean_center_dx_per_gt_width": -0.0006554969115668407,
+  "mean_center_dy_per_gt_height": 0.014604054387759746,
+  "mean_width_ratio": 0.8865184714353681,
+  "mean_height_ratio": 0.7050025045633828
+}

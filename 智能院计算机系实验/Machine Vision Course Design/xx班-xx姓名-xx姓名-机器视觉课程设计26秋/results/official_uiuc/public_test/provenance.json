@@ -1,0 +1,68 @@
+{
+  "config_sha256": "47af0fc871e2e2d79cd2727b7b068c75b09a0b4468c6269c604a73d2deca69d5",
+  "manifest_sha256": "344a59a73d533153c148a1aa847812b15899803705a2c18f37300338c265c9ff",
+  "official_source": "https://cogcomp.seas.upenn.edu/Data/Car/CarData.tar.gz",
+  "official_files_sha256": {
+    "Evaluator.class": "39c6c337c37aa4cba3615094bfeb66c760c67d565bbcf49e36b27657cdb94194",
+    "Evaluator_Scale.class": "c92221e8df122e9b70f9d4e0c8e7eb404b86075a705d8ac133d4a3f64608a9a1",
+    "Point.class": "24832c83d49dc290a1e78d236d3fa14c86050b97f03295e1c74aafa9cbd43bdb",
+    "Point_Scale.class": "32142efe783e01321f21eab82ef47c182628ef41b1701c584ddbb9c99439097d",
+    "trueLocations.txt": "3b215a924abcb573e6623da31a23074b684fb01783ffdcc805a9ac6ab57d5578",
+    "trueLocations_Scale.txt": "dc9a074d0d6c2185c3fa3065276e04fb061eb641fda8ceed5e7c6016bdaed176"
+  },
+  "template_predictions_sha256": "172db456315688597032ce5e46f2a9a5fb4b804f600efe5c6f1de47edb6f7968",
+  "hog_predictions_sha256": "9740ed3034b7b70ede9ad8f51eaa4e8250340861948c8113bc69972839af9605",
+  "main_predictions_sha256": "d04111e6cfd4287a68b90952ec84b1993e23a1997c0bc2e19f2a2dbfa8285aa8",
+  "side_predictions_sha256": "ea280d862044f78f7416b2b0b7fcebff17df4fa49b9a211f3b288085da196151",
+  "java_version": "openjdk version \"25.0.5.1\" 2026-11-17 LTS\r\nOpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)\r\nOpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode, sharing)",
+  "official_output": {
+    "template": {
+      "single": [
+        "Correct detections :  17 out of 33  (Recall: 51.515152 %)",
+        "False detections   :  22           (Precision: 43.589745 %)",
+        "F-measure :  47.22222 %"
+      ],
+      "multi": [
+        "Correct detections :  21 out of 36  (Recall: 58.333332 %)",
+        "False detections   :  73           (Precision: 22.340425 %)",
+        "F-measure :  32.307693 %"
+      ]
+    },
+    "hog": {
+      "single": [
+        "Correct detections :  26 out of 33  (Recall: 78.78788 %)",
+        "False detections   :  0           (Precision: 100.0 %)",
+        "F-measure :  88.1356 %"
+      ],
+      "multi": [
+        "Correct detections :  30 out of 36  (Recall: 83.33333 %)",
+        "False detections   :  9           (Precision: 76.92308 %)",
+        "F-measure :  80.0 %"
+      ]
+    },
+    "main": {
+      "single": [
+        "Correct detections :  30 out of 33  (Recall: 90.909096 %)",
+        "False detections   :  2           (Precision: 93.75 %)",
+        "F-measure :  92.30769 %"
+      ],
+      "multi": [
+        "Correct detections :  35 out of 36  (Recall: 97.22222 %)",
+        "False detections   :  7           (Precision: 83.33333 %)",
+        "F-measure :  89.74358 %"
+      ]
+    },
+    "side": {
+      "single": [
+        "Correct detections :  21 out of 33  (Recall: 63.636364 %)",
+        "False detections   :  3           (Precision: 87.5 %)",
+        "F-measure :  73.68421 %"
+      ],
+      "multi": [
+        "Correct detections :  21 out of 36  (Recall: 58.333332 %)",
+        "False detections   :  33           (Precision: 38.88889 %)",
+        "F-measure :  46.666668 %"
+      ]
+    }
+  }
+}
