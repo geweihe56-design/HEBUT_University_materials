@@ -1,0 +1,73 @@
+﻿filename,label,mask_path,group_id,source
+images/self/packaging box1.jpg,packaging_box,masks/self/box01.png,box_01,self
+images/self/packaging box2.jpg,packaging_box,masks/self/box02.png,box_02,self
+images/self/packaging box3.jpg,packaging_box,masks/self/box03.png,box_03,self
+images/self/packaging box4.jpg,packaging_box,masks/self/box04.png,box_04,self
+images/self/packaging box5.jpg,packaging_box,masks/self/box05.png,box_05,self
+images/self/packaging box6.jpg,packaging_box,masks/self/box06.png,box_06,self
+images/self/packaging box7.jpg,packaging_box,masks/self/box07.png,box_07,self
+images/self/packaging box8.jpg,packaging_box,masks/self/box08.png,box_08,self
+images/self/packaging box9.jpg,packaging_box,masks/self/box09.png,box_09,self
+images/self/packaging box10.jpg,packaging_box,masks/self/box10.png,box_10,self
+images/self/packaging box11.jpg,packaging_box,masks/self/box11.png,box_11,self
+images/self/packaging box12.jpg,packaging_box,masks/self/box12.png,box_12,self
+images/class_4/l4nr001.tif,leaf,,l4nr001,public
+images/class_4/l4nr002.tif,leaf,,l4nr002,public
+images/class_4/l4nr003.tif,leaf,,l4nr003,public
+images/class_4/l4nr004.tif,leaf,,l4nr004,public
+images/class_4/l4nr005.tif,leaf,,l4nr005,public
+images/class_4/l4nr006.tif,leaf,,l4nr006,public
+images/class_4/l4nr007.tif,leaf,,l4nr007,public
+images/class_4/l4nr008.tif,leaf,,l4nr008,public
+images/class_4/l4nr009.tif,leaf,,l4nr009,public
+images/class_4/l4nr010.tif,leaf,,l4nr010,public
+images/class_4/l4nr011.tif,leaf,,l4nr011,public
+images/class_4/l4nr012.tif,leaf,,l4nr012,public
+images/class_4/l4nr013.tif,leaf,,l4nr013,public
+images/class_4/l4nr014.tif,leaf,,l4nr014,public
+images/class_4/l4nr015.tif,leaf,,l4nr015,public
+images/class_4/l4nr016.tif,leaf,,l4nr016,public
+images/class_4/l4nr017.tif,leaf,,l4nr017,public
+images/class_4/l4nr018.tif,leaf,,l4nr018,public
+images/class_4/l4nr019.tif,leaf,,l4nr019,public
+images/class_4/l4nr020.tif,leaf,,l4nr020,public
+images/watch/image_0001.jpg,watch,masks/watch/image_0001.png,watch_image_0001,public
+images/watch/image_0002.jpg,watch,masks/watch/image_0002.png,watch_same_object_02_11,public
+images/watch/image_0003.jpg,watch,masks/watch/image_0003.png,watch_image_0003,public
+images/watch/image_0004.jpg,watch,masks/watch/image_0004.png,watch_same_object_04_07,public
+images/watch/image_0005.jpg,watch,masks/watch/image_0005.png,watch_image_0005,public
+images/watch/image_0006.jpg,watch,masks/watch/image_0006.png,watch_image_0006,public
+images/watch/image_0007.jpg,watch,masks/watch/image_0007.png,watch_same_object_04_07,public
+images/watch/image_0008.jpg,watch,masks/watch/image_0008.png,watch_image_0008,public
+images/watch/image_0009.jpg,watch,masks/watch/image_0009.png,watch_image_0009,public
+images/watch/image_0010.jpg,watch,masks/watch/image_0010.png,watch_image_0010,public
+images/watch/image_0011.jpg,watch,masks/watch/image_0011.png,watch_same_object_02_11,public
+images/watch/image_0012.jpg,watch,masks/watch/image_0012.png,watch_image_0012,public
+images/watch/image_0013.jpg,watch,masks/watch/image_0013.png,watch_image_0013,public
+images/watch/image_0014.jpg,watch,masks/watch/image_0014.png,watch_image_0014,public
+images/watch/image_0015.jpg,watch,masks/watch/image_0015.png,watch_image_0015,public
+images/watch/image_0016.jpg,watch,masks/watch/image_0016.png,watch_image_0016,public
+images/watch/image_0017.jpg,watch,masks/watch/image_0017.png,watch_image_0017,public
+images/watch/image_0018.jpg,watch,masks/watch/image_0018.png,watch_image_0018,public
+images/watch/image_0019.jpg,watch,masks/watch/image_0019.png,watch_image_0019,public
+images/watch/image_0020.jpg,watch,masks/watch/image_0020.png,watch_image_0020,public
+images/scissors/image_0001.jpg,scissors,masks/scissors/image_0001.png,scissors_similar_01_09,public
+images/scissors/image_0002.jpg,scissors,masks/scissors/image_0002.png,scissors_image_0002,public
+images/scissors/image_0003.jpg,scissors,masks/scissors/image_0003.png,scissors_image_0003,public
+images/scissors/image_0004.jpg,scissors,masks/scissors/image_0004.png,scissors_similar_04_05,public
+images/scissors/image_0005.jpg,scissors,masks/scissors/image_0005.png,scissors_similar_04_05,public
+images/scissors/image_0006.jpg,scissors,masks/scissors/image_0006.png,scissors_image_0006,public
+images/scissors/image_0007.jpg,scissors,masks/scissors/image_0007.png,scissors_image_0007,public
+images/scissors/image_0009.jpg,scissors,masks/scissors/image_0009.png,scissors_similar_01_09,public
+images/scissors/image_0010.jpg,scissors,masks/scissors/image_0010.png,scissors_image_0010,public
+images/scissors/image_0011.jpg,scissors,masks/scissors/image_0011.png,scissors_image_0011,public
+images/scissors/image_0012.jpg,scissors,masks/scissors/image_0012.png,scissors_image_0012,public
+images/scissors/image_0013.jpg,scissors,masks/scissors/image_0013.png,scissors_image_0013,public
+images/scissors/image_0014.jpg,scissors,masks/scissors/image_0014.png,scissors_image_0014,public
+images/scissors/image_0015.jpg,scissors,masks/scissors/image_0015.png,scissors_image_0015,public
+images/scissors/image_0017.jpg,scissors,masks/scissors/image_0017.png,scissors_image_0017,public
+images/scissors/image_0018.jpg,scissors,masks/scissors/image_0018.png,scissors_image_0018,public
+images/scissors/image_0019.jpg,scissors,masks/scissors/image_0019.png,scissors_image_0019,public
+images/scissors/image_0020.jpg,scissors,masks/scissors/image_0020.png,scissors_image_0020,public
+images/scissors/image_0025.jpg,scissors,masks/scissors/image_0025.png,scissors_image_0025,public
+images/scissors/image_0029.jpg,scissors,masks/scissors/image_0029.png,scissors_image_0029,public

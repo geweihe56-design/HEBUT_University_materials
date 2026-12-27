@@ -1,0 +1,17 @@
+﻿filename,source,scene,gt_mask,failure_case
+images/self/书本——有明显直线的物体.jpg,self,单本书，矩形边缘与文字纹理,,1
+images/self/剪纸——背景相近的物体.jpg,self,剪纸摆件，浅色内衬与背景相近,,0
+images/self/水杯——简单背景的单个物体.jpg,self,白色水杯，后方有置物架及阴影,,1
+images/self/水杯——背景复杂物体.jpg,self,白色水杯，织物复杂纹理背景,,0
+images/self/硬币——简单背景的单个物品.jpg,self,单枚硬币，浅色背景,,0
+images/self/硬币、书本、水杯——相切的3个物品.jpg,self,书本、硬币、水杯接触与遮挡,,1
+images/0001.jpg,public,ECSSD,masks/0001.png,0
+images/0002.jpg,public,ECSSD,masks/0002.png,0
+images/0003.jpg,public,ECSSD,masks/0003.png,0
+images/0004.jpg,public,ECSSD,masks/0004.png,0
+images/0005.jpg,public,ECSSD,masks/0005.png,0
+images/0006.jpg,public,ECSSD,masks/0006.png,0
+images/0007.jpg,public,ECSSD,masks/0007.png,0
+images/0008.jpg,public,ECSSD,masks/0008.png,0
+images/0009.jpg,public,ECSSD,masks/0009.png,0
+images/0010.jpg,public,ECSSD,masks/0010.png,0

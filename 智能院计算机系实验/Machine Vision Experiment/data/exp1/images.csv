@@ -1,0 +1,14 @@
+﻿filename,object_id,condition_type,condition,pair_id,is_poor
+images/书本-正常光.jpg,书本,illumination,正常光,book_light,0
+images/书本-弱光.jpg,书本,illumination,弱光,book_light,1
+images/书本-平整.jpg,书本,viewpoint,平整,book_view,0
+images/书本-倾斜.jpg,书本,viewpoint,倾斜,book_view,0
+images/包装盒-正常光.jpg,包装盒,illumination,正常光,case_light,0
+images/包装盒-弱光.jpg,包装盒,illumination,弱光,case_light,1
+images/包装盒-清晰.jpg,包装盒,focus,清晰,case_focus,0
+images/包装盒-失焦.jpg,包装盒,focus,失焦,case_focus,1
+images/文具-清晰.jpg,文具,focus,清晰,pens_focus,0
+images/文具-失焦.jpg,文具,focus,失焦,pens_focus,1
+images/extensions/手机拍摄-瓷砖-广角.jpg,瓷砖,lens_mode,广角,tile_lens,0
+images/extensions/手机拍摄-瓷砖-正常24mm.jpg,瓷砖,lens_mode,正常24mm,tile_lens,0
+images/extensions/手机拍摄-瓷砖-正常28mm.jpg,瓷砖,lens_mode,正常28mm,tile_lens,0

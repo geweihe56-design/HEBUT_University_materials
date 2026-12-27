@@ -1,0 +1,8 @@
+﻿label,dataset,count,source_url_or_path,selection_and_mask
+packaging_box,用户上传,12,data/exp3/images/self,可见外轮廓多边形；box_contours.csv记录顶点；不核验拍摄来源
+leaf,Swedish Leaf Quercus,20,https://www.cvl.isy.liu.se/en/research/datasets/swedish-leaf/,class_4中编号001至020；统一Otsu提取目标
+watch,Caltech-101,20,https://data.caltech.edu/records/mzrjq-6wc02,编号0001至0020；官方外轮廓填充；相似实体分组
+scissors,Caltech-101,20,https://data.caltech.edu/records/mzrjq-6wc02,编号0001至0020排除0008和0016，补0025和0029；因轮廓局部或多目标筛选，未参考模型结果
+scene_bedroom,ADE20K Scene Parsing,12,https://data.csail.mit.edu/places/ADEchallenge/ADEChallengeData2016.zip,官方训练集中该场景前12张；固定20类家具设施并集；重新划分教学训练测试
+scene_kitchen,ADE20K Scene Parsing,12,https://data.csail.mit.edu/places/ADEchallenge/ADEChallengeData2016.zip,官方训练集中该场景前12张；固定20类家具设施并集；重新划分教学训练测试
+scene_living_room,ADE20K Scene Parsing,12,https://data.csail.mit.edu/places/ADEchallenge/ADEChallengeData2016.zip,官方训练集中该场景前12张；固定20类家具设施并集；重新划分教学训练测试

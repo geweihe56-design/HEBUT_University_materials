@@ -1,0 +1,9 @@
+﻿pair_id,query,scene,source,condition,texture,failure_case
+self_view,images/self/view_query.jpg,images/self/view_scene.jpg,self,viewpoint,rich,0
+self_scale,images/self/scale_query.jpg,images/self/scale_scene.jpg,self,scale,rich,0
+self_plain,images/self/plain_query.jpg,images/self/plain_scene.jpg,self,normal|scale,repetitive,0
+i_ajuntament,images/i_ajuntament/1.ppm,images/i_ajuntament/2.ppm,public,illumination,rich,0
+i_autannes,images/i_autannes/1.ppm,images/i_autannes/2.ppm,public,illumination,rich,0
+v_abstract,images/v_abstract/1.ppm,images/v_abstract/2.ppm,public,viewpoint,rich,0
+v_adam,images/v_adam/1.ppm,images/v_adam/2.ppm,public,viewpoint,rich,0
+self_weak_patch,images/self/view_query.jpg,images/self/view_scene.jpg,self,viewpoint,weak,1
