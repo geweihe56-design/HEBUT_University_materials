@@ -1,0 +1,36 @@
+# Python virtual environments & caches
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# IDE & editor settings
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Node / Java / Build outputs
+node_modules/
+target/
+dist/
+build/
+out/
+
+# OS & Office temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.bak
